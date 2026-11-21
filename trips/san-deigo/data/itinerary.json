@@ -4,11 +4,11 @@
     {
       "date": "2026-11-26",
       "weekday": "周四",
-      "title": "Balboa Park → Coronado Beach → Little Italy",
+      "title": "Old Town → Balboa Park → Coronado（可选）→ Little Italy",
       "route": "San Diego",
-      "tagline": "Balboa Park → Coronado Beach → Little Italy",
+      "tagline": "Old Town → Balboa Park → Coronado（可选）→ Little Italy",
       "intro": [
-        "下午2–3 PM逛 Balboa Park，再去 Coronado Beach，晚上到 Little Italy 吃饭。落地和取车若有延误，可适当调整停留时间。"
+        "取车后先去 Old Town 吃午餐、逛老街，下午在 Balboa Park 停留2–2.5小时。之后可去 Coronado 傍晚散步，晚上到 Little Italy 吃饭。"
       ],
       "items": [
         {
@@ -32,23 +32,62 @@
           "kind": "activity"
         },
         {
-          "id": "thu-lunch",
-          "time": "12:30–1:30 PM",
-          "title": "午餐、行李安排",
+          "id": "thu-old-town-drive",
+          "time": "12:30–12:45 PM",
+          "title": "前往 Old Town",
           "start": 750,
-          "end": 810,
-          "kind": "activity",
+          "end": 765,
+          "kind": "drive",
           "notes": [
-            "在 Downtown 附近吃午餐，行李可根据酒店寄存安排处理。"
+            "预计约10–15分钟，实际以取车地点和当天交通为准。"
           ],
-          "destination": null
+          "destination": "Old Town San Diego State Historic Park, 4002 Wallace St, San Diego, CA 92110"
+        },
+        {
+          "id": "thu-old-town",
+          "time": "12:45–2:00 PM",
+          "title": "Old Town · 午餐与游览",
+          "start": 765,
+          "end": 840,
+          "kind": "sight",
+          "notes": [],
+          "destination": "Old Town San Diego State Historic Park, 4002 Wallace St, San Diego, CA 92110",
+          "description": "先在 Old Town 找地方吃午饭，再沿着广场和老街逛逛。这里有墨西哥风格的餐厅、彩色小店和老建筑，适合刚落地后轻松走走。",
+          "address": "4002 Wallace St, San Diego, CA 92110",
+          "duration": "约1小时15分钟 · 午餐与散步",
+          "parking": [
+            {
+              "name": "Old Town State Historic Park 公共停车场",
+              "destination": "Old Town San Diego State Historic Park Parking",
+              "fee": "州立公园设有免费停车场；停车时留意现场时限和标牌。"
+            }
+          ],
+          "details": [
+            "感恩节公园内博物馆关闭，以广场、老街和建筑外观为主。餐厅和商店的假日营业时间各不相同，午餐出发前确认。"
+          ],
+          "sources": [
+            {
+              "label": "州立公园开放信息",
+              "url": "https://www.parks.ca.gov/?page_id=663"
+            },
+            {
+              "label": "公园停车信息",
+              "url": "https://oldtownstatehistoricpark.org/mobile/about-us.html"
+            }
+          ],
+          "next": {
+            "title": "Balboa Park",
+            "time": "约15–20分钟，另留停车时间",
+            "mode": "驾车",
+            "estimated": true
+          }
         },
         {
           "id": "thu-balboa-drive",
-          "time": "1:30–2:00 PM",
+          "time": "2:00–2:30 PM",
           "title": "前往 Balboa Park",
-          "start": 810,
-          "end": 840,
+          "start": 840,
+          "end": 870,
           "kind": "drive",
           "notes": [
             "预计车程，含适量停车缓冲；实际以当天导航为准。"
@@ -57,12 +96,14 @@
         },
         {
           "id": "d2-05",
-          "time": "2:00–3:00 PM",
+          "time": "2:30–5:00 PM",
           "title": "Balboa Park",
-          "start": 840,
-          "end": 900,
+          "start": 870,
+          "end": 1020,
           "kind": "sight",
-          "notes": [],
+          "notes": [
+            "预留2.5小时，可以慢慢逛；若想早点离开，也可在4:30 PM左右结束。"
+          ],
           "destination": "Botanical Building, 1549 El Prado, San Diego, CA 92101",
           "photoKey": "balboa",
           "description": "先到 Lily Pond 看植物馆和水中的倒影，这里很适合拍照。再沿着 El Prado 逛逛，两边有拱廊和漂亮的老建筑，走到 California Tower 和 Plaza de Panama 看一圈。",
@@ -74,7 +115,7 @@
               "fee": "11/26 感恩节：市政府公布的停车收费豁免日。平日非居民 $10/4小时、$16/全天；以现场标识为准。"
             }
           ],
-          "duration": "1 小时",
+          "duration": "2–2.5小时",
           "sources": [
             {
               "label": "市政府停车政策",
@@ -109,10 +150,10 @@
         },
         {
           "id": "thu-coronado-drive",
-          "time": "3:00–3:30 PM",
+          "time": "5:00–5:30 PM（可选）",
           "title": "前往 Coronado Beach",
-          "start": 900,
-          "end": 930,
+          "start": 1020,
+          "end": 1050,
           "kind": "drive",
           "notes": [
             "预计车程，含适量停车缓冲；实际以当天导航为准。"
@@ -121,12 +162,14 @@
         },
         {
           "id": "d2-08",
-          "time": "3:30–4:45 PM",
+          "time": "5:30–6:15 PM（可选）",
           "title": "Coronado Beach · Hotel del Coronado",
-          "start": 930,
-          "end": 1005,
+          "start": 1050,
+          "end": 1095,
           "kind": "sight",
-          "notes": [],
+          "notes": [
+            "抵达时已过日落，以傍晚散步和酒店外观为主；若想早点吃饭，可从 Balboa Park 直接去 Little Italy。"
+          ],
           "destination": "Ocean Boulevard & R H Dana Place, Coronado, CA 92118",
           "photoKey": "coronado",
           "description": "Coronado 是一片宽阔的细沙滩，可以沿着海边慢慢走，也可以找个地方坐着看海。旁边就是红屋顶的 Hotel del Coronado，拍海景时可以一起带进画面。和 La Jolla 的岩石海岸相比，这里更适合踩沙、散步。",
@@ -138,7 +181,7 @@
               "fee": "游客中心标注 Ocean Boulevard 有免费路边停车；遵守各路段时限、红线与临时标牌。"
             }
           ],
-          "duration": "约75分钟",
+          "duration": "约45分钟",
           "sources": [
             {
               "label": "Coronado 游客中心",
@@ -177,10 +220,10 @@
         },
         {
           "id": "d1-08",
-          "time": "4:45–5:30 PM",
+          "time": "6:15–7:00 PM",
           "title": "开车返回 Little Italy",
-          "start": 1005,
-          "end": 1050,
+          "start": 1095,
+          "end": 1140,
           "kind": "drive",
           "notes": [
             "预计25–40分钟车程，另留找车位时间。"
@@ -189,10 +232,10 @@
         },
         {
           "id": "d1-09",
-          "time": "5:30 PM以后",
+          "time": "7:00 PM以后",
           "title": "Little Italy · 晚餐",
-          "start": 1050,
-          "end": 1170,
+          "start": 1140,
+          "end": 1260,
           "kind": "sight",
           "notes": [],
           "destination": "Piazza della Famiglia, 523 W Date St, San Diego, CA 92101",
@@ -1398,7 +1441,7 @@
       ]
     }
   ],
-  "revision": "2026-11-15-sunday-8am",
+  "revision": "2026-11-21-old-town",
   "verifiedAt": "2026-11-14",
   "planningNote": "车程和停留时间供参考，可根据当天交通与排队情况调整。出发前再确认营业时间和道路开放情况。",
   "checks": [

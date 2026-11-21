@@ -4,7 +4,7 @@
 
 ## 当前行程
 
-- 南加州五日自驾：2026-11-26 至 2026-11-30，San Diego / Joshua Tree / Palm Springs，共 55 项。
+- 南加州五日自驾：2026-11-26 至 2026-11-30，San Diego / Joshua Tree / Palm Springs，共 56 项。
 - 按2026-11-14最新清单调整顺序；Torrey Pines四条旧步道资料留在详情中，标明施工期间不安排。
 - 支持日期 tabs、Google Maps 导航、勾选完成、收起已完成事项、本地保存。
 
