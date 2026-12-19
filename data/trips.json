@@ -4,5 +4,11 @@
     "route": "San Diego · Joshua Tree · Palm Springs",
     "dates": "2026.11.26 — 11.30",
     "url": "./trips/san-deigo/"
+  },
+  {
+    "title": "2026 圣诞加州旅行",
+    "route": "Los Angeles · Death Valley · Sequoia · Kings Canyon",
+    "dates": "2026.12.25 — 12.31",
+    "url": "./trips/christmas-california-2026/"
   }
 ]

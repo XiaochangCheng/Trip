@@ -4,6 +4,8 @@
 
 ## 当前行程
 
+- 2026圣诞加州七日旅行：2026-12-25 至 2026-12-31，Los Angeles / Death Valley / Sequoia / Kings Canyon，83条时间安排、26项独立准备清单。
+
 - 南加州五日自驾：2026-11-26 至 2026-11-30，San Diego / Joshua Tree / Palm Springs，共 56 项。
 - 按2026-11-14最新清单调整顺序；Torrey Pines四条旧步道资料留在详情中，标明施工期间不安排。
 - 支持日期 tabs、Google Maps 导航、勾选完成、收起已完成事项、本地保存。
@@ -25,7 +27,7 @@ trips/san-deigo/
 
 ## GitHub Pages
 
-目前仓库为私有，尚未启用或部署 Pages。私有仓库使用 Pages 取决于 GitHub 套餐；如需改为公开仓库，应由仓库拥有者明确决定。
+截至2026-12-18核对，仓库已为公开，GitHub Pages 已部署，主页为 https://xiaochangcheng.github.io/Trip/ 。以下保留发布配置说明。
 
 启用时进入仓库 Settings → Pages，将 Source 设为 GitHub Actions；再到 Settings → Secrets and variables → Actions → Variables 新建仓库变量 `PAGES_ENABLED`，值为 `true`。然后推送 main，或在 Actions 手动运行 Publish travel itinerary。未设置此变量时发布任务自动跳过，避免尚未配置 Pages 时产生失败。部署成功的网址以 GitHub 返回结果为准，预计主页为 https://xiaochangcheng.github.io/Trip/ 。仓库上传和网站部署是两个独立步骤，只有部署任务成功才代表网站已上线。
 
@@ -58,3 +60,14 @@ trips/san-deigo/
 信息核对截至2026-11-14：Balboa感恩节停车收费豁免、植物馆城市假日闭馆；Torrey Pines自然保护区施工至2027年2月，海滩仍开放；缆车2026感恩节时段及票价/停车费已查官方。市场11/28是否营业及海胆供应尚未确认；NPS道路动态入口已检查，出发前须再查封闭地图，不能保证旅行日道路开放。
 
 照片许可、来源和缩放说明见 `trips/san-deigo/data/photo-credits.json` 及图片下方署名；市场使用官网远程参考图，可能受外站可用性影响。
+
+
+## 2026-12-18 圣诞加州旅行
+
+新增 `trips/christmas-california-2026/`，复用 San Diego 页面样式、日期 tabs、地图导航、详情展开与本地进度逻辑，旧旅行目录保持不变。新行程存储键为 `christmas-california-2026-progress-v1`，不读取或覆盖旧旅行的完成记录。
+
+数据来自用户确认的完整攻略，保留七日时间表、首晚两种晚餐/观星方案、冬季条件性景点、Getty必去、LA排除清单、住宿费用及26项准备清单。航班的EWR出发/JFK抵达使用纽约EST；加州部分使用PST。Getty时间表10:15到达包含入场前准备，建议预约10:30，尚未确认余票。
+
+新增数据字段：`sections`（总览/航班/车程/住宿/费用/状态表格）、`preparation`（四组清单及稳定ID）、`optional`（四个LA备选景点）、`days[].place`（日期标签地点）、`items[].alternatives`（首晚A/B方案）。准备进度与游览进度分别统计；重置会清除本次旅行的两类记录。备选事项计入行程总项数，但不要求全部完成。清单支持复制及剪贴板受限时的手动复制。
+
+道路与营业入口于2026-12-18查阅。死亡谷NPS页面标注更新时间为12/17 17:05 PST，当时Artist’s Drive仍列为关闭；页面明确这是历史查询结果而非旅行日状态。美洲杉停车场和支路不显示无日期的“目前开放”保证。全部车程及日出日落时间为规划估算。用户粘贴内容未包含可用照片或原互动地图资产，因此保留完整文字和逐景点Google Maps导航，不填入无来源图片。
