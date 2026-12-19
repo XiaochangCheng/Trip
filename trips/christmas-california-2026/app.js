@@ -271,7 +271,6 @@ function renderOverview() {
   });
   const optional = $('#optional-stops');
   optional.replaceChildren(el('h2', '', '洛杉矶备选景点'));
-  optional.append(el('p', 'planning-note', '以下四个景点暂不占用主行程时间。Getty Center 为必去项目。'));
   data.optional.forEach(item => {
     const panel = sightDetails(item);
     panel.querySelector('summary').textContent = item.title + ' · ' + item.duration;

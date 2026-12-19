@@ -1,7 +1,7 @@
 {
   "title": "2026 圣诞加州旅行攻略",
   "verifiedAt": "2026-12-18",
-  "planningNote": "时间表沿用已确定方案；车程、日出日落和步行时长为规划估算。景点详情默认收起。标有“备选／若开放”的项目可跳过，全程进度包含这些项目，并不要求全部完成。道路状态不是旅行日保证。",
+  "planningNote": "时间表沿用已确定方案；车程、日出日落和步行时长为规划估算。景点详情默认收起；标有“备选／若开放”的项目按当天情况决定。",
   "days": [
     {
       "date": "2026-12-25",
@@ -101,6 +101,17 @@
                 ]
               ]
             }
+          ],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg/960px-Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
+              "alt": "Harmony Borax Works 硼砂矿遗址",
+              "credit": "National Park Service / U.S. National Archives",
+              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
           ]
         }
       ]
@@ -159,7 +170,18 @@
           "id": "ca26-26-zabriskie",
           "time": "06:45–07:35",
           "start": 405,
-          "end": 455
+          "end": 455,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg/960px-Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
+              "alt": "扎布里斯基角的彩色侵蚀山丘",
+              "credit": "Jeff Hollett",
+              "source": "https://commons.wikimedia.org/wiki/File:Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "驾车45min",
@@ -192,7 +214,18 @@
           "id": "ca26-26-dante",
           "time": "08:20–09:05",
           "start": 500,
-          "end": 545
+          "end": 545,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dante's_View_at_Death_Valley_NP_in_CA.jpg/960px-Dante's_View_at_Death_Valley_NP_in_CA.jpg",
+              "alt": "但丁观景台俯瞰死亡谷",
+              "credit": "Jeff Hollett",
+              "source": "https://commons.wikimedia.org/wiki/File:Dante's_View_at_Death_Valley_NP_in_CA.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "驾车85min",
@@ -225,7 +258,18 @@
           "id": "ca26-26-badwater",
           "time": "10:30–11:45",
           "start": 630,
-          "end": 705
+          "end": 705,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Badwater_Basin_in_Death_Valley.jpg/960px-Badwater_Basin_in_Death_Valley.jpg",
+              "alt": "恶水盆地盐地与远处山脉",
+              "credit": "Dasturias",
+              "source": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_in_Death_Valley.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "驾车20min",
@@ -292,7 +336,18 @@
           "id": "ca26-26-artist",
           "time": "13:15–14:15",
           "start": 795,
-          "end": 855
+          "end": 855,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DeathValley_Artist's_Palette.jpg/960px-DeathValley_Artist's_Palette.jpg",
+              "alt": "Artist’s Palette 艺术家调色盘的彩色山体",
+              "credit": "National Park Service",
+              "source": "https://commons.wikimedia.org/wiki/File:DeathValley_Artist's_Palette.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "驾车20min",
@@ -325,7 +380,18 @@
           "id": "ca26-26-golden",
           "time": "14:35–16:05",
           "start": 875,
-          "end": 965
+          "end": 965,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg/960px-Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "alt": "Golden Canyon 的红色岩壁",
+              "credit": "National Park Service / U.S. National Archives",
+              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "日落、机动时间",
@@ -400,7 +466,18 @@
           "id": "ca26-27-dunes",
           "time": "07:50–09:20",
           "start": 470,
-          "end": 560
+          "end": 560,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mesquite_Flat_Sand_Dunes.jpg/960px-Mesquite_Flat_Sand_Dunes.jpg",
+              "alt": "梅斯基特平地沙丘",
+              "credit": "National Park Service",
+              "source": "https://commons.wikimedia.org/wiki/File:Mesquite_Flat_Sand_Dunes.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "驾车20min",
@@ -433,7 +510,18 @@
           "id": "ca26-27-mosaic",
           "time": "09:40–10:55",
           "start": 580,
-          "end": 655
+          "end": 655,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg/960px-Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
+              "alt": "Mosaic Canyon 狭窄峡谷中的岩层",
+              "credit": "National Park Service / U.S. National Archives",
+              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "Stovepipe Wells 加油、补给",
@@ -557,7 +645,18 @@
           "id": "ca26-28-sherman",
           "time": "09:15–10:15",
           "start": 555,
-          "end": 615
+          "end": 615,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/General_Sherman_Tree-Sequoia_National_Park.jpg/960px-General_Sherman_Tree-Sequoia_National_Park.jpg",
+              "alt": "美洲杉国家公园的谢尔曼将军树",
+              "credit": "Elijah Lubetkin",
+              "source": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree-Sequoia_National_Park.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "Congress Trail 国会步道",
@@ -652,7 +751,18 @@
           "id": "ca26-28-moro",
           "time": "13:45–14:45",
           "start": 825,
-          "end": 885
+          "end": 885,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Moro_Rock_-steps-9Sept2008.jpg/960px-Moro_Rock_-steps-9Sept2008.jpg",
+              "alt": "莫罗岩顶端花岗岩步道与台阶",
+              "credit": "Danny Covell（Birdyland）",
+              "source": "https://commons.wikimedia.org/wiki/File:Moro_Rock_-steps-9Sept2008.jpg",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "Tunnel Log 树洞公路（若道路开放）",
@@ -783,7 +893,18 @@
           "id": "ca26-29-grant",
           "time": "09:30–10:15",
           "start": 570,
-          "end": 615
+          "end": 615,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/General_Grant_Tree.jpg/960px-General_Grant_Tree.jpg",
+              "alt": "国王峡谷的格兰特将军树",
+              "credit": "Bradluke22",
+              "source": "https://commons.wikimedia.org/wiki/File:General_Grant_Tree.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "驾车",
@@ -896,7 +1017,18 @@
           "id": "ca26-30-angels",
           "time": "09:00–09:30",
           "start": 540,
-          "end": 570
+          "end": 570,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg/960px-Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg",
+              "alt": "洛杉矶市中心的飞翔天使铁路",
+              "credit": "Dietmar Rabich",
+              "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "Grand Central Market 中央市场",
@@ -997,7 +1129,18 @@
           "id": "ca26-30-sign",
           "time": "13:25–14:00",
           "start": 805,
-          "end": 840
+          "end": 840,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hollywood-sign.jpg/960px-Hollywood-sign.jpg",
+              "alt": "好莱坞标志",
+              "credit": "Minkelhof",
+              "source": "https://commons.wikimedia.org/wiki/File:Hollywood-sign.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "前往 Fern Dell",
@@ -1054,7 +1197,18 @@
           "id": "ca26-30-griffith",
           "time": "15:15–17:45",
           "start": 915,
-          "end": 1065
+          "end": 1065,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/GriffithObservatory.jpg/960px-GriffithObservatory.jpg",
+              "alt": "格里菲斯天文台",
+              "credit": "Wheelofphotos",
+              "source": "https://commons.wikimedia.org/wiki/File:GriffithObservatory.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "下山、打车",
@@ -1120,13 +1274,11 @@
       "route": "比弗利山庄 → Getty → Santa Monica → Venice → LAX",
       "place": "Getty · 海岸",
       "intro": [
-        "Getty Center 为必去项目，建议提前预约12/31 10:30 AM；具体余票尚未确认。",
-        "结束游览16:50，目标抵达LAX 18:00，20:45起飞。机场交通和行李取件可能需要提前结束海滩行程。",
-        "提前安排顺路行李寄存；如果酒店距机场较远，不建议游览完 Venice Beach 再返回酒店。"
+        "建议提前预约12/31 10:30 AM；具体余票尚未确认。"
       ],
       "items": [
         {
-          "title": "早餐、退房、安排行李",
+          "title": "早餐、退房、行李寄存在酒店",
           "kind": "activity",
           "destination": null,
           "notes": [],
@@ -1195,7 +1347,7 @@
           "end": 615
         },
         {
-          "title": "Getty Center 盖蒂中心【必去】",
+          "title": "Getty Center 盖蒂中心",
           "kind": "sight",
           "duration": "150分钟（含接驳）",
           "address": "1200 Getty Center Dr, Los Angeles, CA",
@@ -1220,7 +1372,18 @@
           "id": "ca26-31-getty",
           "time": "10:15–12:45",
           "start": 615,
-          "end": 765
+          "end": 765,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Getty_Center.jpg/960px-Getty_Center.jpg",
+              "alt": "盖蒂中心远景",
+              "credit": "Theshibboleth",
+              "source": "https://commons.wikimedia.org/wiki/File:Getty_Center.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "午餐",
@@ -1257,7 +1420,18 @@
           "id": "ca26-31-santa",
           "time": "14:00–15:30",
           "start": 840,
-          "end": 930
+          "end": 930,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Santa_Monica_Pier_(35839393296).jpg/960px-Santa_Monica_Pier_(35839393296).jpg",
+              "alt": "圣莫尼卡码头和海岸",
+              "credit": "National Park Service / Connar L’Ecuyer",
+              "source": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(35839393296).jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
           "title": "打车",
@@ -1285,14 +1459,25 @@
           "id": "ca26-31-venice",
           "time": "15:50–16:50",
           "start": 950,
-          "end": 1010
+          "end": 1010,
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG/960px-Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
+              "alt": "威尼斯海滩步道",
+              "credit": "Blake Everett",
+              "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
-          "title": "取行李、前往机场",
+          "title": "回酒店取行李、前往机场",
           "kind": "drive",
           "destination": null,
           "notes": [
-            "须提前确认顺路寄存，必要时提前结束海滩。"
+            "游览结束后回酒店取出寄存的行李，再前往机场。为市内交通预留机动时间；如海滩行程延误，提前结束游览。"
           ],
           "id": "ca26-31-12",
           "time": "16:50–18:00",
@@ -1385,9 +1570,9 @@
     {
       "title": "旅行总览",
       "paragraphs": [
-        "2026年12月25日—12月31日｜7天6晚。自然风光、公路旅行、城市观光和摄影为主，尽量减少折返。",
-        "整体路线：Los Angeles → Death Valley（12/25–27，盐地、沙丘、荒漠）→ Sequoia（12/28，巨树、高山森林）→ Kings Canyon（12/29，巨树、高山湖泊，条件允许时）→ Los Angeles（12/30–31，城市、海岸、建筑）。",
-        "加州行程为PST；EWR出发和JFK抵达为纽约当地时间EST。"
+        "2026年12月25日—12月31日｜7天6晚。",
+        "整体路线：Los Angeles → Death Valley（12/25–27）→ Sequoia（12/28）→ Kings Canyon（12/29，视道路和天气）→ Los Angeles（12/30–31）。",
+        "加州行程为PST；EWR出发及JFK抵达使用纽约当地时间EST。"
       ],
       "headers": [
         "日期",
@@ -1434,9 +1619,7 @@
     },
     {
       "title": "航班信息",
-      "paragraphs": [
-        "原方案航班信息，实际时刻及承运航司出发前复核。"
-      ],
+      "paragraphs": [],
       "headers": [
         "日期／航班",
         "出发",
@@ -1522,9 +1705,7 @@
     },
     {
       "title": "门票及费用",
-      "paragraphs": [
-        "国家公园费用需按2026年适用的游客居住身份政策、同行人数和车辆情况确认，暂不采用往年价格计算。"
-      ],
+      "paragraphs": [],
       "headers": [
         "项目",
         "费用及预约"
@@ -1578,10 +1759,7 @@
     },
     {
       "title": "行程确定状态",
-      "paragraphs": [
-        "Getty Center 为必去。洛杉矶备选景点暂不占用主行程时间。",
-        "明确不安排：Venice Canals、Walt Disney Concert Hall、The Broad、Bradbury Building、The Last Bookstore、Union Station、Olvera Street、Gloria Molina Grand Park。"
-      ],
+      "paragraphs": [],
       "headers": [
         "项目",
         "状态"
@@ -1614,10 +1792,6 @@
         [
           "具体住宿地址",
           "待补充"
-        ],
-        [
-          "Getty Center 门票",
-          "待预约；建议12/31 10:30"
         ],
         [
           "国家公园冬季道路",
