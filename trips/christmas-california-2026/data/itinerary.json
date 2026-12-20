@@ -1,7 +1,7 @@
 {
   "title": "2026 圣诞加州旅行行程",
   "verifiedAt": "2026-12-20",
-  "planningNote": "所有加州行程时间为PST；纽约航班时间为EST。车程与步行时长为估算。道路查询日期仅为快照，不保证旅行日期开放；出发前及当天复核NPS。展开景点可查看代表图片、介绍、地址与导航。",
+  "planningNote": "加州行程PST；纽约航班时间EST。交通时间为规划估算，打车另留候车时间；拥堵或冰雪会延长车程。景点下方显示下一站交通，分段地图包含明确起点。道路与展陈以到访当天信息为准。",
   "days": [
     {
       "date": "2026-12-25",
@@ -55,7 +55,7 @@
           "end": 1050,
           "title": "自驾前往 Visalia（预留3.5–4.5小时，途中休息）",
           "kind": "drive",
-          "destination": "Visalia, CA",
+          "destination": "Visalia, CA, USA",
           "notes": []
         },
         {
@@ -65,12 +65,12 @@
           "end": 1140,
           "title": "Davorn’s Place｜泰国、越南及老挝风味餐厅",
           "kind": "sight",
-          "destination": "Davorn’s Place Visalia",
+          "destination": "Davorn's Place, 400 N Willis St, Visalia, CA 93291, USA",
           "notes": [
             "官网：https://davornsplace.com/"
           ],
           "duration": "约90分钟",
-          "address": "400 N Willis St, Visalia, CA 93291",
+          "address": "Davorn's Place, 400 N Willis St, Visalia, CA 93291",
           "description": "Davorn’s Place - Thai, Vietnamese & Lao Cuisine。需确认圣诞节营业。",
           "details": [
             "官网：https://davornsplace.com/"
@@ -85,7 +85,13 @@
               "licenseUrl": null,
               "changes": "官方网页图片，未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Visalia住宿",
+            "mode": "开车",
+            "time": "待住宿地址补充",
+            "note": "具体酒店地址未提供，暂不填写虚构车程。"
+          }
         },
         {
           "id": "d1-stay",
@@ -100,7 +106,17 @@
           ]
         }
       ],
-      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Los%20Angeles%20International%20Airport&destination=Visalia%2C%20CA&waypoints=&travelmode=driving"
+      "routes": [
+        {
+          "label": "抵达后自驾｜LAX → Visalia餐厅",
+          "stops": [
+            "lax",
+            "d1-dinner"
+          ],
+          "mode": "driving",
+          "note": ""
+        }
+      ]
     },
     {
       "date": "2026-12-26",
@@ -131,7 +147,7 @@
           "end": 510,
           "title": "Visalia 至公园（约1小时）",
           "kind": "drive",
-          "destination": "Ash Mountain Entrance Station",
+          "destination": "Ash Mountain Entrance Station, Generals Highway, Sequoia National Park, CA, USA",
           "notes": []
         },
         {
@@ -145,16 +161,26 @@
           "notes": []
         },
         {
+          "id": "d2-tunnel-drive",
+          "title": "开车至 Tunnel Rock（约5分钟）",
+          "kind": "drive",
+          "destination": "Tunnel Rock, Generals Highway, Sequoia National Park, CA, USA",
+          "notes": [],
+          "time": "08:40–08:45",
+          "start": 520,
+          "end": 525
+        },
+        {
           "id": "d2-rock",
           "time": "08:45–09:00",
           "start": 525,
           "end": 540,
           "title": "Tunnel Rock｜隧道岩",
           "kind": "sight",
-          "destination": "Tunnel Rock, Sequoia National Park",
+          "destination": "Tunnel Rock, Generals Highway, Sequoia National Park, CA, USA",
           "notes": [],
           "duration": "10–15分钟",
-          "address": "Tunnel Rock, Sequoia National Park",
+          "address": "Tunnel Rock, Generals Highway, Sequoia National Park, CA",
           "description": "花岗岩横跨旧公路形成天然岩石隧道；顺路短停。",
           "details": [],
           "photos": [
@@ -167,7 +193,13 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "General Sherman 主停车场",
+            "mode": "开车",
+            "time": "约60–75分钟",
+            "note": "停车后下行步道约15–25分钟，已计入游览；遇冰雪另留时间。"
+          }
         },
         {
           "id": "d2-climb",
@@ -176,7 +208,7 @@
           "end": 600,
           "title": "沿 Generals Highway 上山（约1小时）",
           "kind": "drive",
-          "destination": "General Sherman Tree Main Parking",
+          "destination": "General Sherman Tree Main Trailhead and Parking, Wolverton Road, Sequoia National Park, CA, USA",
           "notes": []
         },
         {
@@ -186,10 +218,10 @@
           "end": 650,
           "title": "General Sherman Tree｜谢尔曼将军树 · 必去",
           "kind": "sight",
-          "destination": "General Sherman Tree Main Parking",
+          "destination": "General Sherman Tree Main Trailhead and Parking, Wolverton Road, Sequoia National Park, CA, USA",
           "notes": [],
           "duration": "50–60分钟",
-          "address": "General Sherman Tree Main Parking",
+          "address": "General Sherman Tree Main Trailhead and Parking, Wolverton Road, Sequoia National Park, CA",
           "description": "按树干体积计算最大的现存单体树木，高约84米。冬季主停车场可能关闭或未及时清雪，按NPS安排替代停车。",
           "details": [],
           "photos": [
@@ -202,7 +234,13 @@
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Congress Trail 起点",
+            "mode": "步行",
+            "time": "约2–5分钟",
+            "note": "与谢尔曼树相连，无需开车。"
+          }
         },
         {
           "id": "d2-congress",
@@ -211,10 +249,10 @@
           "end": 740,
           "title": "Congress Trail｜国会步道 · 必去",
           "kind": "sight",
-          "destination": "Congress Trail, Sequoia National Park",
+          "destination": "Congress Trail, General Sherman Tree, Sequoia National Park, CA, USA",
           "notes": [],
           "duration": "90–120分钟",
-          "address": "Congress Trail, Sequoia National Park",
+          "address": "Congress Trail, General Sherman Tree, Sequoia National Park, CA",
           "description": "约3.2公里环线，从谢尔曼树附近出发；看 The Senate、The House。积雪时缩短。",
           "details": [],
           "photos": [
@@ -227,7 +265,13 @@
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Giant Forest Museum / Big Trees Trail",
+            "mode": "步行＋开车",
+            "time": "回停车场约20–30分钟，再开车10–15分钟",
+            "note": "回车与午餐共用12:20–13:00时段；积雪慢行时缩短下午备选。"
+          }
         },
         {
           "id": "d2-lunch",
@@ -246,7 +290,7 @@
           "end": 795,
           "title": "前往 Giant Forest Museum",
           "kind": "drive",
-          "destination": "Giant Forest Museum Parking",
+          "destination": "Giant Forest Museum, Generals Highway, Sequoia National Park, CA 93262, USA",
           "notes": []
         },
         {
@@ -256,23 +300,29 @@
           "end": 840,
           "title": "Big Trees Trail｜巨树步道",
           "kind": "sight",
-          "destination": "Giant Forest Museum Parking",
+          "destination": "Giant Forest Museum, Generals Highway, Sequoia National Park, CA 93262, USA",
           "notes": [],
           "duration": "45–60分钟",
-          "address": "Giant Forest Museum Parking",
+          "address": "Round Meadow / Big Trees Trail，Giant Forest Museum 停车场，Sequoia National Park, CA",
           "description": "环绕 Round Meadow，约1.6公里环线，林间视野开阔。",
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/General_Sherman_Tree-Sequoia_National_Park.jpg/960px-General_Sherman_Tree-Sequoia_National_Park.jpg",
-              "alt": "美洲杉国家公园的谢尔曼将军树",
-              "credit": "Elijah Lubetkin",
-              "source": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree-Sequoia_National_Park.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "src": "./images/big-trees-trail.jpg",
+              "alt": "Big Trees Trail 草甸边的巨型美洲杉",
+              "credit": "Pimlico27",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Big_Trees_Trail,_Sequoia_National_Park.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "changes": "缩略图；未调色或裁剪"
             }
-          ]
+          ],
+          "next": {
+            "title": "Moro Rock 停车区",
+            "mode": "开车",
+            "time": "约10–15分钟",
+            "note": "仅道路开放时；关闭则留在 Giant Forest。"
+          }
         },
         {
           "id": "d2-morodrive",
@@ -281,7 +331,7 @@
           "end": 855,
           "title": "前往 Moro Rock Road",
           "kind": "drive",
-          "destination": "Moro Rock Parking",
+          "destination": "Moro Rock Trail Parking, Crescent Meadow Road, Sequoia National Park, CA, USA",
           "notes": []
         },
         {
@@ -291,10 +341,10 @@
           "end": 900,
           "title": "Moro Rock｜莫罗岩 · 视冰雪",
           "kind": "sight",
-          "destination": "Moro Rock Parking",
+          "destination": "Moro Rock Trail Parking, Crescent Meadow Road, Sequoia National Park, CA, USA",
           "notes": [],
           "duration": "45–60分钟",
-          "address": "Moro Rock Parking",
+          "address": "Moro Rock Trail Parking, Crescent Meadow Road, Sequoia National Park, CA",
           "description": "约350级台阶登顶看山谷。台阶结冰、路段关闭或能见度差时不登。",
           "details": [],
           "photos": [
@@ -308,7 +358,23 @@
               "changes": "图片未修改"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "Tunnel Log",
+            "mode": "开车",
+            "time": "约5–10分钟",
+            "note": "仅道路开放时。"
+          }
+        },
+        {
+          "id": "d2-log-drive",
+          "title": "开车至 Tunnel Log（约5–10分钟，仅道路开放时）",
+          "kind": "drive",
+          "destination": "Tunnel Log, Crescent Meadow Road, Sequoia National Park, CA, USA",
+          "notes": [],
+          "time": "15:00–15:10",
+          "start": 900,
+          "end": 910
         },
         {
           "id": "d2-log",
@@ -317,10 +383,10 @@
           "end": 930,
           "title": "Tunnel Log｜树洞公路 · 若开放",
           "kind": "sight",
-          "destination": "Tunnel Log, Sequoia National Park",
+          "destination": "Tunnel Log, Crescent Meadow Road, Sequoia National Park, CA, USA",
           "notes": [],
           "duration": "15–20分钟",
-          "address": "Tunnel Log, Sequoia National Park",
+          "address": "Tunnel Log, Crescent Meadow Road, Sequoia National Park, CA",
           "description": "仅道路正式开放且安全时停靠。",
           "details": [],
           "photos": [
@@ -334,46 +400,60 @@
               "changes": "图片未修改"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "Beetle Rock 或 Crescent Meadow（二选一）",
+            "mode": "开车＋步行",
+            "time": "Beetle：车程10–15分钟＋步行5分钟；Crescent：车程5–10分钟",
+            "note": "已包含在15:30–16:00备选时段。"
+          }
         },
         {
           "id": "d2-beetle",
-          "time": "15:30–16:00",
+          "time": "15:30–16:00（含转场）",
           "start": 930,
           "end": 960,
           "title": "Beetle Rock｜甲虫岩 · 备选",
           "kind": "sight",
-          "destination": "Beetle Rock, Sequoia National Park",
-          "notes": [],
-          "duration": "20–30分钟",
-          "address": "Beetle Rock, Sequoia National Park",
+          "destination": "Giant Forest Museum, Generals Highway, Sequoia National Park, CA 93262, USA",
+          "notes": [
+            "从 Tunnel Log 开车约10–15分钟回 Giant Forest Museum，再步行约5分钟；最晚16:00开始下山。"
+          ],
+          "duration": "约10–15分钟",
+          "address": "Beetle Rock，Giant Forest Museum 停车场对面，Sequoia National Park, CA；停车后步行约5分钟",
           "description": "Giant Forest Museum附近观景平台；岩面结冰不进入。与 Crescent Meadow 二选一，优先此处。",
           "details": [
             "Giant Forest Museum附近的花岗岩观景平台；岩面结冰不进入。与 Crescent Meadow 二选一，优先此处。"
           ],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Moro_Rock_-steps-9Sept2008.jpg/960px-Moro_Rock_-steps-9Sept2008.jpg",
-              "alt": "莫罗岩顶端花岗岩步道与台阶",
-              "credit": "Danny Covell（Birdyland）",
-              "source": "https://commons.wikimedia.org/wiki/File:Moro_Rock_-steps-9Sept2008.jpg",
-              "license": "CC BY 3.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-              "changes": "图片未修改"
+              "src": "./images/beetle-rock.jpg",
+              "alt": "Beetle Rock 的山谷、松树与晚霞",
+              "credit": "H Matthew Howarth",
+              "source": "https://commons.wikimedia.org/wiki/File:Beetle_Rock_Sunset,_Sequoia_National_Park.jpg",
+              "license": "CC BY-SA 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "Ash Mountain 南入口 → Bakersfield",
+            "mode": "开车",
+            "time": "下山约60–75分钟，再开车约2小时以上",
+            "note": ""
+          }
         },
         {
           "id": "d2-crescent",
-          "time": "15:30–16:00",
+          "time": "15:30–16:00（含转场）",
           "start": 930,
           "end": 960,
           "title": "Crescent Meadow｜新月草甸 · 备选（二选一）",
           "kind": "sight",
-          "destination": "Crescent Meadow Parking",
-          "duration": "30–45分钟（视路况）",
-          "address": "Crescent Meadow Parking, Sequoia National Park",
+          "destination": "Crescent Meadow Parking, Crescent Meadow Road, Sequoia National Park, CA, USA",
+          "duration": "约15–20分钟短停",
+          "address": "Crescent Meadow Parking, Crescent Meadow Road, Sequoia National Park, CA",
           "description": "被巨型美洲杉包围的天然草甸，冬季可能覆雪；与 Big Trees Trail 景观有重复，时间紧优先取消。",
           "details": [
             "位于 Crescent Meadow Road；仅在道路与步道开放、路面安全时前往。与 Beetle Rock 同一时间段二选一。"
@@ -389,8 +469,16 @@
               "changes": "图片未修改"
             }
           ],
-          "notes": [],
-          "optional": true
+          "notes": [
+            "从 Tunnel Log 开车约5–10分钟；只看草甸近端，不走完整环线。最晚16:00开始下山，与 Beetle Rock 二选一。"
+          ],
+          "optional": true,
+          "next": {
+            "title": "Ash Mountain 南入口 → Bakersfield",
+            "mode": "开车",
+            "time": "下山约75分钟，再开车约2小时以上",
+            "note": ""
+          }
         },
         {
           "id": "d2-down",
@@ -399,7 +487,7 @@
           "end": 1035,
           "title": "下山至南入口（约1小时15分）",
           "kind": "drive",
-          "destination": "Ash Mountain Entrance Station",
+          "destination": "Ash Mountain Entrance Station, Generals Highway, Sequoia National Park, CA, USA",
           "notes": [
             "路况不佳则提前下山。"
           ]
@@ -411,7 +499,7 @@
           "end": 1035,
           "title": "Ash Mountain 南入口离园",
           "kind": "activity",
-          "destination": null,
+          "destination": "Ash Mountain Entrance Station, Generals Highway, Sequoia National Park, CA, USA",
           "notes": []
         },
         {
@@ -421,7 +509,7 @@
           "end": 1155,
           "title": "前往 Bakersfield（约2小时以上）",
           "kind": "drive",
-          "destination": "1008 Radcliffe Ave, Bakersfield, CA 93305",
+          "destination": "1008 Radcliffe Ave, Bakersfield, CA 93305, USA",
           "notes": []
         },
         {
@@ -431,13 +519,57 @@
           "end": 1155,
           "title": "入住、晚餐",
           "kind": "activity",
-          "destination": null,
+          "destination": "1008 Radcliffe Ave, Bakersfield, CA 93305, USA",
           "notes": [
             "1008 Radcliffe Ave, Bakersfield, CA 93305。"
           ]
         }
       ],
-      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Visalia%2C%20CA&destination=Bakersfield%2C%20CA&waypoints=Ash%20Mountain%20Entrance%20Station%7CGeneral%20Sherman%20Tree%20Main%20Parking%7CGiant%20Forest%20Museum&travelmode=driving"
+      "routes": [
+        {
+          "label": "上午｜Visalia → 南入口 → 巨树",
+          "stops": [
+            "visalia",
+            "ash",
+            "d2-rock",
+            "d2-sherman",
+            "d2-big"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "下午备选｜Moro Rock → Tunnel Log",
+          "stops": [
+            "d2-big",
+            "d2-moro",
+            "d2-log",
+            "d2-big"
+          ],
+          "mode": "driving",
+          "note": "仅Moro Rock/Crescent Meadow Road开放时使用；Congress Trail与Beetle Rock从停车处步行。"
+        },
+        {
+          "label": "Crescent Meadow 支线（二选一）",
+          "stops": [
+            "d2-log",
+            "d2-crescent",
+            "d2-big"
+          ],
+          "mode": "driving",
+          "note": "仅道路开放且选择草甸时使用。"
+        },
+        {
+          "label": "离园｜Giant Forest → Bakersfield",
+          "stops": [
+            "d2-big",
+            "ash",
+            "bakersfield"
+          ],
+          "mode": "driving",
+          "note": ""
+        }
+      ]
     },
     {
       "date": "2026-12-27",
@@ -446,7 +578,7 @@
       "route": "Bakersfield → Panamint Springs → Mosaic Canyon → Mesquite Dunes → Furnace Creek → Pahrump",
       "place": "死亡谷西部 · 观星",
       "intro": [
-        "经 CA-190 西侧、Panamint Springs 方向入园，东侧经 Death Valley Junction 离园至 Pahrump。住宿：Pahrump（地址待补充）。",
+        "经 CA-190 西侧、Panamint Springs 方向入园，东侧经 Death Valley Junction 离园至 Pahrump。住宿：Pahrump（具体地址尚未提供，导航暂用市区）。",
         "Mosaic Canyon 非铺装支路须确认洪水后开放状况；只走正式开放道路。Golden Canyon为时间备选。"
       ],
       "items": [
@@ -467,7 +599,7 @@
           "end": 660,
           "title": "Bakersfield 前往死亡谷西部（规划约3.5小时）",
           "kind": "drive",
-          "destination": "Panamint Springs Resort",
+          "destination": "Panamint Springs Resort, 40440 CA-190, Death Valley, CA 92328, USA",
           "notes": []
         },
         {
@@ -487,7 +619,7 @@
           "end": 735,
           "title": "前往核心景区（约1小时15分）",
           "kind": "drive",
-          "destination": "Mosaic Canyon Trailhead",
+          "destination": "Mosaic Canyon Trailhead, Mosaic Canyon Road, Death Valley National Park, CA, USA",
           "notes": []
         },
         {
@@ -507,10 +639,10 @@
           "end": 825,
           "title": "Mosaic Canyon｜马赛克峡谷",
           "kind": "sight",
-          "destination": "Mosaic Canyon Trailhead",
+          "destination": "Mosaic Canyon Trailhead, Mosaic Canyon Road, Death Valley National Park, CA, USA",
           "notes": [],
           "duration": "约60分钟",
-          "address": "Mosaic Canyon Trailhead",
+          "address": "Mosaic Canyon Trailhead, Mosaic Canyon Road, Death Valley National Park, CA",
           "description": "光滑岩壁和狭窄峡谷；走入25–30分钟后折返。非铺装道路需先确认开放及路面。",
           "details": [],
           "photos": [
@@ -523,7 +655,13 @@
               "licenseUrl": null,
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Mesquite Flat 沙丘",
+            "mode": "开车",
+            "time": "约15–20分钟",
+            "note": ""
+          }
         },
         {
           "id": "d3-dunes-drive",
@@ -532,7 +670,7 @@
           "end": 840,
           "title": "前往 Mesquite Flat（约15分钟）",
           "kind": "drive",
-          "destination": "Mesquite Flat Sand Dunes Parking",
+          "destination": "Mesquite Flat Sand Dunes Parking, CA-190, Death Valley National Park, CA, USA",
           "notes": []
         },
         {
@@ -542,10 +680,10 @@
           "end": 915,
           "title": "Mesquite Flat Sand Dunes｜梅斯基特沙丘 · 必去",
           "kind": "sight",
-          "destination": "Mesquite Flat Sand Dunes Parking",
+          "destination": "Mesquite Flat Sand Dunes Parking, CA-190, Death Valley National Park, CA, USA",
           "notes": [],
           "duration": "75–90分钟",
-          "address": "Mesquite Flat Sand Dunes Parking",
+          "address": "Mesquite Flat Sand Dunes Parking, CA-190, Death Valley National Park, CA",
           "description": "沙丘曲线、光影与人像；自由走入，不需登最高点。",
           "details": [],
           "photos": [
@@ -558,7 +696,13 @@
               "licenseUrl": null,
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Furnace Creek / Golden Canyon",
+            "mode": "开车",
+            "time": "Furnace Creek约35分钟；继续到Golden Canyon再约10分钟",
+            "note": ""
+          }
         },
         {
           "id": "d3-furnace",
@@ -567,20 +711,31 @@
           "end": 950,
           "title": "前往 Furnace Creek（约35分钟）",
           "kind": "drive",
-          "destination": "Furnace Creek Visitor Center",
+          "destination": "Furnace Creek Visitor Center, Death Valley National Park, CA 92328, USA",
           "notes": []
         },
         {
-          "id": "d3-golden",
-          "time": "15:50–16:30",
+          "id": "d3-golden-drive",
+          "title": "Furnace Creek → Golden Canyon（开车约10分钟，选去时）",
+          "kind": "drive",
+          "destination": "Golden Canyon Trailhead, Badwater Road, Death Valley National Park, CA, USA",
+          "notes": [],
+          "time": "15:50–16:00",
           "start": 950,
+          "end": 960,
+          "optional": true
+        },
+        {
+          "id": "d3-golden",
+          "time": "16:00–16:30",
+          "start": 960,
           "end": 990,
           "title": "Golden Canyon｜黄金峡谷 · 备选",
           "kind": "sight",
-          "destination": "Golden Canyon Trailhead",
+          "destination": "Golden Canyon Trailhead, Badwater Road, Death Valley National Park, CA, USA",
           "notes": [],
-          "duration": "约40分钟短线",
-          "address": "Golden Canyon Trailhead",
+          "duration": "约30分钟短线折返",
+          "address": "Golden Canyon Trailhead, Badwater Road, Death Valley National Park, CA",
           "description": "如前面延误则跳过；确保日落前离开步道。",
           "details": [],
           "photos": [
@@ -594,7 +749,13 @@
               "changes": "图片未修改"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "Furnace Creek晚餐 → Harmony Borax",
+            "mode": "开车",
+            "time": "先约10分钟，再约5分钟",
+            "note": ""
+          }
         },
         {
           "id": "d3-dusk",
@@ -605,7 +766,7 @@
           "kind": "activity",
           "destination": null,
           "notes": [
-            "餐厅营业提前确认，或使用预购简餐。"
+            "Golden Canyon → Furnace Creek 开车约10分钟；晚餐后 Furnace Creek → Harmony Borax Works 约5分钟，17:20前出发。"
           ]
         },
         {
@@ -615,10 +776,10 @@
           "end": 1095,
           "title": "Harmony Borax Works｜硼砂矿遗址观星",
           "kind": "sight",
-          "destination": "Harmony Borax Works, Death Valley National Park",
+          "destination": "Harmony Borax Works Parking, CA-190, Death Valley National Park, CA, USA",
           "notes": [],
           "duration": "45–60分钟",
-          "address": "Harmony Borax Works, Death Valley National Park",
+          "address": "Harmony Borax Works Parking, CA-190, Death Valley National Park, CA",
           "description": "开阔历史遗址，停车后短距离观景；云量、月光影响观星，注意保暖。",
           "details": [],
           "photos": [
@@ -667,7 +828,13 @@
                 ]
               ]
             }
-          ]
+          ],
+          "next": {
+            "title": "Pahrump住宿区域",
+            "mode": "开车",
+            "time": "约1.5小时",
+            "note": "住宿地址未提供，暂按Pahrump市区估算。"
+          }
         },
         {
           "id": "d3-pahrump",
@@ -676,7 +843,7 @@
           "end": 1185,
           "title": "离园前往 Pahrump（规划约1.5小时）",
           "kind": "drive",
-          "destination": "Pahrump, NV",
+          "destination": "Pahrump, NV, USA",
           "notes": [
             "夜间按官方开放路线行驶，不走未经确认的捷径。"
           ]
@@ -688,13 +855,55 @@
           "end": 1200,
           "title": "入住 Pahrump",
           "kind": "activity",
-          "destination": null,
+          "destination": "Pahrump, NV, USA",
           "notes": [
             "住宿地址待补充。"
           ]
         }
       ],
-      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Bakersfield%2C%20CA&destination=Pahrump%2C%20NV&waypoints=Panamint%20Springs%20Resort%7CMosaic%20Canyon%20Trailhead%7CMesquite%20Flat%20Sand%20Dunes%20Parking%7CHarmony%20Borax%20Works&travelmode=driving"
+      "routes": [
+        {
+          "label": "西侧入园｜Bakersfield → Mosaic Canyon",
+          "stops": [
+            "bakersfield",
+            "panamint",
+            "d3-mosaic"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "沙丘 → Furnace Creek → 观星",
+          "stops": [
+            "d3-mosaic",
+            "d3-dunes",
+            "furnace",
+            "d3-harmony"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "Golden Canyon 备选支线",
+          "stops": [
+            "furnace",
+            "d3-golden",
+            "furnace"
+          ],
+          "mode": "driving",
+          "note": "时间允许且道路开放时。"
+        },
+        {
+          "label": "晚间离园｜Harmony → Pahrump",
+          "stops": [
+            "d3-harmony",
+            "junction",
+            "pahrump"
+          ],
+          "mode": "driving",
+          "note": "Pahrump暂为市区定位；未提供住宿具体地址。"
+        }
+      ]
     },
     {
       "date": "2026-12-28",
@@ -724,7 +933,7 @@
           "end": 495,
           "title": "前往 Death Valley Junction（约45分钟）",
           "kind": "drive",
-          "destination": "Death Valley Junction, CA",
+          "destination": "Death Valley Junction, CA, USA",
           "notes": []
         },
         {
@@ -744,7 +953,7 @@
           "end": 540,
           "title": "前往 Dante’s View（约45分钟）",
           "kind": "drive",
-          "destination": "Dante’s View Parking Lot",
+          "destination": "Dante's View Parking Lot, Dantes View Road, Death Valley National Park, CA, USA",
           "notes": []
         },
         {
@@ -754,10 +963,10 @@
           "end": 585,
           "title": "Dante’s View｜但丁观景台 · 必去",
           "kind": "sight",
-          "destination": "Dante’s View Parking Lot",
+          "destination": "Dante's View Parking Lot, Dantes View Road, Death Valley National Park, CA, USA",
           "notes": [],
           "duration": "45分钟",
-          "address": "Dante’s View Parking Lot",
+          "address": "Dante's View Parking Lot, Dantes View Road, Death Valley National Park, CA",
           "description": "海拔约1,669米，俯瞰死亡谷和恶水盆地；山顶风大，注意保暖。",
           "details": [],
           "photos": [
@@ -770,7 +979,13 @@
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Zabriskie Point",
+            "mode": "开车",
+            "time": "约40–45分钟",
+            "note": ""
+          }
         },
         {
           "id": "d4-zdrive",
@@ -779,7 +994,7 @@
           "end": 630,
           "title": "前往 Zabriskie Point（约45分钟）",
           "kind": "drive",
-          "destination": "Zabriskie Point Parking Lot",
+          "destination": "Zabriskie Point Parking Lot, CA-190, Death Valley National Park, CA, USA",
           "notes": []
         },
         {
@@ -789,10 +1004,10 @@
           "end": 660,
           "title": "Zabriskie Point｜扎布里斯基角 · 必去",
           "kind": "sight",
-          "destination": "Zabriskie Point Parking Lot",
+          "destination": "Zabriskie Point Parking Lot, CA-190, Death Valley National Park, CA, USA",
           "notes": [],
           "duration": "30–45分钟",
-          "address": "Zabriskie Point Parking Lot",
+          "address": "Zabriskie Point Parking Lot, CA-190, Death Valley National Park, CA",
           "description": "金黄侵蚀山丘与波浪纹理；铺装步道上至观景台。安排白天游览。",
           "details": [],
           "photos": [
@@ -805,7 +1020,13 @@
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Badwater Basin",
+            "mode": "开车",
+            "time": "约35–40分钟",
+            "note": ""
+          }
         },
         {
           "id": "d4-bdrive",
@@ -814,7 +1035,7 @@
           "end": 700,
           "title": "沿 Badwater Road 南行（约40分钟）",
           "kind": "drive",
-          "destination": "Badwater Basin Parking Lot",
+          "destination": "Badwater Basin Parking Lot, Badwater Road, Death Valley National Park, CA, USA",
           "notes": []
         },
         {
@@ -824,10 +1045,10 @@
           "end": 760,
           "title": "Badwater Basin｜恶水盆地 · 必去",
           "kind": "sight",
-          "destination": "Badwater Basin Parking Lot",
+          "destination": "Badwater Basin Parking Lot, Badwater Road, Death Valley National Park, CA, USA",
           "notes": [],
           "duration": "60–75分钟",
-          "address": "Badwater Basin Parking Lot",
+          "address": "Badwater Basin Parking Lot, Badwater Road, Death Valley National Park, CA",
           "description": "北美最低点，约−86米；广阔盐地、天然盐结晶，雨后可能有浅水。",
           "details": [],
           "photos": [
@@ -840,7 +1061,13 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Devil’s Golf Course",
+            "mode": "开车",
+            "time": "约15–20分钟",
+            "note": "非铺装支路，仅开放时驶入。"
+          }
         },
         {
           "id": "d4-devdrive",
@@ -849,7 +1076,7 @@
           "end": 780,
           "title": "驶至 Devil’s Golf Course 支路",
           "kind": "drive",
-          "destination": "Devil’s Golf Course",
+          "destination": "Devil's Golf Course, Death Valley National Park, CA, USA",
           "notes": []
         },
         {
@@ -859,10 +1086,10 @@
           "end": 800,
           "title": "Devil’s Golf Course｜魔鬼高尔夫球场 · 若开放",
           "kind": "sight",
-          "destination": "Devil’s Golf Course, Death Valley National Park",
+          "destination": "Devil's Golf Course, Death Valley National Park, CA, USA",
           "notes": [],
           "duration": "15–20分钟",
-          "address": "Devil’s Golf Course, Death Valley National Park",
+          "address": "Devil's Golf Course, Death Valley National Park, CA",
           "description": "粗糙尖锐盐结晶；只在停车区域附近观赏。非铺装支路按当日开放状态决定。",
           "details": [],
           "photos": [
@@ -876,7 +1103,13 @@
               "changes": "图片未修改"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "Artists Drive 入口",
+            "mode": "开车",
+            "time": "约10–15分钟",
+            "note": "午餐后前往，仅开放时安排。"
+          }
         },
         {
           "id": "d4-lunch",
@@ -895,10 +1128,12 @@
           "end": 890,
           "title": "Artist’s Drive & Palette｜艺术家调色盘 · 若开放",
           "kind": "sight",
-          "destination": "Artists Drive Entrance",
-          "notes": [],
+          "destination": "Artists Drive Entrance, Badwater Road, Death Valley National Park, CA, USA",
+          "notes": [
+            "此时段含 Devil’s Golf Course 支路附近 → Artists Drive 入口约10–15分钟车程，余下约45–50分钟走单向景观路及调色盘短停；仅道路开放时安排。"
+          ],
           "duration": "45–60分钟",
-          "address": "Artists Drive Entrance",
+          "address": "Artists Drive Entrance, Badwater Road, Death Valley National Park, CA",
           "description": "约14.5公里单向景观路，矿物形成多彩山体；确认恢复开放才安排。",
           "details": [],
           "photos": [
@@ -912,19 +1147,36 @@
               "changes": "图片未修改"
             }
           ],
+          "optional": true,
+          "next": {
+            "title": "Golden Canyon",
+            "mode": "开车",
+            "time": "出口至步道口约10–20分钟",
+            "note": "前一天已游览则直接开始返LA。"
+          }
+        },
+        {
+          "id": "d4-golden-drive",
+          "title": "Artists Drive 出口 → Golden Canyon（开车约10–20分钟）",
+          "kind": "drive",
+          "destination": "Golden Canyon Trailhead, Badwater Road, Death Valley National Park, CA, USA",
+          "notes": [],
+          "time": "14:50–15:10",
+          "start": 890,
+          "end": 910,
           "optional": true
         },
         {
           "id": "d4-golden",
-          "time": "14:50–15:30",
-          "start": 890,
-          "end": 930,
+          "time": "15:10–15:40",
+          "start": 910,
+          "end": 940,
           "title": "Golden Canyon｜若前日未完成",
           "kind": "sight",
-          "destination": "Golden Canyon Trailhead",
+          "destination": "Golden Canyon Trailhead, Badwater Road, Death Valley National Park, CA, USA",
           "notes": [],
-          "duration": "约40分钟短线",
-          "address": "Golden Canyon Trailhead",
+          "duration": "约30分钟短线折返",
+          "address": "Golden Canyon Trailhead, Badwater Road, Death Valley National Park, CA",
           "description": "长途返程日备选；时间有压力就取消并提前向西离园。",
           "details": [],
           "photos": [
@@ -938,18 +1190,24 @@
               "changes": "图片未修改"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "Biltmore，洛杉矶",
+            "mode": "开车",
+            "time": "约5–6小时",
+            "note": "沿CA-190西侧，含适量休息另留机动。"
+          }
         },
         {
           "id": "d4-return",
-          "time": "15:30左右",
-          "start": 930,
-          "end": 930,
+          "time": "15:40左右",
+          "start": 940,
+          "end": 1300,
           "title": "沿 CA-190 向西返洛杉矶（约5–6小时）",
           "kind": "drive",
-          "destination": "The Biltmore Los Angeles",
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071, USA",
           "notes": [
-            "17:00经过西侧、21:00–22:00到LA均为估算。"
+            "如已看过 Golden Canyon，完成调色盘后直接返程；途经 Furnace Creek / CA-190 西侧，按当日开放路线行驶。"
           ]
         },
         {
@@ -959,13 +1217,48 @@
           "end": 1320,
           "title": "入住 The Biltmore Los Angeles",
           "kind": "activity",
-          "destination": null,
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071, USA",
           "notes": [
             "506 S Grand Ave, Los Angeles, CA 90071；住至12/31。"
           ]
         }
       ],
-      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Pahrump%2C%20NV&destination=The%20Biltmore%20Los%20Angeles&waypoints=Death%20Valley%20Junction%2C%20CA%7CDante%E2%80%99s%20View%20Parking%20Lot%7CZabriskie%20Point%20Parking%20Lot%7CBadwater%20Basin%20Parking%20Lot%7CArtists%20Drive%20Entrance&travelmode=driving"
+      "routes": [
+        {
+          "label": "上午｜Pahrump → Dante’s View → Badwater",
+          "stops": [
+            "pahrump",
+            "junction",
+            "d4-dante",
+            "d4-z",
+            "d4-bad"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "下午条件路线｜盐地 → 调色盘 → 峡谷",
+          "stops": [
+            "d4-bad",
+            "d4-devils",
+            "d4-artist",
+            "d4-golden"
+          ],
+          "mode": "driving",
+          "note": "Devil’s Golf Course、Artists Drive仅正式开放时去；需尊重Artists Drive单向交通。"
+        },
+        {
+          "label": "返LA｜Furnace Creek → CA-190西侧 → Biltmore",
+          "stops": [
+            "d4-golden",
+            "furnace",
+            "panamint",
+            "biltmore"
+          ],
+          "mode": "driving",
+          "note": "按实时开放路线，不使用Badwater Road南段捷径。"
+        }
+      ]
     },
     {
       "date": "2026-12-29",
@@ -982,37 +1275,34 @@
           "time": "08:00–09:00",
           "start": 480,
           "end": 540,
-          "title": "The Biltmore Los Angeles｜比尔特莫酒店",
-          "kind": "sight",
-          "destination": "506 S Grand Ave, Los Angeles, CA 90071",
-          "notes": [],
-          "duration": "约30分钟",
-          "address": "506 S Grand Ave, Los Angeles, CA 90071",
-          "description": "历史酒店，欣赏古典大堂与室内建筑；先确认访客可进入区域。",
-          "details": [],
-          "photos": [
-            {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Biltmore_Hotel_(lobby),_Schultze_%26_Weaver,_Architects_1922.jpg/960px-Biltmore_Hotel_(lobby),_Schultze_%26_Weaver,_Architects_1922.jpg",
-              "alt": "The Biltmore Los Angeles 大堂",
-              "credit": "Michael J. Locke",
-              "source": "https://commons.wikimedia.org/wiki/File:Biltmore%20Hotel%20(lobby),%20Schultze%20%26%20Weaver,%20Architects%201922.jpg",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "changes": "图片未修改"
-            }
+          "title": "早餐、准备出门",
+          "kind": "activity",
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071, USA",
+          "notes": [
+            "08:00–09:00 在酒店吃早餐；09:00 出门，前往 Angels Flight 下端入口。"
           ]
         },
         {
-          "id": "d5-angel",
-          "time": "09:00–09:30",
+          "id": "d5-angel-walk",
+          "title": "步行至 Angels Flight 下端站（约10–15分钟）",
+          "kind": "drive",
+          "destination": "351 S Hill St, Los Angeles, CA 90013, USA",
+          "notes": [],
+          "time": "09:00–09:15",
           "start": 540,
-          "end": 570,
+          "end": 555
+        },
+        {
+          "id": "d5-angel",
+          "time": "09:15–09:45",
+          "start": 555,
+          "end": 585,
           "title": "Angels Flight Railway｜飞翔天使铁路",
           "kind": "sight",
-          "destination": "351 S Hill St, Los Angeles, CA",
+          "destination": "351 S Hill St, Los Angeles, CA 90013, USA",
           "notes": [],
           "duration": "约30分钟",
-          "address": "351 S Hill St, Los Angeles, CA",
+          "address": "351 S Hill St, Los Angeles, CA 90013",
           "description": "《爱乐之城 La La Land》同款取景地🚋，被称为全世界最短的缆车铁路。不要走楼梯上去，可在楼梯下端入口直接乘车 round trip（往返）。营业时间、票价以官网为准。",
           "details": [],
           "photos": [
@@ -1025,21 +1315,39 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Grand Central Market",
+            "mode": "步行",
+            "time": "约2–5分钟",
+            "note": ""
+          }
+        },
+        {
+          "id": "d5-market-walk",
+          "title": "过街步行至 Grand Central Market（约2–5分钟）",
+          "kind": "drive",
+          "destination": "317 S Broadway, Los Angeles, CA 90013, USA",
+          "notes": [],
+          "time": "09:45–09:50",
+          "start": 585,
+          "end": 590
         },
         {
           "id": "d5-market",
-          "time": "09:30–10:30",
-          "start": 570,
-          "end": 630,
+          "time": "09:50–10:35",
+          "start": 590,
+          "end": 635,
           "title": "Grand Central Market｜中央市场",
           "kind": "sight",
-          "destination": "317 S Broadway, Los Angeles, CA",
+          "destination": "317 S Broadway, Los Angeles, CA 90013, USA",
           "notes": [],
-          "duration": "约60分钟",
-          "address": "317 S Broadway, Los Angeles, CA",
+          "duration": "约45分钟",
+          "address": "317 S Broadway, Los Angeles, CA 90013",
           "description": "百年美食市场，咖啡和小吃；摊位营业时间各异。",
-          "details": [],
+          "details": [
+            "从 Angels Flight 下端站过 Hill Street，步行2–5分钟抵达市场西入口；导航地址仍为洛杉矶 317 S Broadway。"
+          ],
           "photos": [
             {
               "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Grand_Central_Market.jpg/960px-Grand_Central_Market.jpg",
@@ -1050,29 +1358,35 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Little Tokyo",
+            "mode": "步行",
+            "time": "约20分钟",
+            "note": ""
+          }
         },
         {
           "id": "d5-walk",
-          "time": "10:30–10:50",
-          "start": 630,
-          "end": 650,
+          "time": "10:35–10:55",
+          "start": 635,
+          "end": 655,
           "title": "步行前往 Little Tokyo（约20分钟）",
           "kind": "drive",
-          "destination": "Japanese Village Plaza",
+          "destination": "335 E 2nd St, Los Angeles, CA 90012, USA",
           "notes": []
         },
         {
           "id": "d5-little",
-          "time": "10:50–12:15",
-          "start": 650,
+          "time": "10:55–12:15",
+          "start": 655,
           "end": 735,
           "title": "Little Tokyo｜小东京、午餐",
           "kind": "sight",
-          "destination": "335 E 2nd St, Los Angeles, CA",
+          "destination": "335 E 2nd St, Los Angeles, CA 90012, USA",
           "notes": [],
-          "duration": "约75分钟",
-          "address": "335 E 2nd St, Los Angeles, CA",
+          "duration": "约80分钟（含午餐）",
+          "address": "335 E 2nd St, Los Angeles, CA 90012",
           "description": "日式餐厅、甜品与商店，重点游览 Japanese Village Plaza。",
           "details": [],
           "photos": [
@@ -1085,7 +1399,13 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Greystone Mansion",
+            "mode": "打车",
+            "time": "约35–60分钟",
+            "note": ""
+          }
         },
         {
           "id": "d5-bhdrive",
@@ -1094,7 +1414,7 @@
           "end": 780,
           "title": "打车前往 Beverly Hills（约45分钟）",
           "kind": "drive",
-          "destination": "Greystone Mansion & Gardens",
+          "destination": "905 Loma Vista Dr, Beverly Hills, CA 90210, USA",
           "notes": []
         },
         {
@@ -1104,10 +1424,10 @@
           "end": 840,
           "title": "Greystone Mansion & Gardens｜灰石庄园",
           "kind": "sight",
-          "destination": "905 Loma Vista Dr, Beverly Hills, CA",
+          "destination": "905 Loma Vista Dr, Beverly Hills, CA 90210, USA",
           "notes": [],
           "duration": "45–60分钟",
-          "address": "905 Loma Vista Dr, Beverly Hills, CA",
+          "address": "905 Loma Vista Dr, Beverly Hills, CA 90210",
           "description": "欧式庄园、花园、喷泉与山坡观景；确认当天开放时间。",
           "details": [],
           "photos": [
@@ -1121,7 +1441,13 @@
               "changes": "图片未修改"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "Beverly Hills Sign",
+            "mode": "打车",
+            "time": "约10–15分钟",
+            "note": ""
+          }
         },
         {
           "id": "d5-signride",
@@ -1130,7 +1456,7 @@
           "end": 855,
           "title": "打车至 Beverly Gardens Park",
           "kind": "drive",
-          "destination": "Beverly Hills Sign",
+          "destination": "Beverly Hills Sign, Beverly Gardens Park, 9439 Santa Monica Blvd, Beverly Hills, CA 90210, USA",
           "notes": []
         },
         {
@@ -1140,10 +1466,10 @@
           "end": 870,
           "title": "Beverly Hills Sign｜比弗利山庄标志",
           "kind": "sight",
-          "destination": "9439 Santa Monica Blvd, Beverly Hills, CA",
+          "destination": "Beverly Hills Sign, Beverly Gardens Park, 9439 Santa Monica Blvd, Beverly Hills, CA 90210, USA",
           "notes": [],
           "duration": "约15分钟",
-          "address": "9439 Santa Monica Blvd, Beverly Hills, CA",
+          "address": "Beverly Hills Sign, Beverly Gardens Park, 9439 Santa Monica Blvd, Beverly Hills, CA 90210",
           "description": "Beverly Gardens Park内城市地标。",
           "details": [],
           "photos": [
@@ -1156,44 +1482,35 @@
               "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Two Rodeo Drive",
+            "mode": "步行",
+            "time": "约10分钟",
+            "note": ""
+          }
         },
         {
-          "id": "d5-palms",
-          "time": "14:30–14:45",
-          "start": 870,
-          "end": 885,
-          "title": "S Palm Dr｜笔直棕榈大道拍照点",
-          "kind": "sight",
-          "destination": "S Palm Dr & Burton Way, Beverly Hills, CA",
+          "id": "d5-rodeo-walk",
+          "title": "步行至 Rodeo Drive / Two Rodeo（约10分钟）",
+          "kind": "drive",
+          "destination": "Two Rodeo Drive, 9480 Dayton Way, Beverly Hills, CA 90210, USA",
           "notes": [],
-          "duration": "10–15分钟",
-          "address": "S Palm Dr, Beverly Hills, CA 90212",
-          "description": "笔直的棕榈大道，街景拍照很出片，是比弗利山庄值得打卡的拍照点。请在人行道或安全合法位置拍摄，不要站在车道中央。",
-          "details": [],
-          "photos": [
-            {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Palms_on_Rodeo_Drive_in_Hollywood.jpg/960px-Palms_on_Rodeo_Drive_in_Hollywood.jpg",
-              "alt": "Beverly Hills 棕榈树街景",
-              "credit": "Ariel E Barry",
-              "source": "https://commons.wikimedia.org/wiki/File:Palms%20on%20Rodeo%20Drive%20in%20Hollywood.jpg",
-              "license": "CC BY-SA 3.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-              "changes": "图片未修改"
-            }
-          ]
+          "time": "14:30–14:40",
+          "start": 870,
+          "end": 880
         },
         {
           "id": "d5-rodeo",
-          "time": "14:45–15:45",
-          "start": 885,
-          "end": 945,
+          "time": "14:40–15:20",
+          "start": 880,
+          "end": 920,
           "title": "Rodeo Drive｜罗迪欧大道",
           "kind": "sight",
-          "destination": "Two Rodeo Drive, Beverly Hills, CA",
+          "destination": "Two Rodeo Drive, 9480 Dayton Way, Beverly Hills, CA 90210, USA",
           "notes": [],
-          "duration": "约60分钟",
-          "address": "Two Rodeo Drive, Beverly Hills, CA",
+          "duration": "约40分钟",
+          "address": "Two Rodeo Drive, 9480 Dayton Way, Beverly Hills, CA 90210",
           "description": "重点看Two Rodeo Drive欧式建筑和精品店外观。",
           "details": [],
           "photos": [
@@ -1206,66 +1523,121 @@
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "S Palm Dr",
+            "mode": "打车",
+            "time": "约10–15分钟",
+            "note": ""
+          }
+        },
+        {
+          "id": "d5-palms-ride",
+          "title": "打车至 S Palm Dr（约10–15分钟）",
+          "kind": "drive",
+          "destination": "S Palm Dr & Charleville Blvd, Beverly Hills, CA 90212, USA",
+          "notes": [],
+          "time": "15:20–15:35",
+          "start": 920,
+          "end": 935
+        },
+        {
+          "id": "d5-palms",
+          "time": "15:35–15:50",
+          "start": 935,
+          "end": 950,
+          "title": "S Palm Dr｜笔直棕榈大道拍照点",
+          "kind": "sight",
+          "destination": "S Palm Dr & Charleville Blvd, Beverly Hills, CA 90212, USA",
+          "notes": [],
+          "duration": "10–15分钟",
+          "address": "S Palm Dr & Charleville Blvd, Beverly Hills, CA 90212",
+          "description": "笔直的棕榈大道，街景拍照很出片，是比弗利山庄值得打卡的拍照点。请在人行道或安全合法位置拍摄，不要站在车道中央。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Palms_on_Rodeo_Drive_in_Hollywood.jpg/960px-Palms_on_Rodeo_Drive_in_Hollywood.jpg",
+              "alt": "比弗利山庄棕榈大道风格参考（Rodeo Drive拍摄，非S Palm Dr实景）",
+              "credit": "Ariel E Barry",
+              "source": "https://commons.wikimedia.org/wiki/File:Palms%20on%20Rodeo%20Drive%20in%20Hollywood.jpg",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "changes": "风格参考图：拍摄于Rodeo Drive"
+            }
+          ],
+          "next": {
+            "title": "Melrose Paul Smith 粉墙",
+            "mode": "打车",
+            "time": "约20–25分钟",
+            "note": ""
+          }
         },
         {
           "id": "d5-melrose",
-          "time": "15:45–16:00",
-          "start": 945,
-          "end": 960,
-          "title": "打车前往 Melrose Avenue",
+          "time": "15:50–16:15",
+          "start": 950,
+          "end": 975,
+          "title": "打车前往 Melrose 粉墙（约20–25分钟）",
           "kind": "drive",
-          "destination": "8221 Melrose Ave, Los Angeles, CA",
+          "destination": "Paul Smith, 8221 Melrose Ave, Los Angeles, CA 90046, USA",
           "notes": []
         },
         {
           "id": "d5-melrose-stop",
-          "time": "16:00–17:00",
-          "start": 960,
+          "time": "16:15–17:00",
+          "start": 975,
           "end": 1020,
           "title": "Melrose Avenue｜梅尔罗斯大道、粉红墙",
           "kind": "sight",
-          "destination": "8221 Melrose Ave, Los Angeles, CA 90046",
+          "destination": "Paul Smith, 8221 Melrose Ave, Los Angeles, CA 90046, USA",
           "notes": [],
-          "duration": "45–60分钟",
-          "address": "8221 Melrose Ave, Los Angeles, CA 90046",
-          "description": "潮牌、独立店与 Paul Smith Pink Wall。",
+          "duration": "约45分钟",
+          "address": "Paul Smith, 8221 Melrose Ave, Los Angeles, CA 90046",
+          "description": "Paul Smith 经典粉红墙：大面积纯粉色外墙与白色手写招牌，很适合拍人像、留白构图和街头穿搭。先拍粉墙，再逛附近店铺。",
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Melrose_Avenue_at_Oxford,_Los_Angeles.jpg/960px-Melrose_Avenue_at_Oxford,_Los_Angeles.jpg",
-              "alt": "Melrose Avenue 梅尔罗斯大道",
-              "credit": "Downtowngal",
-              "source": "https://commons.wikimedia.org/wiki/File:Melrose%20Avenue%20at%20Oxford,%20Los%20Angeles.jpg",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "changes": "图片未修改"
+              "src": "./images/melrose-pink-wall.jpg",
+              "alt": "Melrose 经典 Paul Smith 粉红墙与白色招牌",
+              "credit": "ChildofMidnight",
+              "source": "https://commons.wikimedia.org/wiki/File:Paul_Smith_facade.jpg",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+              "changes": "缩略图；未调色或裁剪"
             }
-          ]
+          ],
+          "next": {
+            "title": "The Grove",
+            "mode": "打车",
+            "time": "约10–20分钟",
+            "note": ""
+          }
         },
         {
           "id": "d5-grove-drive",
-          "time": "17:00–17:15",
+          "time": "17:00–17:20",
           "start": 1020,
-          "end": 1035,
-          "title": "前往 The Grove",
+          "end": 1040,
+          "title": "打车前往 The Grove（约10–20分钟）",
           "kind": "drive",
-          "destination": "The Grove, 189 The Grove Dr",
+          "destination": "189 The Grove Dr, Los Angeles, CA 90036, USA",
           "notes": []
         },
         {
           "id": "d5-grove",
-          "time": "17:15–19:30",
-          "start": 1035,
+          "time": "17:20–19:30",
+          "start": 1040,
           "end": 1170,
           "title": "The Grove & Original Farmers Market｜购物、晚餐",
           "kind": "sight",
-          "destination": "189 The Grove Dr, Los Angeles, CA",
+          "destination": "189 The Grove Dr, Los Angeles, CA 90036, USA",
           "notes": [],
-          "duration": "1.5–2小时",
-          "address": "189 The Grove Dr, Los Angeles, CA",
+          "duration": "约2小时10分钟（含晚餐）",
+          "address": "189 The Grove Dr, Los Angeles, CA 90036",
           "description": "露天购物中心、喷泉、复古电车及农夫市场；营业时间出发前确认。",
-          "details": [],
+          "details": [
+            "The Grove 与 Original Farmers Market 之间步行约5–10分钟。农夫市场地址：6333 W 3rd St, Los Angeles, CA 90036。"
+          ],
           "photos": [
             {
               "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/THE_GROVE_Los_Angeles.jpg/960px-THE_GROVE_Los_Angeles.jpg",
@@ -1276,7 +1648,23 @@
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Urban Light",
+            "mode": "打车",
+            "time": "约10–15分钟",
+            "note": ""
+          }
+        },
+        {
+          "id": "d5-urban-ride",
+          "title": "打车前往 Urban Light（约10–15分钟）",
+          "kind": "drive",
+          "destination": "Urban Light, 5905 Wilshire Blvd, Los Angeles, CA 90036, USA",
+          "notes": [],
+          "time": "19:30–19:45",
+          "start": 1170,
+          "end": 1185
         },
         {
           "id": "d5-urban",
@@ -1285,10 +1673,10 @@
           "end": 1215,
           "title": "Urban Light｜城市之光",
           "kind": "sight",
-          "destination": "5905 Wilshire Blvd, Los Angeles, CA",
+          "destination": "Urban Light, 5905 Wilshire Blvd, Los Angeles, CA 90036, USA",
           "notes": [],
           "duration": "20–30分钟",
-          "address": "5905 Wilshire Blvd, Los Angeles, CA",
+          "address": "Urban Light, 5905 Wilshire Blvd, Los Angeles, CA 90036",
           "description": "202盏复古路灯组成的户外装置，不需进入 LACMA。",
           "details": [],
           "photos": [
@@ -1301,20 +1689,78 @@
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Biltmore",
+            "mode": "打车",
+            "time": "约25–45分钟",
+            "note": ""
+          }
         },
         {
           "id": "d5-return",
-          "time": "20:30以后",
-          "start": 1230,
-          "end": 1230,
-          "title": "返回 The Biltmore Los Angeles",
+          "time": "20:15–21:00",
+          "start": 1215,
+          "end": 1260,
+          "title": "打车返回 Biltmore（约25–45分钟）",
           "kind": "drive",
-          "destination": "The Biltmore Los Angeles",
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071, USA",
           "notes": []
         }
       ],
-      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Biltmore%20Los%20Angeles&destination=Urban%20Light&waypoints=Angels%20Flight%20Railway%7CGrand%20Central%20Market%7CJapanese%20Village%20Plaza%7CGreystone%20Mansion%20%26%20Gardens%7CBeverly%20Hills%7CThe%20Grove&travelmode=driving"
+      "routes": [
+        {
+          "label": "上午步行｜酒店 → 天使铁路 → 中央市场 → 小东京",
+          "stops": [
+            "biltmore",
+            "d5-angel",
+            "d5-market",
+            "d5-little"
+          ],
+          "mode": "walking",
+          "note": ""
+        },
+        {
+          "label": "打车｜小东京 → Greystone → Beverly Hills Sign",
+          "stops": [
+            "d5-little",
+            "d5-grey",
+            "d5-sign"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "步行｜Beverly Hills Sign → Two Rodeo",
+          "stops": [
+            "d5-sign",
+            "d5-rodeo"
+          ],
+          "mode": "walking",
+          "note": ""
+        },
+        {
+          "label": "打车｜Rodeo → S Palm Dr → 粉墙 → The Grove",
+          "stops": [
+            "d5-rodeo",
+            "d5-palms",
+            "d5-melrose-stop",
+            "d5-grove"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "晚间｜The Grove → Urban Light → 酒店",
+          "stops": [
+            "d5-grove",
+            "d5-urban",
+            "biltmore"
+          ],
+          "mode": "driving",
+          "note": ""
+        }
+      ]
     },
     {
       "date": "2026-12-30",
@@ -1323,8 +1769,8 @@
       "route": "Biltmore → Getty → UCLA → Hollywood → Griffith Observatory",
       "place": "洛杉矶 · 盖蒂与日落",
       "intro": [
-        "Getty Center 为必去；免费但需预约，建议10:00 AM时段，余票以官方预约页为准。",
-        "徒步上天文台需缩减/取消 UCLA；保留 UCLA 则打车上山。目标16:15前抵达天文台，日落约16:50为规划估值。"
+        "Getty 门票已预约，按订单入场；行程暂按10:00安排。",
+        "保留 UCLA 校园与午餐，之后打车前往 Hollywood；从 Lake Hollywood Park 直接打车上天文台。目标16:15抵达，日落约16:50为规划估值。"
       ],
       "items": [
         {
@@ -1344,7 +1790,7 @@
           "end": 585,
           "title": "打车前往 Getty Center（预留约1小时）",
           "kind": "drive",
-          "destination": "Getty Center",
+          "destination": "Getty Center, 1200 Getty Center Dr, Los Angeles, CA 90049, USA",
           "notes": []
         },
         {
@@ -1354,29 +1800,109 @@
           "end": 750,
           "title": "Getty Center｜盖蒂中心 · 必去",
           "kind": "sight",
-          "destination": "1200 Getty Center Dr, Los Angeles, CA",
+          "destination": "Getty Center, 1200 Getty Center Dr, Los Angeles, CA 90049, USA",
           "notes": [
-            "官方预约入口：https://www.getty.edu/visit/center/",
-            "建议预约12/30 10:00 AM；以实际可选时段为准。"
+            "门票已预约；本页按10:00入场排程，实际以订单时段为准。"
           ],
           "duration": "约2.5小时（含接驳）",
-          "address": "1200 Getty Center Dr, Los Angeles, CA",
-          "description": "白色现代建筑、Central Garden、露台、城市全景及艺术展览。免费、需预约。",
-          "details": [
-            "官方预约入口：https://www.getty.edu/visit/center/",
-            "建议预约12/30 10:00 AM；以实际可选时段为准。"
-          ],
+          "address": "Getty Center, 1200 Getty Center Dr, Los Angeles, CA 90049",
+          "description": "名作真迹、白色建筑、Robert Irwin 中央花园与山顶城市全景。门票已预约。",
+          "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Getty_Center.jpg/960px-Getty_Center.jpg",
-              "alt": "盖蒂中心远景",
-              "credit": "Theshibboleth",
-              "source": "https://commons.wikimedia.org/wiki/File:Getty_Center.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "src": "./images/getty-garden.jpg",
+              "alt": "Getty 中央花园、杜鹃迷宫水池与白色建筑",
+              "credit": "Photo: Andreas Praefcke",
+              "source": "https://commons.wikimedia.org/wiki/File:Getty_Center_central_garden.jpg",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+              "changes": "缩略图；未调色或裁剪"
+            },
+            {
+              "src": "./images/getty-irises.jpg",
+              "alt": "梵高《鸢尾花》，1889，Getty 馆藏",
+              "credit": "Vincent van Gogh",
+              "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Irises_-_Google_Art_Project.jpg",
+              "license": "Public domain",
+              "licenseUrl": null,
+              "changes": "缩略图；未调色或裁剪"
             }
-          ]
+          ],
+          "guideSections": [
+            {
+              "title": "名作真迹｜必看清单（按展厅找）",
+              "items": [
+                "梵高《鸢尾花 Irises》（1889）｜西馆 W204 为官方导览图参考位置。Getty 代表藏品，观察厚涂笔触与蓝紫色花瓣。1990年入藏；1987年的5,390万美元是此前拍卖成交价，并非 Getty 购入价。",
+                "莫奈《干草堆：雪景，清晨》（1891）与《晨光中的鲁昂大教堂入口》（1894）｜官方艺术导览列西馆 W204；重点看同一景物中光线与色彩的变化。",
+                "雷诺阿《漫步 The Promenade》（1870）｜列入西馆印象派寻画清单，到访时请向服务台确认陈列位置。",
+                "伦勃朗《伦勃朗的笑 Rembrandt Laughing》｜约1628年的早期铜板油画自画像，2013年入藏。年轻的画家放松带笑；官方导览图参考位置为东馆 E205。",
+                "展陈提醒：2026-12-20查询时，上述五幅作品的馆藏网页均标为 Not currently on view。展厅号是官方导览参考，不是12/30展出承诺；到馆先向服务台确认，未展出则把时间留给其他开放展厅。"
+              ]
+            },
+            {
+              "title": "户外艺术与花园",
+              "items": [
+                "《坐姿红衣主教 Seated Cardinal》｜Giacomo Manzù，1975–1977年青铜雕塑；官方户外雕塑导览位置为南馆二层外的 South Terrace。",
+                "Central Garden｜Robert Irwin 设计的“活的艺术品”。顺着溪流与步道走到中央水池，池内是杜鹃迷宫，四周有花坛、瀑布与九重葛花架。",
+                "Cactus Garden｜从东、西馆之间的南端观景区看仙人掌和洛杉矶全景，天气通透时可远望太平洋。"
+              ]
+            },
+            {
+              "title": "📷 出片点位",
+              "items": [
+                "南馆楼梯与回廊：找弧线、栏杆与低角度仰拍构图，避开人流。",
+                "中央花园水池：用水面倒影、杜鹃迷宫与花坛拍出画境感；这里不是莫奈睡莲池。",
+                "山顶露台与仙人掌花园上方：拍白色建筑、城市天际线和远处海岸。",
+                "回廊光影：观察格栅投影和几何光斑，形状随季节、天气及时间变化。若另日安排下午，可试15:00前后与日落光线；本次10:00–12:30游览，日落留给 Griffith Observatory。"
+              ]
+            },
+            {
+              "title": "当天参观顺序",
+              "items": [
+                "到馆先确认名作是否展出 → 西馆印象派 / 开放展厅 → 东馆伦勃朗（若展出）→ 南侧露台雕塑 → 中央花园与观景台；12:30前返回接驳下山。"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Getty 馆内地图",
+              "url": "https://www.getty.edu/visit/downloads/getty_center_map.pdf"
+            },
+            {
+              "label": "《鸢尾花》",
+              "url": "https://www.getty.edu/art/collection/object/103JNH"
+            },
+            {
+              "label": "《干草堆》",
+              "url": "https://www.getty.edu/art/collection/object/103RK8"
+            },
+            {
+              "label": "《鲁昂大教堂》",
+              "url": "https://www.getty.edu/art/collection/object/108HGY"
+            },
+            {
+              "label": "《漫步》",
+              "url": "https://www.getty.edu/art/collection/object/103RJJ"
+            },
+            {
+              "label": "《伦勃朗的笑》",
+              "url": "https://www.getty.edu/art/collection/object/103QTM"
+            },
+            {
+              "label": "花园指南",
+              "url": "https://www.getty.edu/visit/center/top-things-to-do/gardens/"
+            },
+            {
+              "label": "户外雕塑",
+              "url": "https://www.getty.edu/art/installation_highlights/previews/outdoor_sculpture.html"
+            }
+          ],
+          "next": {
+            "title": "UCLA Royce Hall",
+            "mode": "打车",
+            "time": "约20–30分钟",
+            "note": "先乘园内接驳下山约10–20分钟（排队另计）；预留在Getty游览的末段。"
+          }
         },
         {
           "id": "d6-ucla-drive",
@@ -1385,7 +1911,7 @@
           "end": 780,
           "title": "前往 UCLA（约30分钟）",
           "kind": "drive",
-          "destination": "Royce Hall UCLA",
+          "destination": "Royce Hall, 10745 Dickson Ct, Los Angeles, CA 90095, USA",
           "notes": []
         },
         {
@@ -1393,14 +1919,20 @@
           "time": "13:00–14:00",
           "start": 780,
           "end": 840,
-          "title": "UCLA｜加州大学洛杉矶分校",
+          "title": "UCLA｜校园打卡、找午餐",
           "kind": "sight",
-          "destination": "Royce Hall, UCLA, 10745 Dickson Ct, Los Angeles, CA",
-          "notes": [],
-          "duration": "45–60分钟",
-          "address": "Royce Hall, UCLA, 10745 Dickson Ct, Los Angeles, CA",
-          "description": "看 Royce Hall、Powell Library 与主广场；简单午餐。徒步方案可缩短/取消。",
-          "details": [],
+          "destination": "Royce Hall, 10745 Dickson Ct, Los Angeles, CA 90095, USA",
+          "notes": [
+            "午餐先找 Ackerman Union；校内店铺寒假营业需当天确认，未营业时在 Westwood 找简餐。"
+          ],
+          "duration": "约1小时（含午餐）",
+          "address": "Royce Hall, 10745 Dickson Ct, Los Angeles, CA 90095",
+          "description": "看 Royce Hall、Powell Library 与主广场，并在 UCLA 找午餐点。",
+          "details": [
+            "打车在 Royce Hall 前的 10745 Dickson Court 旗杆附近下车；不要选后侧 340 Royce Drive。",
+            "Royce Hall ↔ Powell Library 步行约3–5分钟；Royce Hall → Ackerman Union 步行约8–10分钟。",
+            "午餐候选：Ackerman Union（308 Westwood Plaza, Los Angeles, CA 90095）的餐饮区。预留约30分钟简餐，14:00离开校园。"
+          ],
           "photos": [
             {
               "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/2019_UCLA_Royce_Hall_and_Haines_Hall.jpg/960px-2019_UCLA_Royce_Hall_and_Haines_Hall.jpg",
@@ -1412,7 +1944,22 @@
               "changes": "图片未修改"
             }
           ],
-          "optional": true
+          "sources": [
+            {
+              "label": "Royce Hall 官方到达指引",
+              "url": "https://cap.ucla.edu/royce-hall"
+            },
+            {
+              "label": "Ackerman Union 餐饮与营业信息",
+              "url": "https://www.asucla.ucla.edu/ucla/ackerman-union"
+            }
+          ],
+          "next": {
+            "title": "TCL Chinese Theatre",
+            "mode": "打车",
+            "time": "约35–60分钟",
+            "note": ""
+          }
         },
         {
           "id": "d6-hollywooddrive",
@@ -1421,7 +1968,7 @@
           "end": 875,
           "title": "前往 Hollywood（约35分钟）",
           "kind": "drive",
-          "destination": "TCL Chinese Theatre",
+          "destination": "TCL Chinese Theatre, 6925 Hollywood Blvd, Los Angeles, CA 90028, USA",
           "notes": []
         },
         {
@@ -1431,10 +1978,10 @@
           "end": 905,
           "title": "Hollywood Walk of Fame｜好莱坞星光大道",
           "kind": "sight",
-          "destination": "6925 Hollywood Blvd, Los Angeles, CA",
+          "destination": "TCL Chinese Theatre, 6925 Hollywood Blvd, Los Angeles, CA 90028, USA",
           "notes": [],
           "duration": "30–45分钟",
-          "address": "6925 Hollywood Blvd, Los Angeles, CA",
+          "address": "TCL Chinese Theatre, 6925 Hollywood Blvd, Los Angeles, CA 90028",
           "description": "重点看 TCL Chinese Theatre 手印脚印及 Dolby Theatre，不走完整条大道。",
           "details": [],
           "photos": [
@@ -1447,7 +1994,13 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Lake Hollywood Park",
+            "mode": "打车",
+            "time": "约20–30分钟",
+            "note": ""
+          }
         },
         {
           "id": "d6-signride",
@@ -1456,7 +2009,7 @@
           "end": 925,
           "title": "打车前往 Lake Hollywood Park",
           "kind": "drive",
-          "destination": "Lake Hollywood Park",
+          "destination": "Lake Hollywood Park, 3160 Canyon Lake Dr, Los Angeles, CA 90068, USA",
           "notes": []
         },
         {
@@ -1466,12 +2019,14 @@
           "end": 945,
           "title": "Hollywood Sign｜好莱坞标志",
           "kind": "sight",
-          "destination": "3160 Canyon Lake Dr / 3115 Canyon Lake Dr, Los Angeles, CA",
+          "destination": "Lake Hollywood Park, 3160 Canyon Lake Dr, Los Angeles, CA 90068, USA",
           "notes": [],
           "duration": "20–30分钟",
-          "address": "3160 Canyon Lake Dr / 3115 Canyon Lake Dr, Los Angeles, CA",
+          "address": "Lake Hollywood Park：3160 Canyon Lake Dr, Los Angeles, CA 90068；附近 Lookout：3115 Canyon Lake Dr",
           "description": "Lake Hollywood Park与Hollywood Sign Lookout相邻，可步行串联拍照。",
-          "details": [],
+          "details": [
+            "导航固定到 Lake Hollywood Park，两个拍照点之间步行约5–10分钟；不把两个门牌拼在同一条导航地址中。"
+          ],
           "photos": [
             {
               "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hollywood-sign.jpg/960px-Hollywood-sign.jpg",
@@ -1482,17 +2037,25 @@
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Griffith Observatory",
+            "mode": "打车",
+            "time": "约25–40分钟",
+            "note": ""
+          }
         },
         {
           "id": "d6-obdrive",
           "time": "15:45–16:15",
           "start": 945,
           "end": 975,
-          "title": "前往 Griffith Observatory（约30分钟，交通可能延误）",
+          "title": "打车上山至 Griffith Observatory（预留约30分钟）",
           "kind": "drive",
-          "destination": "Griffith Observatory",
-          "notes": []
+          "destination": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027, USA",
+          "notes": [
+            "上车定位天文台建筑前的官方上下客区域；拥堵时按司机与现场引导停靠。"
+          ]
         },
         {
           "id": "d6-ob",
@@ -1501,15 +2064,15 @@
           "end": 1095,
           "title": "Griffith Observatory｜天文台、日落与夜景",
           "kind": "sight",
-          "destination": "2800 E Observatory Rd, Los Angeles, CA",
+          "destination": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027, USA",
           "notes": [
-            "天黑后乘 DASH 公交或打车下山。"
+            "直接打车上山；看完夜景后打车或乘 DASH 下山。"
           ],
           "duration": "约2小时",
-          "address": "2800 E Observatory Rd, Los Angeles, CA",
+          "address": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027",
           "description": "欣赏城市全景、好莱坞标志、日落和夜景；室外免费，天象馆另收费。",
           "details": [
-            "天黑后乘 DASH 公交或打车下山。"
+            "打车目的地：2800 E Observatory Rd, Los Angeles, CA 90027；无需安排 Fern Dell 徒步上山。"
           ],
           "photos": [
             {
@@ -1522,42 +2085,12 @@
               "changes": "图片未修改"
             }
           ],
-          "alternatives": [
-            {
-              "title": "方案 A｜Fern Dell 徒步上山（缩减 UCLA）",
-              "rows": [
-                [
-                  "行程调整",
-                  "缩短或取消 UCLA，把时间留给徒步。"
-                ],
-                [
-                  "路线",
-                  "Fern Dell Nature Trail 沿 East Observatory / Observatory Trail 上山，约1.75公里，预留45–60分钟。"
-                ],
-                [
-                  "目标",
-                  "争取16:00前抵达天文台；天黑后乘 DASH 或打车下山。"
-                ]
-              ]
-            },
-            {
-              "title": "方案 B｜打车上山（保留 UCLA）",
-              "rows": [
-                [
-                  "15:45左右",
-                  "从 Lake Hollywood 直接打车去天文台，留意拥堵。"
-                ],
-                [
-                  "目标",
-                  "争取16:15前到达观景区看日落。"
-                ],
-                [
-                  "下山",
-                  "DASH 公交或打车。"
-                ]
-              ]
-            }
-          ]
+          "next": {
+            "title": "山下晚餐 / Biltmore",
+            "mode": "打车",
+            "time": "直达酒店约30–50分钟",
+            "note": ""
+          }
         },
         {
           "id": "d6-dinner",
@@ -1570,13 +2103,53 @@
           "notes": []
         }
       ],
-      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Biltmore%20Los%20Angeles&destination=Griffith%20Observatory&waypoints=Getty%20Center%7CRoyce%20Hall%20UCLA%7CTCL%20Chinese%20Theatre%7CLake%20Hollywood%20Park&travelmode=driving"
+      "routes": [
+        {
+          "label": "上午｜酒店 → Getty → UCLA",
+          "stops": [
+            "biltmore",
+            "d6-getty",
+            "d6-ucla"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "校园步行｜Royce Hall → Ackerman午餐",
+          "stops": [
+            "d6-ucla",
+            "ackerman"
+          ],
+          "mode": "walking",
+          "note": ""
+        },
+        {
+          "label": "下午打车｜UCLA → Hollywood → 天文台",
+          "stops": [
+            "ackerman",
+            "d6-walk",
+            "d6-sign",
+            "d6-ob"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "晚间打车｜天文台 → 酒店",
+          "stops": [
+            "d6-ob",
+            "biltmore"
+          ],
+          "mode": "driving",
+          "note": ""
+        }
+      ]
     },
     {
       "date": "2026-12-31",
       "weekday": "周四",
       "title": "Santa Monica → Venice Beach → LAX",
-      "route": "Biltmore（退房寄存行李）→ Santa Monica → Venice → LAX",
+      "route": "Biltmore → Santa Monica → Venice → Biltmore取行李 → LAX",
       "place": "海岸线 · 返程",
       "intro": [
         "退房时先向 Biltmore 确认并寄存行李，出发机场前回酒店取件。若需回 Downtown，取消 Playa del Rey，并按交通情况缩短 Venice。",
@@ -1590,7 +2163,7 @@
           "end": 570,
           "title": "起床、早餐、退房并寄存行李",
           "kind": "activity",
-          "destination": null,
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071, USA",
           "notes": [
             "确认酒店寄存并保存取件凭证。"
           ]
@@ -1602,7 +2175,7 @@
           "end": 630,
           "title": "前往 Santa Monica（预留约1小时）",
           "kind": "drive",
-          "destination": "Santa Monica Pier",
+          "destination": "Santa Monica Pier, 200 Santa Monica Pier, Santa Monica, CA 90401, USA",
           "notes": []
         },
         {
@@ -1612,10 +2185,10 @@
           "end": 750,
           "title": "Santa Monica｜圣莫尼卡海滩与码头",
           "kind": "sight",
-          "destination": "200 Santa Monica Pier, Santa Monica, CA",
+          "destination": "Santa Monica Pier, 200 Santa Monica Pier, Santa Monica, CA 90401, USA",
           "notes": [],
           "duration": "约2小时",
-          "address": "200 Santa Monica Pier, Santa Monica, CA",
+          "address": "Santa Monica Pier, 200 Santa Monica Pier, Santa Monica, CA 90401",
           "description": "按序游览66号公路终点、Santa Monica Pier、Pacific Park与海滩。",
           "details": [],
           "photos": [
@@ -1628,7 +2201,13 @@
               "licenseUrl": null,
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Venice Beach",
+            "mode": "打车",
+            "time": "约20–30分钟",
+            "note": "先在海边午餐，再打车；若全程沿海步行约50–60分钟，主行程按打车安排。"
+          }
         },
         {
           "id": "d7-lunch",
@@ -1647,25 +2226,25 @@
           "end": 840,
           "title": "前往 Venice Beach（约30分钟）",
           "kind": "drive",
-          "destination": "Venice Skatepark",
+          "destination": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA 90291, USA",
           "notes": []
         },
         {
           "id": "d7-venice",
-          "time": "14:00–15:30",
+          "time": "14:00–15:00",
           "start": 840,
-          "end": 930,
+          "end": 900,
           "title": "Venice Beach｜威尼斯海滩",
           "kind": "sight",
-          "destination": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA",
+          "destination": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA 90291, USA",
           "notes": [
-            "如果要回 Biltmore 取行李，提前离开并取消 Playa del Rey。"
+            "15:00出发回 Biltmore 取行李，为跨年夜交通留出余量。"
           ],
-          "duration": "1–1.5小时",
-          "address": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA",
+          "duration": "约1小时",
+          "address": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA 90291",
           "description": "游览滑板公园、海滨步道和 Muscle Beach；不去 Venice Canals。",
           "details": [
-            "如果要回 Biltmore 取行李，提前离开并取消 Playa del Rey。"
+            "依次看 Skatepark → 海滨步道 → Muscle Beach，各点之间步行约5–10分钟；不去 Venice Canals。"
           ],
           "photos": [
             {
@@ -1677,54 +2256,78 @@
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
               "changes": "图片未修改"
             }
-          ]
+          ],
+          "next": {
+            "title": "Biltmore取行李",
+            "mode": "打车",
+            "time": "约45–75分钟",
+            "note": ""
+          }
+        },
+        {
+          "id": "d7-hotel-ride",
+          "title": "Venice → Biltmore（打车约45–75分钟）",
+          "kind": "drive",
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071, USA",
+          "notes": [],
+          "time": "15:00–16:15",
+          "start": 900,
+          "end": 975
         },
         {
           "id": "d7-playa",
-          "time": "15:30–16:00",
+          "time": "备选｜仅行李改存西侧时",
           "start": 930,
           "end": 960,
           "title": "Playa del Rey｜备选海滩（行李在西侧时）",
           "kind": "sight",
-          "destination": "Playa del Rey Beach, Los Angeles, CA",
-          "notes": [],
+          "destination": "Playa del Rey Beach, Playa del Rey, Los Angeles, CA 90293, USA",
+          "notes": [
+            "与回 Biltmore 的主方案互斥，不叠加。Venice → Playa del Rey 打车约20–30分钟，游览约30分钟，再取行李去机场。"
+          ],
           "duration": "约30分钟",
-          "address": "Playa del Rey Beach, Los Angeles, CA",
+          "address": "Playa del Rey Beach, Playa del Rey, Los Angeles, CA 90293",
           "description": "距离机场较近、相对安静；只有时间允许且无需回 Downtown 取行李时前往。",
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG/960px-Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
-              "alt": "威尼斯海滩步道",
-              "credit": "Blake Everett",
-              "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "src": "./images/playa-del-rey.jpg",
+              "alt": "Playa del Rey 海滩与海上晚霞",
+              "credit": "Sdkb",
+              "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Toes_Beach,_Playa_del_Ray,_Los_Angeles.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
-          "optional": true
+          "optional": true,
+          "next": {
+            "title": "LAX（仅西侧寄存方案）",
+            "mode": "打车",
+            "time": "约15–30分钟",
+            "note": ""
+          }
         },
         {
           "id": "d7-bag",
-          "time": "16:00–17:00",
-          "start": 960,
-          "end": 1020,
-          "title": "取行李：返回 Biltmore，或已确认的西侧寄存点",
+          "time": "16:15–16:30",
+          "start": 975,
+          "end": 990,
+          "title": "在 Biltmore 取寄存行李",
           "kind": "drive",
-          "destination": "The Biltmore Los Angeles",
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071, USA",
           "notes": [
             "若回 Downtown 取件，取消 Playa del Rey；按交通留足返程缓冲。"
           ]
         },
         {
           "id": "d7-lax",
-          "time": "17:00–18:00",
-          "start": 1020,
+          "time": "16:30–18:00",
+          "start": 990,
           "end": 1080,
-          "title": "前往 LAX，目标18:00前抵达",
+          "title": "Biltmore → LAX（打车约45–90分钟，目标18:00到达）",
           "kind": "drive",
-          "destination": "Los Angeles International Airport",
+          "destination": "Los Angeles International Airport, 1 World Way, Los Angeles, CA 90045, USA",
           "notes": [
             "车程是估算，交通不确定时提前离开海边。"
           ]
@@ -1742,7 +2345,30 @@
           ]
         }
       ],
-      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Biltmore%20Los%20Angeles&destination=Los%20Angeles%20International%20Airport&waypoints=Santa%20Monica%20Pier%7CVenice%20Skatepark%7CPlaya%20del%20Rey%20Beach&travelmode=driving"
+      "routes": [
+        {
+          "label": "海岸 → 酒店取行李 → LAX（主方案）",
+          "stops": [
+            "biltmore",
+            "d7-santa",
+            "d7-venice",
+            "biltmore",
+            "lax"
+          ],
+          "mode": "driving",
+          "note": ""
+        },
+        {
+          "label": "Playa del Rey 备选支线",
+          "stops": [
+            "d7-venice",
+            "d7-playa",
+            "lax"
+          ],
+          "mode": "driving",
+          "note": "仅确认行李已改存西侧时使用；不与回Biltmore方案叠加。"
+        }
+      ]
     }
   ],
   "sections": [
@@ -1832,17 +2458,17 @@
         [
           "12/26",
           "1晚",
-          "1008 Radcliffe Ave, Bakersfield, CA 93305"
+          "1008 Radcliffe Ave, Bakersfield, CA 93305（已确认）"
         ],
         [
           "12/27",
           "1晚",
-          "Pahrump, NV（地址待补）"
+          "Pahrump, NV（具体地址尚未提供）"
         ],
         [
           "12/28–12/31",
           "3晚",
-          "The Biltmore · 506 S Grand Ave, Los Angeles, CA 90071"
+          "The Biltmore · 506 S Grand Ave, Los Angeles, CA 90071（已确认）"
         ],
         [
           "合计",
@@ -1850,7 +2476,9 @@
           "四个住宿地；31日退房后寄存并取回行李"
         ]
       ],
-      "paragraphs": []
+      "paragraphs": [
+        "Bakersfield、Biltmore住宿已确认；Getty门票已预约。Pahrump暂保留城市定位。"
+      ]
     },
     {
       "title": "长途车程参考",
@@ -1961,12 +2589,12 @@
       "url": "https://quickmap.dot.ca.gov/"
     },
     {
-      "status": "免费 · 预约余票待确认",
+      "status": "已预约 · 查看参观信息",
       "label": "Getty Center 官方参观与预约",
       "url": "https://www.getty.edu/visit/center/"
     },
     {
-      "status": "交通与徒步",
+      "status": "打车上下山",
       "label": "Griffith Observatory 交通指南",
       "url": "https://griffithobservatory.lacity.gov/visit/getting-here/"
     },
@@ -1995,28 +2623,16 @@
           "title": "确认 Visalia 住宿地址"
         },
         {
-          "id": "prep-0-1",
-          "title": "确认 Bakersfield 住宿"
-        },
-        {
-          "id": "prep-0-2",
-          "title": "确认 Pahrump 住宿地址"
-        },
-        {
-          "id": "prep-0-3",
-          "title": "确认 Biltmore 三晚住宿及31日行李寄存"
-        },
-        {
-          "id": "prep-0-4",
-          "title": "预约12/30 Getty Center（建议10:00）"
-        },
-        {
           "id": "prep-0-5",
           "title": "确认 Davorn’s Place 圣诞营业时间"
         },
         {
           "id": "prep-0-6",
           "title": "确认25日中午超市营业时间"
+        },
+        {
+          "id": "prep-luggage-biltmore",
+          "title": "确认12/31 Biltmore行李寄存与取件时间"
         }
       ]
     },
@@ -2096,5 +2712,48 @@
       ]
     }
   ],
-  "optional": []
+  "optional": [],
+  "locations": {
+    "biltmore": "506 S Grand Ave, Los Angeles, CA 90071, USA",
+    "visalia": "Visalia, CA, USA",
+    "bakersfield": "1008 Radcliffe Ave, Bakersfield, CA 93305, USA",
+    "pahrump": "Pahrump, NV, USA",
+    "lax": "Los Angeles International Airport, 1 World Way, Los Angeles, CA 90045, USA",
+    "ash": "Ash Mountain Entrance Station, Generals Highway, Sequoia National Park, CA, USA",
+    "furnace": "Furnace Creek Visitor Center, Death Valley National Park, CA 92328, USA",
+    "junction": "Death Valley Junction, CA, USA",
+    "panamint": "Panamint Springs Resort, 40440 CA-190, Death Valley, CA 92328, USA",
+    "museum": "Giant Forest Museum, Generals Highway, Sequoia National Park, CA 93262, USA",
+    "sherman": "General Sherman Tree Main Trailhead and Parking, Wolverton Road, Sequoia National Park, CA, USA",
+    "moro": "Moro Rock Trail Parking, Crescent Meadow Road, Sequoia National Park, CA, USA",
+    "mosaic": "Mosaic Canyon Trailhead, Mosaic Canyon Road, Death Valley National Park, CA, USA",
+    "dunes": "Mesquite Flat Sand Dunes Parking, CA-190, Death Valley National Park, CA, USA",
+    "golden": "Golden Canyon Trailhead, Badwater Road, Death Valley National Park, CA, USA",
+    "harmony": "Harmony Borax Works Parking, CA-190, Death Valley National Park, CA, USA",
+    "dante": "Dante's View Parking Lot, Dantes View Road, Death Valley National Park, CA, USA",
+    "zabriskie": "Zabriskie Point Parking Lot, CA-190, Death Valley National Park, CA, USA",
+    "badwater": "Badwater Basin Parking Lot, Badwater Road, Death Valley National Park, CA, USA",
+    "devils": "Devil's Golf Course, Death Valley National Park, CA, USA",
+    "artists": "Artists Drive Entrance, Badwater Road, Death Valley National Park, CA, USA",
+    "angel": "351 S Hill St, Los Angeles, CA 90013, USA",
+    "market": "317 S Broadway, Los Angeles, CA 90013, USA",
+    "little": "335 E 2nd St, Los Angeles, CA 90012, USA",
+    "greystone": "905 Loma Vista Dr, Beverly Hills, CA 90210, USA",
+    "bh-sign": "Beverly Hills Sign, Beverly Gardens Park, 9439 Santa Monica Blvd, Beverly Hills, CA 90210, USA",
+    "palms": "S Palm Dr & Charleville Blvd, Beverly Hills, CA 90212, USA",
+    "rodeo": "Two Rodeo Drive, 9480 Dayton Way, Beverly Hills, CA 90210, USA",
+    "melrose": "Paul Smith, 8221 Melrose Ave, Los Angeles, CA 90046, USA",
+    "grove": "189 The Grove Dr, Los Angeles, CA 90036, USA",
+    "farmers": "6333 W 3rd St, Los Angeles, CA 90036, USA",
+    "urban": "Urban Light, 5905 Wilshire Blvd, Los Angeles, CA 90036, USA",
+    "getty": "Getty Center, 1200 Getty Center Dr, Los Angeles, CA 90049, USA",
+    "ucla": "Royce Hall, 10745 Dickson Ct, Los Angeles, CA 90095, USA",
+    "ackerman": "Ackerman Union, 308 Westwood Plaza, Los Angeles, CA 90095, USA",
+    "hollywood": "TCL Chinese Theatre, 6925 Hollywood Blvd, Los Angeles, CA 90028, USA",
+    "lake": "Lake Hollywood Park, 3160 Canyon Lake Dr, Los Angeles, CA 90068, USA",
+    "observatory": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027, USA",
+    "santa": "Santa Monica Pier, 200 Santa Monica Pier, Santa Monica, CA 90401, USA",
+    "venice": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA 90291, USA",
+    "playa": "Playa del Rey Beach, Playa del Rey, Los Angeles, CA 90293, USA"
+  }
 }

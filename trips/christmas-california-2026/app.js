@@ -21,6 +21,16 @@ function maps(destination, label = '导航 ↗') {
   link.setAttribute('aria-label', label + '：' + destination);
   return link;
 }
+function routeUrl(route) {
+  const stops = route.stops.map(key => {
+    const destination = data.locations[key] || data.days.flatMap(day => day.items).find(item => item.id === key)?.destination;
+    if (!destination) throw new Error('Missing route location: ' + key);
+    return destination;
+  });
+  const params = new URLSearchParams({ api: '1', origin: stops[0], destination: stops[stops.length - 1], travelmode: route.mode });
+  if (stops.length > 2) params.set('waypoints', stops.slice(1, -1).join('|'));
+  return 'https://www.google.com/maps/dir/?' + params.toString();
+}
 try {
   const saved = JSON.parse(localStorage.getItem(KEY));
   if (saved && typeof saved === 'object') {
@@ -72,10 +82,19 @@ function sightDetails(item) {
   const details = el('details', 'sight-details');
   details.append(el('summary', '', '景点详情 · 介绍 / 地址 / 注意事项'));
   const content = el('div', 'detail-content');
-  for (const photo of item.photos || []) content.append(photoFigure(photo));
+  const gallery = el('div', (item.photos || []).length > 1 ? 'photo-gallery' : '');
+  for (const photo of item.photos || []) gallery.append(photoFigure(photo));
+  content.append(gallery);
   content.append(el('p', 'description', item.description));
   content.append(el('p', 'address', '位置：' + item.address));
   for (const text of item.details || []) content.append(el('p', 'detail-note', text));
+  for (const section of item.guideSections || []) {
+    const guide = el('section', 'art-guide');
+    guide.append(el('h4', '', section.title));
+    const list = el('ul');
+    section.items.forEach(text => list.append(el('li', '', text)));
+    guide.append(list); content.append(guide);
+  }
   const parking = el('div', 'parking-list');
   parking.append(el('h4', '', '停车'));
   for (const option of item.parking || []) {
@@ -131,7 +150,8 @@ function entry(item) {
     body.append(notes);
   }
   if (item.next) {
-    body.append(el('p', 'next-stop', `${item.next.mode === '步行' ? '步行' : '下一站车程'} → ${item.next.title}：${item.next.time}（预计）`));
+    body.append(el('p', 'next-stop', `${item.next.mode} → ${item.next.title}：${item.next.time}（规划估算）`));
+    if (item.next.note) body.append(el('p', 'planning-note', item.next.note));
   }
   row.append(label, body);
   return row;
@@ -175,7 +195,14 @@ function renderDay() {
   badge.id = 'day-count';
   meta.append(el('span', '', day.route), badge);
   heading.append(meta);
-  if (day.mapUrl) heading.append(externalLink('打开当日路线地图 ↗', day.mapUrl, 'day-map-link'));
+  const routes = el('div', 'route-links');
+  for (const route of day.routes || []) {
+    const line = el('div');
+    line.append(externalLink(route.label + ' ↗', routeUrl(route), 'day-map-link'));
+    if (route.note) line.append(el('p', 'planning-note', route.note));
+    routes.append(line);
+  }
+  heading.append(routes);
   if (day.intro.length) {
     const intro = el('div', 'intro');
     day.intro.forEach(text => intro.append(el('p', '', text)));
