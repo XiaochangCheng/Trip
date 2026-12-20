@@ -185,13 +185,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sequoia_National_Park_-_Tunnel_Rock_front.JPG/960px-Sequoia_National_Park_-_Tunnel_Rock_front.JPG",
+              "src": "./images/d2-rock-classic-0.jpg",
               "alt": "Tunnel Rock 隧道岩",
               "credit": "Daniel Mayer (Mav)",
               "source": "https://commons.wikimedia.org/wiki/File:Sequoia%20National%20Park%20-%20Tunnel%20Rock%20front.JPG",
               "license": "CC BY-SA 3.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -226,13 +226,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/General_Sherman_Tree-Sequoia_National_Park.jpg/960px-General_Sherman_Tree-Sequoia_National_Park.jpg",
-              "alt": "美洲杉国家公园的谢尔曼将军树",
-              "credit": "Elijah Lubetkin",
-              "source": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree-Sequoia_National_Park.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "src": "./images/general-sherman-classic.jpg",
+              "alt": "谢尔曼将军树正面全景，巨型树干与 General Sherman 标牌",
+              "credit": "Daniel G. Rego",
+              "source": "https://commons.wikimedia.org/wiki/File:General_Sherman_Sequoia_Tree.jpg",
+              "license": "CC0",
+              "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -257,13 +257,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Sequoya_National_forest_Giant_Forest_en2016_(33).JPG/960px-Sequoya_National_forest_Giant_Forest_en2016_(33).JPG",
-              "alt": "Congress Trail 巨型美洲杉林",
-              "credit": "Enrique Dans",
-              "source": "https://commons.wikimedia.org/wiki/File:Sequoya%20National%20forest%20Giant%20Forest%20en2016%20(33).JPG",
-              "license": "CC BY 2.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-              "changes": "图片未修改"
+              "src": "./images/congress-senate.jpg",
+              "alt": "Congress Trail 的 The Senate 巨杉群",
+              "credit": "dconvertini",
+              "source": "https://commons.wikimedia.org/wiki/File:Sequoia_National_Park,_2022_28.jpg",
+              "license": "CC BY-SA 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -349,13 +349,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Moro_Rock_-steps-9Sept2008.jpg/960px-Moro_Rock_-steps-9Sept2008.jpg",
+              "src": "./images/d2-moro-classic-0.jpg",
               "alt": "莫罗岩顶端花岗岩步道与台阶",
               "credit": "Danny Covell（Birdyland）",
               "source": "https://commons.wikimedia.org/wiki/File:Moro_Rock_-steps-9Sept2008.jpg",
               "license": "CC BY 3.0",
               "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "optional": true,
@@ -391,13 +391,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Sequoia_Tunnel_Log_P4260934.jpg/960px-Sequoia_Tunnel_Log_P4260934.jpg",
+              "src": "./images/d2-log-classic-0.jpg",
               "alt": "Sequoia Tunnel Log 树洞公路",
               "credit": "Alexander Migl",
               "source": "https://commons.wikimedia.org/wiki/File:Sequoia%20Tunnel%20Log%20P4260934.jpg",
               "license": "CC BY-SA 4.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "optional": true,
@@ -460,13 +460,13 @@
           ],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Crescent_Meadow.jpg/960px-Crescent_Meadow.jpg",
+              "src": "./images/d2-crescent-classic-0.jpg",
               "alt": "Crescent Meadow 新月草甸",
               "credit": "Davigoli（原摄影）",
               "source": "https://commons.wikimedia.org/wiki/File:Crescent%20Meadow.jpg",
               "license": "公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "notes": [
@@ -647,13 +647,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg/960px-Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
+              "src": "./images/d3-mosaic-classic-0.jpg",
               "alt": "Mosaic Canyon 狭窄峡谷中的岩层",
               "credit": "National Park Service / U.S. National Archives",
               "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
               "license": "美国联邦政府作品，公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -688,13 +688,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mesquite_Flat_Sand_Dunes.jpg/960px-Mesquite_Flat_Sand_Dunes.jpg",
+              "src": "./images/d3-dunes-classic-0.jpg",
               "alt": "梅斯基特平地沙丘",
               "credit": "National Park Service",
               "source": "https://commons.wikimedia.org/wiki/File:Mesquite_Flat_Sand_Dunes.jpg",
               "license": "美国联邦政府作品，公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -740,13 +740,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg/960px-Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "src": "./images/d3-golden-classic-0.jpg",
               "alt": "Golden Canyon 的红色岩壁",
               "credit": "National Park Service / U.S. National Archives",
               "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
               "license": "美国联邦政府作品，公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "optional": true,
@@ -784,13 +784,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg/960px-Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
+              "src": "./images/d3-harmony-classic-0.jpg",
               "alt": "Harmony Borax Works 硼砂矿遗址",
               "credit": "National Park Service / U.S. National Archives",
               "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
               "license": "美国联邦政府作品，公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "alternatives": [
@@ -971,13 +971,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dante's_View_at_Death_Valley_NP_in_CA.jpg/960px-Dante's_View_at_Death_Valley_NP_in_CA.jpg",
+              "src": "./images/d4-dante-classic-0.jpg",
               "alt": "但丁观景台俯瞰死亡谷",
               "credit": "Jeff Hollett",
               "source": "https://commons.wikimedia.org/wiki/File:Dante's_View_at_Death_Valley_NP_in_CA.jpg",
               "license": "CC0 1.0",
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1012,13 +1012,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg/960px-Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
+              "src": "./images/d4-z-classic-0.jpg",
               "alt": "扎布里斯基角的彩色侵蚀山丘",
               "credit": "Jeff Hollett",
               "source": "https://commons.wikimedia.org/wiki/File:Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
               "license": "CC0 1.0",
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1053,13 +1053,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Badwater_Basin_in_Death_Valley.jpg/960px-Badwater_Basin_in_Death_Valley.jpg",
-              "alt": "恶水盆地盐地与远处山脉",
-              "credit": "Dasturias",
-              "source": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_in_Death_Valley.jpg",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "changes": "图片未修改"
+              "src": "./images/badwater-salt-polygons.jpg",
+              "alt": "Badwater Basin 经典多边形盐地与远山",
+              "credit": "Nickwebber",
+              "source": "https://commons.wikimedia.org/wiki/File:Badwater_(247367949).jpeg",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1094,13 +1094,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Devils_Golf_Course,_Death_Valley_National_Park.jpg/960px-Devils_Golf_Course,_Death_Valley_National_Park.jpg",
+              "src": "./images/d4-devils-classic-0.jpg",
               "alt": "Devil’s Golf Course 盐结晶",
               "credit": "National Park Service / Kurt Moses",
               "source": "https://commons.wikimedia.org/wiki/File:Devils%20Golf%20Course,%20Death%20Valley%20National%20Park.jpg",
               "license": "公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "optional": true,
@@ -1138,13 +1138,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DeathValley_Artist's_Palette.jpg/960px-DeathValley_Artist's_Palette.jpg",
+              "src": "./images/d4-artist-classic-0.jpg",
               "alt": "Artist’s Palette 艺术家调色盘的彩色山体",
               "credit": "National Park Service",
               "source": "https://commons.wikimedia.org/wiki/File:DeathValley_Artist's_Palette.jpg",
               "license": "美国联邦政府作品，公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "optional": true,
@@ -1181,13 +1181,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg/960px-Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "src": "./images/d4-golden-classic-0.jpg",
               "alt": "Golden Canyon 的红色岩壁",
               "credit": "National Park Service / U.S. National Archives",
               "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
               "license": "美国联邦政府作品，公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "optional": true,
@@ -1307,13 +1307,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg/960px-Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg",
+              "src": "./images/d5-angel-classic-0.jpg",
               "alt": "洛杉矶市中心的飞翔天使铁路",
               "credit": "Dietmar Rabich",
               "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg",
               "license": "CC BY-SA 4.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1350,13 +1350,13 @@
           ],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Grand_Central_Market.jpg/960px-Grand_Central_Market.jpg",
+              "src": "./images/d5-market-classic-0.jpg",
               "alt": "Grand Central Market",
               "credit": "Visitor7",
               "source": "https://commons.wikimedia.org/wiki/File:Grand%20Central%20Market.jpg",
               "license": "CC BY-SA 3.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1391,13 +1391,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/11-11-06-LittleTokyo-scene.jpg/960px-11-11-06-LittleTokyo-scene.jpg",
-              "alt": "Little Tokyo Japanese Village Plaza",
-              "credit": "Bobak Ha’Eri",
-              "source": "https://commons.wikimedia.org/wiki/File:11-11-06-LittleTokyo-scene.jpg",
-              "license": "CC BY-SA 2.5",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
-              "changes": "图片未修改"
+              "src": "./images/little-tokyo-lanterns.jpg",
+              "alt": "小东京 Japanese Village Plaza 红白灯笼与步行街",
+              "credit": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+              "source": "https://commons.wikimedia.org/wiki/File:Japanese_Village_Plaza,_Little_Tokyo_(19293489684).jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1432,13 +1432,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Greystone_Mansion.JPG/960px-Greystone_Mansion.JPG",
+              "src": "./images/d5-grey-classic-0.jpg",
               "alt": "Greystone Mansion",
               "credit": "Los Angeles",
               "source": "https://commons.wikimedia.org/wiki/File:Greystone%20Mansion.JPG",
               "license": "CC BY-SA 3.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "optional": true,
@@ -1474,13 +1474,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Beverly_Hills_sign_in_park.jpg/960px-Beverly_Hills_sign_in_park.jpg",
+              "src": "./images/d5-sign-classic-0.jpg",
               "alt": "Beverly Hills Sign 与公园水景",
               "credit": "AramilFeraxa",
               "source": "https://commons.wikimedia.org/wiki/File:Beverly%20Hills%20sign%20in%20park.jpg",
               "license": "CC BY 4.0",
               "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1515,13 +1515,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rodeo_Drive_Beverly_Hills.jpg/960px-Rodeo_Drive_Beverly_Hills.jpg",
+              "src": "./images/d5-rodeo-classic-0.jpg",
               "alt": "Rodeo Drive 罗迪欧大道街景",
               "credit": "Prayitno",
               "source": "https://commons.wikimedia.org/wiki/File:Rodeo%20Drive%20Beverly%20Hills.jpg",
               "license": "CC BY 2.0",
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1554,17 +1554,7 @@
           "address": "S Palm Dr & Charleville Blvd, Beverly Hills, CA 90212",
           "description": "笔直的棕榈大道，街景拍照很出片，是比弗利山庄值得打卡的拍照点。请在人行道或安全合法位置拍摄，不要站在车道中央。",
           "details": [],
-          "photos": [
-            {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Palms_on_Rodeo_Drive_in_Hollywood.jpg/960px-Palms_on_Rodeo_Drive_in_Hollywood.jpg",
-              "alt": "比弗利山庄棕榈大道风格参考（Rodeo Drive拍摄，非S Palm Dr实景）",
-              "credit": "Ariel E Barry",
-              "source": "https://commons.wikimedia.org/wiki/File:Palms%20on%20Rodeo%20Drive%20in%20Hollywood.jpg",
-              "license": "CC BY-SA 3.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-              "changes": "风格参考图：拍摄于Rodeo Drive"
-            }
-          ],
+          "photos": [],
           "next": {
             "title": "Melrose Paul Smith 粉墙",
             "mode": "打车",
@@ -1597,13 +1587,13 @@
           "details": [],
           "photos": [
             {
-              "src": "./images/melrose-pink-wall.jpg",
-              "alt": "Melrose 经典 Paul Smith 粉红墙与白色招牌",
-              "credit": "ChildofMidnight",
-              "source": "https://commons.wikimedia.org/wiki/File:Paul_Smith_facade.jpg",
-              "license": "CC BY 3.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-              "changes": "缩略图；未调色或裁剪"
+              "src": "https://images.squarespace-cdn.com/content/v1/542032d5e4b0968055ce5118/1728918891429-FHUI17LG5BI8MLZI20AC/PaulSmith_Garruppo_102723_571.jpg?format=1000w",
+              "alt": "Paul Smith 经典粉墙转角与双面白色招牌",
+              "credit": "摄影 © Genevieve Garruppo · Standard Architecture",
+              "source": "https://www.standardarchitecture.com/work/paul-smith-melrose",
+              "license": null,
+              "licenseUrl": null,
+              "changes": "来源网站图片，未修改"
             }
           ],
           "next": {
@@ -1640,13 +1630,13 @@
           ],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/THE_GROVE_Los_Angeles.jpg/960px-THE_GROVE_Los_Angeles.jpg",
+              "src": "./images/d5-grove-classic-0.jpg",
               "alt": "The Grove 复古电车",
               "credit": "Prayitno",
               "source": "https://commons.wikimedia.org/wiki/File:THE%20GROVE%20Los%20Angeles.jpg",
               "license": "CC BY 2.0",
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -1681,13 +1671,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Woman_in_Los_Angeles_County_Museum_of_Art_-_2019.jpg/960px-Woman_in_Los_Angeles_County_Museum_of_Art_-_2019.jpg",
-              "alt": "Urban Light 路灯装置及访客",
-              "credit": "Prayitno",
-              "source": "https://commons.wikimedia.org/wiki/File:Woman%20in%20Los%20Angeles%20County%20Museum%20of%20Art%20-%202019.jpg",
-              "license": "CC BY 2.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-              "changes": "图片未修改"
+              "src": "https://www-images.lacma.org/s3fs-public/contextual/styles/me_full_width_1x/public/events/2019-12/SF2485_3%20%282%29__jpg/4176.webp?VersionId=NpDsi_8kOU5eEyPvY_cIY7Gmp4yOA4lV&itok=FRU2GQ-n&h=1125072c",
+              "alt": "Urban Light 蓝调夜景中的完整灯阵",
+              "credit": "照片 © Museum Associates/LACMA；作品 © Chris Burden / The Chris Burden Estate and ARS",
+              "source": "https://www.lacma.org/art/exhibition/chris-burden-urban-light",
+              "license": null,
+              "licenseUrl": null,
+              "changes": "LACMA 官方图片，未修改"
             }
           ],
           "next": {
@@ -1819,10 +1809,10 @@
               "changes": "缩略图；未调色或裁剪"
             },
             {
-              "src": "./images/getty-irises.jpg",
-              "alt": "梵高《鸢尾花》，1889，Getty 馆藏",
+              "src": "./images/getty-irises-1889.jpg",
+              "alt": "梵高《鸢尾花》1889，Getty 馆藏横幅花园画作",
               "credit": "Vincent van Gogh",
-              "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Irises_-_Google_Art_Project.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Irises_1889.jpg",
               "license": "Public domain",
               "licenseUrl": null,
               "changes": "缩略图；未调色或裁剪"
@@ -1935,13 +1925,13 @@
           ],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/2019_UCLA_Royce_Hall_and_Haines_Hall.jpg/960px-2019_UCLA_Royce_Hall_and_Haines_Hall.jpg",
-              "alt": "UCLA Royce Hall and Haines Hall",
-              "credit": "Beyond My Ken",
-              "source": "https://commons.wikimedia.org/wiki/File:2019%20UCLA%20Royce%20Hall%20and%20Haines%20Hall.jpg",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "changes": "图片未修改"
+              "src": "./images/ucla-royce-hall.jpg",
+              "alt": "UCLA Royce Hall 正面双塔与拱廊",
+              "credit": "NativeForeigner",
+              "source": "https://commons.wikimedia.org/wiki/File:Royce_Hall_edit.jpg",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "sources": [
@@ -1986,13 +1976,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Hollywood_Walk_of_Fame,_Hollywood,_California.jpg/960px-Hollywood_Walk_of_Fame,_Hollywood,_California.jpg",
+              "src": "./images/d6-walk-classic-0.jpg",
               "alt": "Hollywood Walk of Fame 星光大道",
               "credit": "Ken Lund",
               "source": "https://commons.wikimedia.org/wiki/File:Hollywood%20Walk%20of%20Fame,%20Hollywood,%20California.jpg",
               "license": "CC BY-SA 2.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -2029,13 +2019,13 @@
           ],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hollywood-sign.jpg/960px-Hollywood-sign.jpg",
+              "src": "./images/d6-sign-classic-0.jpg",
               "alt": "好莱坞标志",
               "credit": "Minkelhof",
               "source": "https://commons.wikimedia.org/wiki/File:Hollywood-sign.jpg",
               "license": "CC0 1.0",
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -2076,13 +2066,13 @@
           ],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/GriffithObservatory.jpg/960px-GriffithObservatory.jpg",
-              "alt": "格里菲斯天文台",
-              "credit": "Wheelofphotos",
-              "source": "https://commons.wikimedia.org/wiki/File:GriffithObservatory.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "src": "./images/griffith-sunset.jpg",
+              "alt": "格里菲斯天文台圆顶、落日与洛杉矶城市全景",
+              "credit": "TobyJohn2506",
+              "source": "https://commons.wikimedia.org/wiki/File:Griffith_Observatory,_Los_Angeles.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -2193,13 +2183,13 @@
           "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Santa_Monica_Pier_(35839393296).jpg/960px-Santa_Monica_Pier_(35839393296).jpg",
+              "src": "./images/d7-santa-classic-0.jpg",
               "alt": "圣莫尼卡码头和海岸",
               "credit": "National Park Service / Connar L’Ecuyer",
               "source": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(35839393296).jpg",
               "license": "美国联邦政府作品，公有领域",
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
@@ -2248,13 +2238,13 @@
           ],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG/960px-Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
-              "alt": "威尼斯海滩步道",
-              "credit": "Blake Everett",
-              "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
+              "src": "./images/venice-skatepark.jpg",
+              "alt": "Venice Beach 滑板碗池、棕榈树和海岸",
+              "credit": "Jukka from HELSINKI, Finland",
+              "source": "https://commons.wikimedia.org/wiki/File:Pool_(32100805326).jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "next": {
