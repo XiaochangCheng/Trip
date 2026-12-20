@@ -1,651 +1,197 @@
 {
   "title": "2026 圣诞加州旅行行程",
-  "verifiedAt": "2026-12-18",
-  "planningNote": "时间表沿用已确定方案；车程、日出日落和步行时长为规划估算。景点详情默认收起；标有“备选／若开放”的项目按当天情况决定。",
+  "verifiedAt": "2026-12-20",
+  "planningNote": "所有加州行程时间为PST；纽约航班时间为EST。车程与步行时长为估算。道路查询日期仅为快照，不保证旅行日期开放；出发前及当天复核NPS。展开景点可查看代表图片、介绍、地址与导航。",
   "days": [
     {
       "date": "2026-12-25",
       "weekday": "周五",
-      "title": "洛杉矶 → 死亡谷 · 圣诞夜观星",
-      "route": "LAX → Furnace Creek → Harmony Borax Works",
-      "place": "抵达 · 观星",
+      "title": "抵达洛杉矶 → Visalia",
+      "route": "LAX → Visalia",
+      "place": "抵达 · 转场",
       "intro": [
-        "住宿：Furnace Creek 附近，连续住两晚。当天不再安排其他景点。",
-        "不需要在机场取车，由伙伴接机，或打车前往集合地点。",
-        "圣诞节餐厅、超市可能提前关门；按下方两个方案择一安排晚餐、观星和入住。"
+        "加州行程时间均为PST；EWR时间为纽约EST。伙伴接机或打车集合，不在机场取车。",
+        "补给全部安排在中午长途自驾前；Visalia住宿地址待补充，当天不另排景点。"
       ],
       "items": [
         {
+          "id": "d1-flight",
+          "time": "07:59–11:18",
+          "start": 479,
+          "end": 678,
           "title": "EWR → LAX · AS289",
           "kind": "activity",
           "destination": null,
           "notes": [
-            "直飞，6小时19分钟。07:59为纽约EST；11:18为洛杉矶PST。"
-          ],
-          "id": "ca26-25-01",
-          "time": "07:59–11:18",
-          "start": 479,
-          "end": 678
+            "直飞约6小时19分；抵达时间为PST。"
+          ]
         },
         {
-          "title": "与旅行伙伴集合、午餐、购买补给",
+          "id": "d1-meet",
+          "time": "11:30–12:30",
+          "start": 690,
+          "end": 750,
+          "title": "集合、午餐",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-25-02",
-          "time": "11:30–13:00",
-          "start": 690,
-          "end": 780
+          "notes": []
         },
         {
-          "title": "自驾前往死亡谷，途中休息",
-          "kind": "drive",
+          "id": "d1-shop",
+          "time": "12:30–13:15",
+          "start": 750,
+          "end": 795,
+          "title": "超市采购饮水、早餐、三明治、水果、零食与保暖用品",
+          "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-25-03",
-          "time": "13:00–19:00",
-          "start": 780,
-          "end": 1140
+          "notes": [
+            "至少准备前两天补给；确认圣诞节营业时间。"
+          ]
         },
         {
-          "title": "Harmony Borax Works｜硼砂矿遗址",
+          "id": "d1-drive",
+          "time": "13:15–17:30",
+          "start": 795,
+          "end": 1050,
+          "title": "自驾前往 Visalia（预留3.5–4.5小时，途中休息）",
+          "kind": "drive",
+          "destination": "Visalia, CA",
+          "notes": []
+        },
+        {
+          "id": "d1-dinner",
+          "time": "17:30–19:00",
+          "start": 1050,
+          "end": 1140,
+          "title": "Davorn’s Place｜泰国、越南及老挝风味餐厅",
           "kind": "sight",
-          "duration": "45–60分钟",
-          "address": "Harmony Borax Works, Death Valley National Park",
-          "destination": "Harmony Borax Works, Death Valley National Park",
-          "description": "死亡谷观星地点，白天是采矿遗址，夜间视野开阔，不需要长距离徒步。",
+          "destination": "Davorn’s Place Visalia",
+          "notes": [
+            "官网：https://davornsplace.com/"
+          ],
+          "duration": "约90分钟",
+          "address": "400 N Willis St, Visalia, CA 93291",
+          "description": "Davorn’s Place - Thai, Vietnamese & Lao Cuisine。需确认圣诞节营业。",
           "details": [
-            "25日晚接近满月，月光会影响暗弱星星及银河的观赏，仍可欣赏沙漠夜景。此为原方案提示，实际月光与天气出发前复核。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-25-harmony",
-          "time": "19:00以后",
-          "alternatives": [
-            {
-              "title": "方案 A｜先吃饭再观星",
-              "rows": [
-                [
-                  "19:00–20:30",
-                  "餐厅晚餐，或先入住 Airbnb 自己做饭。"
-                ],
-                [
-                  "20:30–21:30",
-                  "前往硼砂矿遗址观星。"
-                ],
-                [
-                  "21:45以后",
-                  "返回住宿地休息。"
-                ]
-              ]
-            },
-            {
-              "title": "方案 B｜先观星再入住",
-              "rows": [
-                [
-                  "中午提前",
-                  "买好晚餐及第二天早餐。"
-                ],
-                [
-                  "19:00–20:15",
-                  "直接前往硼砂矿遗址，吃简餐、观星。"
-                ],
-                [
-                  "20:15以后",
-                  "前往住宿地入住、休息。"
-                ]
-              ]
-            }
+            "官网：https://davornsplace.com/"
           ],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg/960px-Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
-              "alt": "Harmony Borax Works 硼砂矿遗址",
-              "credit": "National Park Service / U.S. National Archives",
-              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
-              "license": "美国联邦政府作品，公有领域",
+              "src": "https://davornsplace.com/images/hero.jpg",
+              "alt": "Davorn’s Place 餐厅用餐空间",
+              "credit": "Davorn’s Place 官方网站",
+              "source": "https://davornsplace.com/",
+              "license": null,
               "licenseUrl": null,
-              "changes": "图片未修改"
+              "changes": "官方网页图片，未修改"
             }
           ]
+        },
+        {
+          "id": "d1-stay",
+          "time": "19:00以后",
+          "start": 1140,
+          "end": 1140,
+          "title": "入住 Visalia、休息",
+          "kind": "activity",
+          "destination": null,
+          "notes": [
+            "住宿地址待补充。"
+          ]
         }
-      ]
+      ],
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Los%20Angeles%20International%20Airport&destination=Visalia%2C%20CA&waypoints=&travelmode=driving"
     },
     {
       "date": "2026-12-26",
       "weekday": "周六",
-      "title": "死亡谷东部及南部核心景区",
-      "route": "Zabriskie → Dante’s View → Badwater → Golden Canyon",
-      "place": "死亡谷东南",
+      "title": "Sequoia National Park｜美洲杉国家公园",
+      "route": "Visalia → Ash Mountain → Giant Forest → Bakersfield",
+      "place": "美洲杉 · 冬季山路",
       "intro": [
-        "预计日出06:57、日落16:38（规划估算）；计划景点6个，条件性停靠以道路开放为前提。",
-        "如 Artist’s Drive 仍关闭，提前游览 Golden Canyon，将时间留给午餐、盐地或日落。日落可返回 Zabriskie Point，也可根据光线、体力决定。",
-        "2026-12-18查阅的NPS页面（页面标注12/17更新）仍提示12/1洪水造成道路损坏。只走正式开放道路，不根据导航尝试未经确认的捷径。",
-        "住宿：与前一晚相同，不换酒店。"
+        "从 Ash Mountain 南入口进出，主路为 CA-198 / Generals Highway；Tunnel Rock 在入口内侧、Foothills Visitor Center 附近。",
+        "优先 General Sherman、Congress Trail、Big Trees Trail。Moro Rock、Tunnel Log、Crescent Meadow 视冰雪和道路情况。",
+        "道路查询快照（NPS页面标注2026-12-18更新）：Generals Highway从南入口至 Giant Forest 相关路段，以及 Moro Rock/Crescent Meadow Road 和 Sherman Tree 停车区在该页面列为 OPEN；这些路段冬季不一定清雪，链控与开放状态可随时改变，不代表12/26保证。"
       ],
       "items": [
         {
-          "title": "起床、早餐",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-01",
-          "time": "06:00–06:30",
-          "start": 360,
-          "end": 390
-        },
-        {
-          "title": "驾车前往 Zabriskie Point",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-02",
-          "time": "06:30–06:45",
-          "start": 390,
-          "end": 405
-        },
-        {
-          "title": "Zabriskie Point 扎布里斯基角",
-          "kind": "sight",
-          "duration": "50分钟",
-          "address": "Zabriskie Point Parking Lot",
-          "destination": "Zabriskie Point Parking Lot",
-          "description": "金黄色侵蚀山丘，层叠山体纹理，是死亡谷经典日出地点。",
-          "details": [
-            "从停车场沿铺装步道上坡至观景台，无须长途徒步。",
-            "拍摄重点：日出、金色山脉全景。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-26-zabriskie",
-          "time": "06:45–07:35",
-          "start": 405,
-          "end": 455,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg/960px-Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
-              "alt": "扎布里斯基角的彩色侵蚀山丘",
-              "credit": "Jeff Hollett",
-              "source": "https://commons.wikimedia.org/wiki/File:Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "驾车45min",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-04",
-          "time": "07:35–08:20",
-          "start": 455,
-          "end": 500
-        },
-        {
-          "title": "Dante’s View 但丁观景台",
-          "kind": "sight",
-          "duration": "45分钟",
-          "address": "Dante's View Parking Lot",
-          "destination": "Dante's View Parking Lot",
-          "description": "海拔约1,669米，从山顶俯瞰整个死亡谷和恶水盆地。",
-          "details": [
-            "停车后直接观景，可沿山脊短距离散步。山顶风大，注意保暖。",
-            "拍摄重点：高山、盆地全景、空间感。道路须在出发前复核。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-26-dante",
-          "time": "08:20–09:05",
-          "start": 500,
-          "end": 545,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dante's_View_at_Death_Valley_NP_in_CA.jpg/960px-Dante's_View_at_Death_Valley_NP_in_CA.jpg",
-              "alt": "但丁观景台俯瞰死亡谷",
-              "credit": "Jeff Hollett",
-              "source": "https://commons.wikimedia.org/wiki/File:Dante's_View_at_Death_Valley_NP_in_CA.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "驾车85min",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-06",
-          "time": "09:05–10:30",
-          "start": 545,
-          "end": 630
-        },
-        {
-          "title": "Badwater Basin 恶水盆地",
-          "kind": "sight",
-          "duration": "75分钟",
-          "address": "Badwater Basin Parking Lot",
-          "destination": "Badwater Basin Parking Lot",
-          "description": "北美最低点，海拔负86米。一望无际的盐碱地，可能呈现白色多边形盐结晶，降雨后也可能形成浅湖。",
-          "details": [
-            "从停车场向允许进入的盐地区域步行，在开阔区域拍照。",
-            "拍摄重点：极简人像、盐地、山脉倒影。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-26-badwater",
-          "time": "10:30–11:45",
-          "start": 630,
-          "end": 705,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Badwater_Basin_in_Death_Valley.jpg/960px-Badwater_Basin_in_Death_Valley.jpg",
-              "alt": "恶水盆地盐地与远处山脉",
-              "credit": "Dasturias",
-              "source": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_in_Death_Valley.jpg",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "驾车20min",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-08",
-          "time": "11:45–12:05",
-          "start": 705,
-          "end": 725
-        },
-        {
-          "title": "Devil’s Golf Course 魔鬼高尔夫球场",
-          "kind": "sight",
-          "duration": "20分钟",
-          "address": "Devil's Golf Course",
-          "destination": "Devil's Golf Course",
-          "description": "粗糙、坚硬、尖锐的天然盐结晶，与恶水盆地形成鲜明对比。",
-          "details": [
-            "在停车区附近观赏即可，不深入盐结晶区域。",
-            "非铺装支路，视开放情况决定是否前往。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-26-golf",
-          "time": "12:05–12:25",
-          "start": 725,
-          "end": 745
-        },
-        {
-          "title": "午餐、休息",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-10",
-          "time": "12:25–13:15",
-          "start": 745,
-          "end": 795
-        },
-        {
-          "title": "Artist’s Drive & Palette 艺术家调色盘（若开放）",
-          "kind": "sight",
-          "duration": "60分钟",
-          "address": "Artists Drive Entrance",
-          "destination": "Artists Drive Entrance",
-          "description": "矿物质形成绿色、粉色、紫色等山体。沿14.5公里单向景观公路游览，中途停车拍照。",
-          "details": [
-            "拍摄重点：彩色山脉、景观公路。",
-            "NPS页面标注更新时间为2026-12-17 17:05 PST，其中列为关闭；这不是12/26的道路开放保证。只有官方确认恢复开放后才安排。",
-            "如仍关闭：提前游览 Golden Canyon，把节省的时间留给午餐、盐地或日落。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-26-artist",
-          "time": "13:15–14:15",
-          "start": 795,
-          "end": 855,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DeathValley_Artist's_Palette.jpg/960px-DeathValley_Artist's_Palette.jpg",
-              "alt": "Artist’s Palette 艺术家调色盘的彩色山体",
-              "credit": "National Park Service",
-              "source": "https://commons.wikimedia.org/wiki/File:DeathValley_Artist's_Palette.jpg",
-              "license": "美国联邦政府作品，公有领域",
-              "licenseUrl": null,
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "驾车20min",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-12",
-          "time": "14:15–14:35",
-          "start": 855,
-          "end": 875
-        },
-        {
-          "title": "Golden Canyon 黄金峡谷",
-          "kind": "sight",
-          "duration": "90分钟",
-          "address": "Golden Canyon Trailhead",
-          "destination": "Golden Canyon Trailhead",
-          "description": "走进金黄色侵蚀山丘内部，近距离观察岩层和峡谷地貌。",
-          "details": [
-            "往峡谷内部走30–40分钟，再原路折返，不走完整徒步路线。",
-            "拍摄重点：金色岩壁、峡谷人像。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-26-golden",
-          "time": "14:35–16:05",
-          "start": 875,
-          "end": 965,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg/960px-Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
-              "alt": "Golden Canyon 的红色岩壁",
-              "credit": "National Park Service / U.S. National Archives",
-              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
-              "license": "美国联邦政府作品，公有领域",
-              "licenseUrl": null,
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "日落、机动时间",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-14",
-          "time": "16:05–16:45",
-          "start": 965,
-          "end": 1005
-        },
-        {
-          "title": "返回住宿地、晚餐",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-26-15",
-          "time": "17:00以后"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "weekday": "周日",
-      "title": "死亡谷沙丘、峡谷 → 美洲杉国家公园",
-      "route": "Mesquite Flat → Mosaic Canyon → Stovepipe Wells → Three Rivers",
-      "place": "沙丘 · 转场",
-      "intro": [
-        "住宿：Three Rivers，连续住两晚。",
-        "晚上提前准备第二天早餐、午餐和徒步补给，确认车辆防滑链及美洲杉道路开放情况。",
-        "西行路线及车程以官方开放道路为前提；不走未经确认的冬季捷径。"
-      ],
-      "items": [
-        {
+          "id": "d2-am",
+          "time": "07:00–07:30",
+          "start": 420,
+          "end": 450,
           "title": "起床、早餐、退房",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-27-01",
-          "time": "06:30–07:15",
-          "start": 390,
-          "end": 435
+          "notes": []
         },
         {
-          "title": "驾车35min",
+          "id": "d2-in",
+          "time": "07:30–08:30",
+          "start": 450,
+          "end": 510,
+          "title": "Visalia 至公园（约1小时）",
           "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-27-02",
-          "time": "07:15–07:50",
-          "start": 435,
-          "end": 470
+          "destination": "Ash Mountain Entrance Station",
+          "notes": []
         },
         {
-          "title": "Mesquite Flat Sand Dunes 梅斯基特平地沙丘",
+          "id": "d2-entry",
+          "time": "08:30–08:40",
+          "start": 510,
+          "end": 520,
+          "title": "Ash Mountain 南入口入园",
+          "kind": "activity",
+          "destination": null,
+          "notes": []
+        },
+        {
+          "id": "d2-rock",
+          "time": "08:45–09:00",
+          "start": 525,
+          "end": 540,
+          "title": "Tunnel Rock｜隧道岩",
           "kind": "sight",
-          "duration": "90分钟",
-          "address": "Mesquite Flat Sand Dunes Parking",
-          "destination": "Mesquite Flat Sand Dunes Parking",
-          "description": "连绵的金色沙丘，清晨低角度阳光突出沙纹及轮廓。",
-          "details": [
-            "自由走入沙丘，寻找较高的沙丘拍照，无须登上最高点。",
-            "拍摄重点：沙丘曲线、光影、人像。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-27-dunes",
-          "time": "07:50–09:20",
-          "start": 470,
-          "end": 560,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mesquite_Flat_Sand_Dunes.jpg/960px-Mesquite_Flat_Sand_Dunes.jpg",
-              "alt": "梅斯基特平地沙丘",
-              "credit": "National Park Service",
-              "source": "https://commons.wikimedia.org/wiki/File:Mesquite_Flat_Sand_Dunes.jpg",
-              "license": "美国联邦政府作品，公有领域",
-              "licenseUrl": null,
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "驾车20min",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-27-04",
-          "time": "09:20–09:40",
-          "start": 560,
-          "end": 580
-        },
-        {
-          "title": "Mosaic Canyon 马赛克峡谷",
-          "kind": "sight",
-          "duration": "75分钟",
-          "address": "Mosaic Canyon Trailhead",
-          "destination": "Mosaic Canyon Trailhead",
-          "description": "水流冲刷出光滑岩壁，与黄金峡谷的岩石质感不同。",
-          "details": [
-            "重点游览前段狭窄峡谷，往里走约30分钟再折返。",
-            "拍摄重点：光滑岩壁、狭窄通道。非铺装进出道路出发前复核。"
-          ],
-          "sources": [
-            {
-              "label": "死亡谷道路状态",
-              "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-27-mosaic",
-          "time": "09:40–10:55",
-          "start": 580,
-          "end": 655,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg/960px-Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
-              "alt": "Mosaic Canyon 狭窄峡谷中的岩层",
-              "credit": "National Park Service / U.S. National Archives",
-              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
-              "license": "美国联邦政府作品，公有领域",
-              "licenseUrl": null,
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "Stovepipe Wells 加油、补给",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-27-06",
-          "time": "10:55–11:30",
-          "start": 655,
-          "end": 690
-        },
-        {
-          "title": "向西离开死亡谷，途中午餐",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-27-07",
-          "time": "11:30以后"
-        },
-        {
-          "title": "预计抵达 Three Rivers",
-          "kind": "activity",
-          "destination": null,
-          "notes": [
-            "可能因休息或路况延后。"
-          ],
-          "id": "ca26-27-08",
-          "time": "17:00–18:30左右"
-        },
-        {
-          "title": "入住、晚餐、休息",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-27-09",
-          "time": "晚上"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "weekday": "周一",
-      "title": "Sequoia National Park 美洲杉国家公园",
-      "route": "Tunnel Rock → Giant Forest → 冬季条件性景点",
-      "place": "美洲杉",
-      "intro": [
-        "欣赏巨型美洲杉森林、高山景观和冬季自然风光。住宿：Three Rivers，与前一晚相同。",
-        "当天安排充实；积雪导致徒步速度下降时，优先舍弃 Crescent Meadow 和 Beetle Rock，尽量天黑前开始下山。下列16:15–17:00安排为原方案备选时间，不应为凑齐景点而延迟安全下山。",
-        "如果 Moro Rock / Crescent Meadow Road 因降雪关闭，下午充分游览 Giant Forest、Big Trees Trail 和 Beetle Rock，不强行徒步前往关闭道路上的所有景点。",
-        "Moro Rock、Crescent Meadow、Sherman Tree 主停车场的历史开放信息不代表旅行当天可达；道路可能随降雪关闭，出发前及当天复查。"
-      ],
-      "items": [
-        {
-          "title": "起床、早餐、准备午餐",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-28-01",
-          "time": "06:30–07:15",
-          "start": 390,
-          "end": 435
-        },
-        {
-          "title": "前往国家公园南入口",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-28-02",
-          "time": "07:15–07:45",
-          "start": 435,
-          "end": 465
-        },
-        {
-          "title": "Tunnel Rock 隧道岩",
-          "kind": "sight",
-          "duration": "15分钟",
-          "address": "Tunnel Rock, Sequoia National Park",
           "destination": "Tunnel Rock, Sequoia National Park",
-          "description": "巨大的天然花岗岩横跨旧公路，位于南部入口附近，顺路打卡即可。",
+          "notes": [],
+          "duration": "10–15分钟",
+          "address": "Tunnel Rock, Sequoia National Park",
+          "description": "花岗岩横跨旧公路形成天然岩石隧道；顺路短停。",
           "details": [],
-          "sources": [
+          "photos": [
             {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sequoia_National_Park_-_Tunnel_Rock_front.JPG/960px-Sequoia_National_Park_-_Tunnel_Rock_front.JPG",
+              "alt": "Tunnel Rock 隧道岩",
+              "credit": "Daniel Mayer (Mav)",
+              "source": "https://commons.wikimedia.org/wiki/File:Sequoia%20National%20Park%20-%20Tunnel%20Rock%20front.JPG",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "changes": "图片未修改"
             }
-          ],
-          "notes": [],
-          "id": "ca26-28-tunnel-rock",
-          "time": "07:45–08:00",
-          "start": 465,
-          "end": 480
+          ]
         },
         {
-          "title": "沿 Generals Highway 上山",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-28-04",
-          "time": "08:00–09:15",
-          "start": 480,
-          "end": 555
-        },
-        {
-          "title": "General Sherman Tree 谢尔曼将军树",
-          "kind": "sight",
-          "duration": "60分钟",
-          "address": "General Sherman Tree Main Parking",
+          "id": "d2-climb",
+          "time": "09:00–10:00",
+          "start": 540,
+          "end": 600,
+          "title": "沿 Generals Highway 上山（约1小时）",
+          "kind": "drive",
           "destination": "General Sherman Tree Main Parking",
-          "description": "按树干体积计算，世界上最大的现存单体树木，高约84米，树龄约2,200年。",
-          "details": [
-            "拍摄重点：人与巨树的大小比例。",
-            "主停车场是否开放以及冬季可用停车点，以当天官方安排为准。"
-          ],
-          "sources": [
-            {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
+          "notes": []
+        },
+        {
+          "id": "d2-sherman",
+          "time": "10:00–10:50",
+          "start": 600,
+          "end": 650,
+          "title": "General Sherman Tree｜谢尔曼将军树 · 必去",
+          "kind": "sight",
+          "destination": "General Sherman Tree Main Parking",
           "notes": [],
-          "id": "ca26-28-sherman",
-          "time": "09:15–10:15",
-          "start": 555,
-          "end": 615,
+          "duration": "50–60分钟",
+          "address": "General Sherman Tree Main Parking",
+          "description": "按树干体积计算最大的现存单体树木，高约84米。冬季主停车场可能关闭或未及时清雪，按NPS安排替代停车。",
+          "details": [],
           "photos": [
             {
               "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/General_Sherman_Tree-Sequoia_National_Park.jpg/960px-General_Sherman_Tree-Sequoia_National_Park.jpg",
@@ -659,99 +205,98 @@
           ]
         },
         {
-          "title": "Congress Trail 国会步道",
+          "id": "d2-congress",
+          "time": "10:50–12:20",
+          "start": 650,
+          "end": 740,
+          "title": "Congress Trail｜国会步道 · 必去",
           "kind": "sight",
-          "duration": "90–120分钟 · 环线约3.2公里",
-          "address": "Congress Trail, General Sherman Tree",
-          "destination": "Congress Trail, General Sherman Tree",
-          "description": "穿行于巨型美洲杉森林，重点欣赏 The Senate 和 The House 两组巨树群。",
-          "details": [
-            "从 General Sherman Tree 附近开始徒步，无须重新开车。",
-            "时间表预留90分钟；积雪导致速度下降时，缩减下午备选景点。"
-          ],
-          "sources": [
-            {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
+          "destination": "Congress Trail, Sequoia National Park",
           "notes": [],
-          "id": "ca26-28-congress",
-          "time": "10:15–11:45",
-          "start": 615,
-          "end": 705
+          "duration": "90–120分钟",
+          "address": "Congress Trail, Sequoia National Park",
+          "description": "约3.2公里环线，从谢尔曼树附近出发；看 The Senate、The House。积雪时缩短。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Sequoya_National_forest_Giant_Forest_en2016_(33).JPG/960px-Sequoya_National_forest_Giant_Forest_en2016_(33).JPG",
+              "alt": "Congress Trail 巨型美洲杉林",
+              "credit": "Enrique Dans",
+              "source": "https://commons.wikimedia.org/wiki/File:Sequoya%20National%20forest%20Giant%20Forest%20en2016%20(33).JPG",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
-          "title": "午餐、休息、返回停车场",
+          "id": "d2-lunch",
+          "time": "12:20–13:00",
+          "start": 740,
+          "end": 780,
+          "title": "午餐、休息",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-28-07",
-          "time": "11:45–12:30",
-          "start": 705,
-          "end": 750
+          "notes": []
         },
         {
-          "title": "驾车",
+          "id": "d2-bigdrive",
+          "time": "13:00–13:15",
+          "start": 780,
+          "end": 795,
+          "title": "前往 Giant Forest Museum",
           "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-28-08",
-          "time": "12:30–12:45",
-          "start": 750,
-          "end": 765
-        },
-        {
-          "title": "Big Trees Trail 巨树步道",
-          "kind": "sight",
-          "duration": "45–60分钟 · 环线约1.6公里",
-          "address": "Giant Forest Museum Parking",
           "destination": "Giant Forest Museum Parking",
-          "description": "环绕 Round Meadow 草甸，森林空间开阔，适合拍摄巨树完整轮廓。",
-          "details": [],
-          "sources": [
-            {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-28-big-trees",
-          "time": "12:45–13:30",
-          "start": 765,
-          "end": 810
+          "notes": []
         },
         {
-          "title": "驾车",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-28-10",
-          "time": "13:30–13:45",
-          "start": 810,
-          "end": 825
-        },
-        {
-          "title": "Moro Rock 莫罗岩（视冰雪情况）",
+          "id": "d2-big",
+          "time": "13:15–14:00",
+          "start": 795,
+          "end": 840,
+          "title": "Big Trees Trail｜巨树步道",
           "kind": "sight",
-          "duration": "45–60分钟 · 约350级台阶",
-          "address": "Moro Rock Parking",
-          "destination": "Moro Rock Parking",
-          "description": "巨大花岗岩山峰，登顶可俯瞰内华达山脉及山谷，是巨树森林之外的自然景观。",
-          "details": [
-            "台阶有冰雪时不登顶。仅在道路、步道正式开放且条件允许时前往。"
-          ],
-          "sources": [
-            {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
+          "destination": "Giant Forest Museum Parking",
           "notes": [],
-          "id": "ca26-28-moro",
-          "time": "13:45–14:45",
-          "start": 825,
-          "end": 885,
+          "duration": "45–60分钟",
+          "address": "Giant Forest Museum Parking",
+          "description": "环绕 Round Meadow，约1.6公里环线，林间视野开阔。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/General_Sherman_Tree-Sequoia_National_Park.jpg/960px-General_Sherman_Tree-Sequoia_National_Park.jpg",
+              "alt": "美洲杉国家公园的谢尔曼将军树",
+              "credit": "Elijah Lubetkin",
+              "source": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree-Sequoia_National_Park.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d2-morodrive",
+          "time": "14:00–14:15",
+          "start": 840,
+          "end": 855,
+          "title": "前往 Moro Rock Road",
+          "kind": "drive",
+          "destination": "Moro Rock Parking",
+          "notes": []
+        },
+        {
+          "id": "d2-moro",
+          "time": "14:15–15:00",
+          "start": 855,
+          "end": 900,
+          "title": "Moro Rock｜莫罗岩 · 视冰雪",
+          "kind": "sight",
+          "destination": "Moro Rock Parking",
+          "notes": [],
+          "duration": "45–60分钟",
+          "address": "Moro Rock Parking",
+          "description": "约350级台阶登顶看山谷。台阶结冰、路段关闭或能见度差时不登。",
+          "details": [],
           "photos": [
             {
               "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Moro_Rock_-steps-9Sept2008.jpg/960px-Moro_Rock_-steps-9Sept2008.jpg",
@@ -762,144 +307,465 @@
               "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
               "changes": "图片未修改"
             }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d2-log",
+          "time": "15:10–15:30",
+          "start": 910,
+          "end": 930,
+          "title": "Tunnel Log｜树洞公路 · 若开放",
+          "kind": "sight",
+          "destination": "Tunnel Log, Sequoia National Park",
+          "notes": [],
+          "duration": "15–20分钟",
+          "address": "Tunnel Log, Sequoia National Park",
+          "description": "仅道路正式开放且安全时停靠。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Sequoia_Tunnel_Log_P4260934.jpg/960px-Sequoia_Tunnel_Log_P4260934.jpg",
+              "alt": "Sequoia Tunnel Log 树洞公路",
+              "credit": "Alexander Migl",
+              "source": "https://commons.wikimedia.org/wiki/File:Sequoia%20Tunnel%20Log%20P4260934.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "changes": "图片未修改"
+            }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d2-beetle",
+          "time": "15:30–16:00",
+          "start": 930,
+          "end": 960,
+          "title": "Beetle Rock｜甲虫岩 · 备选",
+          "kind": "sight",
+          "destination": "Beetle Rock, Sequoia National Park",
+          "notes": [],
+          "duration": "20–30分钟",
+          "address": "Beetle Rock, Sequoia National Park",
+          "description": "Giant Forest Museum附近观景平台；岩面结冰不进入。与 Crescent Meadow 二选一，优先此处。",
+          "details": [
+            "Giant Forest Museum附近的花岗岩观景平台；岩面结冰不进入。与 Crescent Meadow 二选一，优先此处。"
+          ],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Moro_Rock_-steps-9Sept2008.jpg/960px-Moro_Rock_-steps-9Sept2008.jpg",
+              "alt": "莫罗岩顶端花岗岩步道与台阶",
+              "credit": "Danny Covell（Birdyland）",
+              "source": "https://commons.wikimedia.org/wiki/File:Moro_Rock_-steps-9Sept2008.jpg",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+              "changes": "图片未修改"
+            }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d2-crescent",
+          "time": "15:30–16:00",
+          "start": 930,
+          "end": 960,
+          "title": "Crescent Meadow｜新月草甸 · 备选（二选一）",
+          "kind": "sight",
+          "destination": "Crescent Meadow Parking",
+          "duration": "30–45分钟（视路况）",
+          "address": "Crescent Meadow Parking, Sequoia National Park",
+          "description": "被巨型美洲杉包围的天然草甸，冬季可能覆雪；与 Big Trees Trail 景观有重复，时间紧优先取消。",
+          "details": [
+            "位于 Crescent Meadow Road；仅在道路与步道开放、路面安全时前往。与 Beetle Rock 同一时间段二选一。"
+          ],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Crescent_Meadow.jpg/960px-Crescent_Meadow.jpg",
+              "alt": "Crescent Meadow 新月草甸",
+              "credit": "Davigoli（原摄影）",
+              "source": "https://commons.wikimedia.org/wiki/File:Crescent%20Meadow.jpg",
+              "license": "公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ],
+          "notes": [],
+          "optional": true
+        },
+        {
+          "id": "d2-down",
+          "time": "16:00–17:15",
+          "start": 960,
+          "end": 1035,
+          "title": "下山至南入口（约1小时15分）",
+          "kind": "drive",
+          "destination": "Ash Mountain Entrance Station",
+          "notes": [
+            "路况不佳则提前下山。"
           ]
         },
         {
-          "title": "Tunnel Log 树洞公路（若道路开放）",
-          "kind": "sight",
-          "duration": "20分钟",
-          "address": "Tunnel Log, Sequoia National Park",
-          "destination": "Tunnel Log, Sequoia National Park",
-          "description": "在倒下的巨型美洲杉树干中开凿的汽车隧道，可驾车穿过并拍照。",
-          "details": [
-            "与 Moro Rock 位于同一条景观公路，冬季道路开放时才安排。"
-          ],
-          "sources": [
-            {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-28-tunnel-log",
-          "time": "14:55–15:15",
-          "start": 895,
-          "end": 915
+          "id": "d2-exit",
+          "time": "17:15左右",
+          "start": 1035,
+          "end": 1035,
+          "title": "Ash Mountain 南入口离园",
+          "kind": "activity",
+          "destination": null,
+          "notes": []
         },
         {
-          "title": "Crescent Meadow 新月草甸（备选）",
-          "kind": "sight",
-          "duration": "45–60分钟",
-          "address": "Crescent Meadow Parking",
-          "destination": "Crescent Meadow Parking",
-          "description": "被巨型美洲杉包围的安静草甸，冬季可能被积雪覆盖。",
-          "details": [
-            "与 Big Trees Trail 景观有一定重复，时间不足可舍弃。"
-          ],
-          "sources": [
-            {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-28-crescent",
-          "time": "15:20–16:05",
-          "start": 920,
-          "end": 965
-        },
-        {
-          "title": "Beetle Rock 甲虫岩（日落备选）",
-          "kind": "sight",
-          "duration": "20–30分钟",
-          "address": "Beetle Rock, Giant Forest Museum",
-          "destination": "Beetle Rock, Giant Forest Museum",
-          "description": "开阔的花岗岩观景平台，可以欣赏远处山谷，也可作为 Moro Rock 无法登顶时的替代景点。",
-          "details": [
-            "位于 Giant Forest Museum 附近；是否前往仍需考虑冰雪、日照和下山时间。"
-          ],
-          "sources": [
-            {
-              "label": "美洲杉道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-28-beetle",
-          "time": "16:15–16:50",
-          "start": 975,
-          "end": 1010
-        },
-        {
-          "title": "下山、晚餐、休息",
+          "id": "d2-bako",
+          "time": "17:15–19:15",
+          "start": 1035,
+          "end": 1155,
+          "title": "前往 Bakersfield（约2小时以上）",
           "kind": "drive",
+          "destination": "1008 Radcliffe Ave, Bakersfield, CA 93305",
+          "notes": []
+        },
+        {
+          "id": "d2-stay",
+          "time": "19:15以后",
+          "start": 1155,
+          "end": 1155,
+          "title": "入住、晚餐",
+          "kind": "activity",
           "destination": null,
           "notes": [
-            "原方案时间；尽量提前至天黑前开始下山。"
-          ],
-          "id": "ca26-28-15",
-          "time": "17:00以后"
+            "1008 Radcliffe Ave, Bakersfield, CA 93305。"
+          ]
         }
-      ]
+      ],
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Visalia%2C%20CA&destination=Bakersfield%2C%20CA&waypoints=Ash%20Mountain%20Entrance%20Station%7CGeneral%20Sherman%20Tree%20Main%20Parking%7CGiant%20Forest%20Museum&travelmode=driving"
     },
     {
-      "date": "2026-12-29",
-      "weekday": "周二",
-      "title": "Kings Canyon 国王峡谷 → 洛杉矶",
-      "route": "Three Rivers → Grant Grove → Hume Lake（备选）→ LA",
-      "place": "国王峡谷",
+      "date": "2026-12-27",
+      "weekday": "周日",
+      "title": "Death Valley｜西部、中部与观星",
+      "route": "Bakersfield → Panamint Springs → Mosaic Canyon → Mesquite Dunes → Furnace Creek → Pahrump",
+      "place": "死亡谷西部 · 观星",
       "intro": [
-        "如果28日因天气未完成 General Sherman Tree、Congress Trail 等核心景点，29日上午优先补充美洲杉，取消 Kings Canyon。",
-        "通往 Cedar Grove 的峡谷公路为冬季关闭路段，本次不安排深入峡谷；仅安排 Grant Grove 和条件允许时的 Hume Lake。实时道路和开放范围出发前复核。",
-        "前往 Grant Grove 视道路情况选择路线；如 Generals Highway 不通，绕行时间须重新评估，可取消 Hume Lake。",
-        "住宿：洛杉矶，连续住两晚。"
+        "经 CA-190 西侧、Panamint Springs 方向入园，东侧经 Death Valley Junction 离园至 Pahrump。住宿：Pahrump（地址待补充）。",
+        "Mosaic Canyon 非铺装支路须确认洪水后开放状况；只走正式开放道路。Golden Canyon为时间备选。"
       ],
       "items": [
         {
-          "title": "早餐、退房",
+          "id": "d3-am",
+          "time": "07:00–07:30",
+          "start": 420,
+          "end": 450,
+          "title": "起床、早餐、退房",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-29-01",
-          "time": "06:30–07:15",
-          "start": 390,
-          "end": 435
+          "notes": []
         },
         {
-          "title": "前往 Grant Grove，视道路情况选择路线",
+          "id": "d3-drive",
+          "time": "07:30–11:00",
+          "start": 450,
+          "end": 660,
+          "title": "Bakersfield 前往死亡谷西部（规划约3.5小时）",
           "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-29-02",
-          "time": "07:15–09:30",
-          "start": 435,
-          "end": 570
+          "destination": "Panamint Springs Resort",
+          "notes": []
         },
         {
-          "title": "General Grant Tree 格兰特将军树",
+          "id": "d3-enter",
+          "time": "11:00左右",
+          "start": 660,
+          "end": 660,
+          "title": "经 CA-190 西侧进入死亡谷",
+          "kind": "activity",
+          "destination": null,
+          "notes": []
+        },
+        {
+          "id": "d3-core",
+          "time": "11:00–12:15",
+          "start": 660,
+          "end": 735,
+          "title": "前往核心景区（约1小时15分）",
+          "kind": "drive",
+          "destination": "Mosaic Canyon Trailhead",
+          "notes": []
+        },
+        {
+          "id": "d3-lunch",
+          "time": "12:15–12:45",
+          "start": 735,
+          "end": 765,
+          "title": "午餐、补水",
+          "kind": "activity",
+          "destination": null,
+          "notes": []
+        },
+        {
+          "id": "d3-mosaic",
+          "time": "12:45–13:45",
+          "start": 765,
+          "end": 825,
+          "title": "Mosaic Canyon｜马赛克峡谷",
           "kind": "sight",
-          "duration": "45分钟",
-          "address": "General Grant Tree Parking",
-          "destination": "General Grant Tree Parking",
-          "description": "按树干体积计算，世界上第二大的树木，被称为美国的国家圣诞树，圣诞期间游览很有节日意义。",
-          "details": [],
-          "sources": [
-            {
-              "label": "国王峡谷道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-            }
-          ],
+          "destination": "Mosaic Canyon Trailhead",
           "notes": [],
-          "id": "ca26-29-grant",
-          "time": "09:30–10:15",
-          "start": 570,
-          "end": 615,
+          "duration": "约60分钟",
+          "address": "Mosaic Canyon Trailhead",
+          "description": "光滑岩壁和狭窄峡谷；走入25–30分钟后折返。非铺装道路需先确认开放及路面。",
+          "details": [],
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/General_Grant_Tree.jpg/960px-General_Grant_Tree.jpg",
-              "alt": "国王峡谷的格兰特将军树",
-              "credit": "Bradluke22",
-              "source": "https://commons.wikimedia.org/wiki/File:General_Grant_Tree.jpg",
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg/960px-Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
+              "alt": "Mosaic Canyon 狭窄峡谷中的岩层",
+              "credit": "National Park Service / U.S. National Archives",
+              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Layers_of_Rock_in_the_Narrows_of_Mosaic_Canyon_-_NARA_-_7717980.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d3-dunes-drive",
+          "time": "13:45–14:00",
+          "start": 825,
+          "end": 840,
+          "title": "前往 Mesquite Flat（约15分钟）",
+          "kind": "drive",
+          "destination": "Mesquite Flat Sand Dunes Parking",
+          "notes": []
+        },
+        {
+          "id": "d3-dunes",
+          "time": "14:00–15:15",
+          "start": 840,
+          "end": 915,
+          "title": "Mesquite Flat Sand Dunes｜梅斯基特沙丘 · 必去",
+          "kind": "sight",
+          "destination": "Mesquite Flat Sand Dunes Parking",
+          "notes": [],
+          "duration": "75–90分钟",
+          "address": "Mesquite Flat Sand Dunes Parking",
+          "description": "沙丘曲线、光影与人像；自由走入，不需登最高点。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mesquite_Flat_Sand_Dunes.jpg/960px-Mesquite_Flat_Sand_Dunes.jpg",
+              "alt": "梅斯基特平地沙丘",
+              "credit": "National Park Service",
+              "source": "https://commons.wikimedia.org/wiki/File:Mesquite_Flat_Sand_Dunes.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d3-furnace",
+          "time": "15:15–15:50",
+          "start": 915,
+          "end": 950,
+          "title": "前往 Furnace Creek（约35分钟）",
+          "kind": "drive",
+          "destination": "Furnace Creek Visitor Center",
+          "notes": []
+        },
+        {
+          "id": "d3-golden",
+          "time": "15:50–16:30",
+          "start": 950,
+          "end": 990,
+          "title": "Golden Canyon｜黄金峡谷 · 备选",
+          "kind": "sight",
+          "destination": "Golden Canyon Trailhead",
+          "notes": [],
+          "duration": "约40分钟短线",
+          "address": "Golden Canyon Trailhead",
+          "description": "如前面延误则跳过；确保日落前离开步道。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg/960px-Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "alt": "Golden Canyon 的红色岩壁",
+              "credit": "National Park Service / U.S. National Archives",
+              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d3-dusk",
+          "time": "16:30–17:30",
+          "start": 990,
+          "end": 1050,
+          "title": "日落、晚餐、准备观星",
+          "kind": "activity",
+          "destination": null,
+          "notes": [
+            "餐厅营业提前确认，或使用预购简餐。"
+          ]
+        },
+        {
+          "id": "d3-harmony",
+          "time": "17:30–18:15",
+          "start": 1050,
+          "end": 1095,
+          "title": "Harmony Borax Works｜硼砂矿遗址观星",
+          "kind": "sight",
+          "destination": "Harmony Borax Works, Death Valley National Park",
+          "notes": [],
+          "duration": "45–60分钟",
+          "address": "Harmony Borax Works, Death Valley National Park",
+          "description": "开阔历史遗址，停车后短距离观景；云量、月光影响观星，注意保暖。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg/960px-Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
+              "alt": "Harmony Borax Works 硼砂矿遗址",
+              "credit": "National Park Service / U.S. National Archives",
+              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Harmony_Borax_Works_-_NARA_-_7717939.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ],
+          "alternatives": [
+            {
+              "title": "方案 A｜先吃晚餐再观星",
+              "rows": [
+                [
+                  "16:30–17:30",
+                  "Furnace Creek周边晚餐（营业需确认）。"
+                ],
+                [
+                  "17:30–18:15",
+                  "Harmony Borax Works观星。"
+                ],
+                [
+                  "18:15以后",
+                  "开往 Pahrump。"
+                ]
+              ]
+            },
+            {
+              "title": "方案 B｜简餐后观星",
+              "rows": [
+                [
+                  "白天",
+                  "提前买好晚餐与次日早餐。"
+                ],
+                [
+                  "17:30–18:15",
+                  "观星并吃简餐。"
+                ],
+                [
+                  "18:15以后",
+                  "直接开往 Pahrump。"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d3-pahrump",
+          "time": "18:15–19:45",
+          "start": 1095,
+          "end": 1185,
+          "title": "离园前往 Pahrump（规划约1.5小时）",
+          "kind": "drive",
+          "destination": "Pahrump, NV",
+          "notes": [
+            "夜间按官方开放路线行驶，不走未经确认的捷径。"
+          ]
+        },
+        {
+          "id": "d3-stay",
+          "time": "20:00左右",
+          "start": 1200,
+          "end": 1200,
+          "title": "入住 Pahrump",
+          "kind": "activity",
+          "destination": null,
+          "notes": [
+            "住宿地址待补充。"
+          ]
+        }
+      ],
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Bakersfield%2C%20CA&destination=Pahrump%2C%20NV&waypoints=Panamint%20Springs%20Resort%7CMosaic%20Canyon%20Trailhead%7CMesquite%20Flat%20Sand%20Dunes%20Parking%7CHarmony%20Borax%20Works&travelmode=driving"
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "周一",
+      "title": "Death Valley｜东部、南部 → Los Angeles",
+      "route": "Pahrump → Death Valley Junction → Dante’s View → Badwater → CA-190 West → LA",
+      "place": "死亡谷东南 · 长途返程",
+      "intro": [
+        "经 Bell Vista Road / Death Valley Junction 从 CA-190 东侧进入；沿 CA-190 向西离园返 LA。不用未确认开放的 Badwater Road 南段作捷径。",
+        "道路查询快照（NPS页面标注2026-12-10更新）：SR-190（含 Zabriskie Point、Mesquite Dunes）列为开放；Badwater Road 仅北段开放至盆地以南约一英里，路肩仍软。NPS 12/9通告说明前17英里重开；Artist’s Drive 未列入开放路段。只把这些视为查询快照，不代表12/28状态；当天复核后再安排。"
+      ],
+      "items": [
+        {
+          "id": "d4-am",
+          "time": "07:00–07:30",
+          "start": 420,
+          "end": 450,
+          "title": "起床、早餐、退房",
+          "kind": "activity",
+          "destination": null,
+          "notes": []
+        },
+        {
+          "id": "d4-junction",
+          "time": "07:30–08:15",
+          "start": 450,
+          "end": 495,
+          "title": "前往 Death Valley Junction（约45分钟）",
+          "kind": "drive",
+          "destination": "Death Valley Junction, CA",
+          "notes": []
+        },
+        {
+          "id": "d4-entry",
+          "time": "08:15左右",
+          "start": 495,
+          "end": 495,
+          "title": "经 CA-190 东侧入园",
+          "kind": "activity",
+          "destination": null,
+          "notes": []
+        },
+        {
+          "id": "d4-dante-drive",
+          "time": "08:15–09:00",
+          "start": 495,
+          "end": 540,
+          "title": "前往 Dante’s View（约45分钟）",
+          "kind": "drive",
+          "destination": "Dante’s View Parking Lot",
+          "notes": []
+        },
+        {
+          "id": "d4-dante",
+          "time": "09:00–09:45",
+          "start": 540,
+          "end": 585,
+          "title": "Dante’s View｜但丁观景台 · 必去",
+          "kind": "sight",
+          "destination": "Dante’s View Parking Lot",
+          "notes": [],
+          "duration": "45分钟",
+          "address": "Dante’s View Parking Lot",
+          "description": "海拔约1,669米，俯瞰死亡谷和恶水盆地；山顶风大，注意保暖。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dante's_View_at_Death_Valley_NP_in_CA.jpg/960px-Dante's_View_at_Death_Valley_NP_in_CA.jpg",
+              "alt": "但丁观景台俯瞰死亡谷",
+              "credit": "Jeff Hollett",
+              "source": "https://commons.wikimedia.org/wiki/File:Dante's_View_at_Death_Valley_NP_in_CA.jpg",
               "license": "CC0 1.0",
               "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
               "changes": "图片未修改"
@@ -907,117 +773,248 @@
           ]
         },
         {
-          "title": "驾车",
+          "id": "d4-zdrive",
+          "time": "09:45–10:30",
+          "start": 585,
+          "end": 630,
+          "title": "前往 Zabriskie Point（约45分钟）",
           "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-29-04",
-          "time": "10:15–10:50",
-          "start": 615,
-          "end": 650
+          "destination": "Zabriskie Point Parking Lot",
+          "notes": []
         },
         {
-          "title": "Hume Lake 休姆湖（备选）",
+          "id": "d4-z",
+          "time": "10:30–11:00",
+          "start": 630,
+          "end": 660,
+          "title": "Zabriskie Point｜扎布里斯基角 · 必去",
           "kind": "sight",
-          "duration": "45分钟",
-          "address": "Hume Lake",
-          "destination": "Hume Lake",
-          "description": "高山森林环绕的湖泊，与前一天的巨树景观不同。",
-          "details": [
-            "视道路、天气及返程时间决定是否前往。"
-          ],
-          "sources": [
+          "destination": "Zabriskie Point Parking Lot",
+          "notes": [],
+          "duration": "30–45分钟",
+          "address": "Zabriskie Point Parking Lot",
+          "description": "金黄侵蚀山丘与波浪纹理；铺装步道上至观景台。安排白天游览。",
+          "details": [],
+          "photos": [
             {
-              "label": "国王峡谷道路状态",
-              "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg/960px-Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
+              "alt": "扎布里斯基角的彩色侵蚀山丘",
+              "credit": "Jeff Hollett",
+              "source": "https://commons.wikimedia.org/wiki/File:Zabriskie_Point_at_Death_Valley_NP_in_CA.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d4-bdrive",
+          "time": "11:00–11:40",
+          "start": 660,
+          "end": 700,
+          "title": "沿 Badwater Road 南行（约40分钟）",
+          "kind": "drive",
+          "destination": "Badwater Basin Parking Lot",
+          "notes": []
+        },
+        {
+          "id": "d4-bad",
+          "time": "11:40–12:40",
+          "start": 700,
+          "end": 760,
+          "title": "Badwater Basin｜恶水盆地 · 必去",
+          "kind": "sight",
+          "destination": "Badwater Basin Parking Lot",
+          "notes": [],
+          "duration": "60–75分钟",
+          "address": "Badwater Basin Parking Lot",
+          "description": "北美最低点，约−86米；广阔盐地、天然盐结晶，雨后可能有浅水。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Badwater_Basin_in_Death_Valley.jpg/960px-Badwater_Basin_in_Death_Valley.jpg",
+              "alt": "恶水盆地盐地与远处山脉",
+              "credit": "Dasturias",
+              "source": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_in_Death_Valley.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d4-devdrive",
+          "time": "12:40–13:00",
+          "start": 760,
+          "end": 780,
+          "title": "驶至 Devil’s Golf Course 支路",
+          "kind": "drive",
+          "destination": "Devil’s Golf Course",
+          "notes": []
+        },
+        {
+          "id": "d4-devils",
+          "time": "13:00–13:20",
+          "start": 780,
+          "end": 800,
+          "title": "Devil’s Golf Course｜魔鬼高尔夫球场 · 若开放",
+          "kind": "sight",
+          "destination": "Devil’s Golf Course, Death Valley National Park",
+          "notes": [],
+          "duration": "15–20分钟",
+          "address": "Devil’s Golf Course, Death Valley National Park",
+          "description": "粗糙尖锐盐结晶；只在停车区域附近观赏。非铺装支路按当日开放状态决定。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Devils_Golf_Course,_Death_Valley_National_Park.jpg/960px-Devils_Golf_Course,_Death_Valley_National_Park.jpg",
+              "alt": "Devil’s Golf Course 盐结晶",
+              "credit": "National Park Service / Kurt Moses",
+              "source": "https://commons.wikimedia.org/wiki/File:Devils%20Golf%20Course,%20Death%20Valley%20National%20Park.jpg",
+              "license": "公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
             }
           ],
-          "notes": [],
-          "id": "ca26-29-hume",
-          "time": "10:50–11:35",
-          "start": 650,
-          "end": 695
+          "optional": true
         },
         {
-          "title": "午餐、补给",
+          "id": "d4-lunch",
+          "time": "13:20–13:50",
+          "start": 800,
+          "end": 830,
+          "title": "午餐、补水",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-29-06",
-          "time": "11:35–12:30",
-          "start": 695,
-          "end": 750
+          "notes": []
         },
         {
-          "title": "出发前往洛杉矶",
+          "id": "d4-artist",
+          "time": "13:50–14:50",
+          "start": 830,
+          "end": 890,
+          "title": "Artist’s Drive & Palette｜艺术家调色盘 · 若开放",
+          "kind": "sight",
+          "destination": "Artists Drive Entrance",
+          "notes": [],
+          "duration": "45–60分钟",
+          "address": "Artists Drive Entrance",
+          "description": "约14.5公里单向景观路，矿物形成多彩山体；确认恢复开放才安排。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DeathValley_Artist's_Palette.jpg/960px-DeathValley_Artist's_Palette.jpg",
+              "alt": "Artist’s Palette 艺术家调色盘的彩色山体",
+              "credit": "National Park Service",
+              "source": "https://commons.wikimedia.org/wiki/File:DeathValley_Artist's_Palette.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d4-golden",
+          "time": "14:50–15:30",
+          "start": 890,
+          "end": 930,
+          "title": "Golden Canyon｜若前日未完成",
+          "kind": "sight",
+          "destination": "Golden Canyon Trailhead",
+          "notes": [],
+          "duration": "约40分钟短线",
+          "address": "Golden Canyon Trailhead",
+          "description": "长途返程日备选；时间有压力就取消并提前向西离园。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg/960px-Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "alt": "Golden Canyon 的红色岩壁",
+              "credit": "National Park Service / U.S. National Archives",
+              "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Red_Cathedral_in_Death_Valley_-_NARA_-_7717977.jpg",
+              "license": "美国联邦政府作品，公有领域",
+              "licenseUrl": null,
+              "changes": "图片未修改"
+            }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d4-return",
+          "time": "15:30左右",
+          "start": 930,
+          "end": 930,
+          "title": "沿 CA-190 向西返洛杉矶（约5–6小时）",
           "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-29-07",
-          "time": "12:30以后"
+          "destination": "The Biltmore Los Angeles",
+          "notes": [
+            "17:00经过西侧、21:00–22:00到LA均为估算。"
+          ]
         },
         {
-          "title": "预计抵达洛杉矶、入住",
+          "id": "d4-hotel",
+          "time": "21:00–22:00左右",
+          "start": 1260,
+          "end": 1320,
+          "title": "入住 The Biltmore Los Angeles",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-29-08",
-          "time": "18:00–19:30左右"
-        },
-        {
-          "title": "晚餐、自由活动",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-29-09",
-          "time": "晚上"
+          "notes": [
+            "506 S Grand Ave, Los Angeles, CA 90071；住至12/31。"
+          ]
         }
-      ]
+      ],
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=Pahrump%2C%20NV&destination=The%20Biltmore%20Los%20Angeles&waypoints=Death%20Valley%20Junction%2C%20CA%7CDante%E2%80%99s%20View%20Parking%20Lot%7CZabriskie%20Point%20Parking%20Lot%7CBadwater%20Basin%20Parking%20Lot%7CArtists%20Drive%20Entrance&travelmode=driving"
     },
     {
-      "date": "2026-12-30",
-      "weekday": "周三",
-      "title": "Downtown · Hollywood · Griffith Observatory · The Grove",
-      "route": "市区 → Hollywood → 天文台 → Urban Light → The Grove",
-      "place": "洛杉矶市区",
+      "date": "2026-12-29",
+      "weekday": "周二",
+      "title": "Downtown LA → Beverly Hills → Melrose → The Grove",
+      "route": "Biltmore → Downtown → Beverly Hills → Melrose → The Grove → Urban Light",
+      "place": "洛杉矶 · 城市街区",
       "intro": [
-        "以打车和步行为主；下午重点是格里菲斯天文台的日落及夜景。",
-        "如果进度延误，优先保证 Griffith Observatory 日落，Urban Light 可以取消。天黑后乘 DASH 或打车下山。",
-        "The Grove 商店与农夫市场营业时间需要分别提前确认。"
+        "市区以打车和步行为主；营业、交通与停留时间均为规划估算。Greystone若关闭，略过后续调整节奏。"
       ],
       "items": [
         {
-          "title": "起床、早餐",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-30-01",
-          "time": "08:00–08:45",
+          "id": "d5-hotel",
+          "time": "08:00–09:00",
           "start": 480,
-          "end": 525
+          "end": 540,
+          "title": "The Biltmore Los Angeles｜比尔特莫酒店",
+          "kind": "sight",
+          "destination": "506 S Grand Ave, Los Angeles, CA 90071",
+          "notes": [],
+          "duration": "约30分钟",
+          "address": "506 S Grand Ave, Los Angeles, CA 90071",
+          "description": "历史酒店，欣赏古典大堂与室内建筑；先确认访客可进入区域。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Biltmore_Hotel_(lobby),_Schultze_%26_Weaver,_Architects_1922.jpg/960px-Biltmore_Hotel_(lobby),_Schultze_%26_Weaver,_Architects_1922.jpg",
+              "alt": "The Biltmore Los Angeles 大堂",
+              "credit": "Michael J. Locke",
+              "source": "https://commons.wikimedia.org/wiki/File:Biltmore%20Hotel%20(lobby),%20Schultze%20%26%20Weaver,%20Architects%201922.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
-          "title": "Angels Flight Railway 飞翔天使铁路",
-          "kind": "sight",
-          "duration": "30分钟",
-          "address": "351 S Hill St, Los Angeles, CA",
-          "destination": "351 S Hill St, Los Angeles, CA",
-          "description": "《爱乐之城》同款取景地，被称为世界上最短的铁路之一。",
-          "details": [
-            "从下端入口直接乘坐缆车往返，不走旁边楼梯。",
-            "官网正常营业时间06:45–22:00，节假日及当天运营出发前确认。"
-          ],
-          "sources": [
-            {
-              "label": "Angels Flight 官方网站",
-              "url": "https://www.angelsflight.org/"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-30-angels",
+          "id": "d5-angel",
           "time": "09:00–09:30",
           "start": 540,
           "end": 570,
+          "title": "Angels Flight Railway｜飞翔天使铁路",
+          "kind": "sight",
+          "destination": "351 S Hill St, Los Angeles, CA",
+          "notes": [],
+          "duration": "约30分钟",
+          "address": "351 S Hill St, Los Angeles, CA",
+          "description": "《La La Land》取景地；从下端入口乘坐往返。营业时间、票价以官网为准。",
+          "details": [],
           "photos": [
             {
               "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg/960px-Los_Angeles_(California%2C_USA)%2C_South_Olive_Street%2C_Angel's_Flight_--_2012_--_4797.jpg",
@@ -1031,348 +1028,344 @@
           ]
         },
         {
-          "title": "Grand Central Market 中央市场",
-          "kind": "sight",
-          "duration": "45分钟",
-          "address": "317 S Broadway, Los Angeles, CA",
-          "destination": "317 S Broadway, Los Angeles, CA",
-          "description": "百年历史美食市场，从天使铁路下端出口过马路即到。",
-          "details": [
-            "购买咖啡、小吃、墨西哥餐等，为小东京午餐留一点胃口。",
-            "各摊位营业时间不同，早到可能部分尚未营业。"
-          ],
-          "sources": [],
-          "notes": [],
-          "id": "ca26-30-market",
-          "time": "09:30–10:15",
+          "id": "d5-market",
+          "time": "09:30–10:30",
           "start": 570,
-          "end": 615
-        },
-        {
-          "title": "步行",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-30-04",
-          "time": "10:15–10:35",
-          "start": 615,
-          "end": 635
-        },
-        {
-          "title": "Little Tokyo 小东京、午餐",
+          "end": 630,
+          "title": "Grand Central Market｜中央市场",
           "kind": "sight",
-          "duration": "70分钟",
-          "address": "335 E 2nd St, Los Angeles, CA",
-          "destination": "335 E 2nd St, Los Angeles, CA",
-          "description": "日式餐厅、甜品店、杂货店和特色商业街。",
-          "details": [
-            "重点游览 Japanese Village Plaza，安排一顿日式午餐。"
-          ],
-          "sources": [],
+          "destination": "317 S Broadway, Los Angeles, CA",
           "notes": [],
-          "id": "ca26-30-tokyo",
-          "time": "10:35–11:45",
-          "start": 635,
-          "end": 705
+          "duration": "约60分钟",
+          "address": "317 S Broadway, Los Angeles, CA",
+          "description": "百年美食市场，咖啡和小吃；摊位营业时间各异。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Grand_Central_Market.jpg/960px-Grand_Central_Market.jpg",
+              "alt": "Grand Central Market",
+              "credit": "Visitor7",
+              "source": "https://commons.wikimedia.org/wiki/File:Grand%20Central%20Market.jpg",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
-          "title": "打车",
+          "id": "d5-walk",
+          "time": "10:30–10:50",
+          "start": 630,
+          "end": 650,
+          "title": "步行前往 Little Tokyo（约20分钟）",
           "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-30-06",
-          "time": "11:45–12:15",
-          "start": 705,
-          "end": 735
+          "destination": "Japanese Village Plaza",
+          "notes": []
         },
         {
-          "title": "Hollywood Walk of Fame 好莱坞星光大道",
+          "id": "d5-little",
+          "time": "10:50–12:15",
+          "start": 650,
+          "end": 735,
+          "title": "Little Tokyo｜小东京、午餐",
           "kind": "sight",
-          "duration": "45分钟",
-          "address": "6925 Hollywood Blvd, Los Angeles, CA",
-          "destination": "6925 Hollywood Blvd, Los Angeles, CA",
-          "description": "重点游览 TCL Chinese Theatre 中国剧院前的明星手印、脚印，以及附近的 Dolby Theatre。",
-          "details": [
-            "不必走完整条星光大道。"
-          ],
-          "sources": [],
+          "destination": "335 E 2nd St, Los Angeles, CA",
           "notes": [],
-          "id": "ca26-30-walk",
+          "duration": "约75分钟",
+          "address": "335 E 2nd St, Los Angeles, CA",
+          "description": "日式餐厅、甜品与商店，重点游览 Japanese Village Plaza。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/11-11-06-LittleTokyo-scene.jpg/960px-11-11-06-LittleTokyo-scene.jpg",
+              "alt": "Little Tokyo Japanese Village Plaza",
+              "credit": "Bobak Ha’Eri",
+              "source": "https://commons.wikimedia.org/wiki/File:11-11-06-LittleTokyo-scene.jpg",
+              "license": "CC BY-SA 2.5",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d5-bhdrive",
           "time": "12:15–13:00",
           "start": 735,
-          "end": 780
+          "end": 780,
+          "title": "打车前往 Beverly Hills（约45分钟）",
+          "kind": "drive",
+          "destination": "Greystone Mansion & Gardens",
+          "notes": []
         },
         {
-          "title": "打车",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-30-08",
-          "time": "13:00–13:25",
+          "id": "d5-grey",
+          "time": "13:00–14:00",
           "start": 780,
-          "end": 805
-        },
-        {
-          "title": "Lake Hollywood Park、Hollywood Sign Lookout",
-          "kind": "sight",
-          "duration": "35分钟",
-          "address": "3160 Canyon Lake Dr, Los Angeles, CA",
-          "destination": "3160 Canyon Lake Dr, Los Angeles, CA",
-          "description": "两个相邻的好莱坞标志经典拍摄位置，可步行串联。",
-          "details": [
-            "Lake Hollywood Park：3160 Canyon Lake Dr。",
-            "Hollywood Sign Lookout：3115 Canyon Lake Dr。",
-            "拍摄重点：标志与人像合影。"
-          ],
-          "sources": [],
-          "notes": [],
-          "id": "ca26-30-sign",
-          "time": "13:25–14:00",
-          "start": 805,
           "end": 840,
-          "photos": [
-            {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hollywood-sign.jpg/960px-Hollywood-sign.jpg",
-              "alt": "好莱坞标志",
-              "credit": "Minkelhof",
-              "source": "https://commons.wikimedia.org/wiki/File:Hollywood-sign.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-              "changes": "图片未修改"
-            }
-          ]
-        },
-        {
-          "title": "前往 Fern Dell",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-30-10",
-          "time": "14:00–14:30",
-          "start": 840,
-          "end": 870
-        },
-        {
-          "title": "Fern Dell 徒步上山",
+          "title": "Greystone Mansion & Gardens｜灰石庄园",
           "kind": "sight",
-          "duration": "45分钟 · 单程约1.75公里",
-          "address": "Fern Dell Nature Trail",
-          "destination": "Fern Dell Nature Trail",
-          "description": "从 Griffith Park 山脚沿步道前往天文台，沿途逐渐看到洛杉矶城市全景。",
+          "destination": "905 Loma Vista Dr, Beverly Hills, CA",
+          "notes": [],
+          "duration": "45–60分钟",
+          "address": "905 Loma Vista Dr, Beverly Hills, CA",
+          "description": "欧式庄园、花园、喷泉与山坡观景；确认当天开放时间。",
           "details": [],
-          "sources": [
-            {
-              "label": "天文台交通及徒步指南",
-              "url": "https://griffithobservatory.lacity.gov/visit/getting-here/"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-30-fern",
-          "time": "14:30–15:15",
-          "start": 870,
-          "end": 915
-        },
-        {
-          "title": "Griffith Observatory 格里菲斯天文台",
-          "kind": "sight",
-          "duration": "150分钟",
-          "address": "2800 E Observatory Rd, Los Angeles, CA",
-          "destination": "2800 E Observatory Rd, Los Angeles, CA",
-          "description": "欣赏白色圆顶建筑、好莱坞标志、城市天际线、日落和夜景。",
-          "details": [
-            "预计16:50左右日落（规划估算），提前抵达看白天到夜晚的光线变化。",
-            "建筑及室外观景区免费，天象馆另收费。天黑后乘 DASH 公交或打车下山。"
-          ],
-          "sources": [
-            {
-              "label": "天文台交通及徒步指南",
-              "url": "https://griffithobservatory.lacity.gov/visit/getting-here/"
-            },
-            {
-              "label": "DASH 公交",
-              "url": "https://www.ladottransit.com/dash/observatory-los-feliz/"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-30-griffith",
-          "time": "15:15–17:45",
-          "start": 915,
-          "end": 1065,
           "photos": [
             {
-              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/GriffithObservatory.jpg/960px-GriffithObservatory.jpg",
-              "alt": "格里菲斯天文台",
-              "credit": "Wheelofphotos",
-              "source": "https://commons.wikimedia.org/wiki/File:GriffithObservatory.jpg",
-              "license": "CC0 1.0",
-              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Greystone_Mansion.JPG/960px-Greystone_Mansion.JPG",
+              "alt": "Greystone Mansion",
+              "credit": "Los Angeles",
+              "source": "https://commons.wikimedia.org/wiki/File:Greystone%20Mansion.JPG",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "changes": "图片未修改"
+            }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d5-signride",
+          "time": "14:00–14:15",
+          "start": 840,
+          "end": 855,
+          "title": "打车至 Beverly Gardens Park",
+          "kind": "drive",
+          "destination": "Beverly Hills Sign",
+          "notes": []
+        },
+        {
+          "id": "d5-sign",
+          "time": "14:15–14:30",
+          "start": 855,
+          "end": 870,
+          "title": "Beverly Hills Sign｜比弗利山庄标志",
+          "kind": "sight",
+          "destination": "9439 Santa Monica Blvd, Beverly Hills, CA",
+          "notes": [],
+          "duration": "约15分钟",
+          "address": "9439 Santa Monica Blvd, Beverly Hills, CA",
+          "description": "Beverly Gardens Park内城市地标。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Beverly_Hills_sign_in_park.jpg/960px-Beverly_Hills_sign_in_park.jpg",
+              "alt": "Beverly Hills Sign 与公园水景",
+              "credit": "AramilFeraxa",
+              "source": "https://commons.wikimedia.org/wiki/File:Beverly%20Hills%20sign%20in%20park.jpg",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
               "changes": "图片未修改"
             }
           ]
         },
         {
-          "title": "下山、打车",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-30-13",
-          "time": "17:45–18:45",
-          "start": 1065,
-          "end": 1125
-        },
-        {
-          "title": "Urban Light 城市之光",
+          "id": "d5-palms",
+          "time": "14:30–14:45",
+          "start": 870,
+          "end": 885,
+          "title": "Palm Tree Street｜棕榈树街景",
           "kind": "sight",
-          "duration": "25分钟",
-          "address": "5905 Wilshire Blvd, Los Angeles, CA",
-          "destination": "5905 Wilshire Blvd, Los Angeles, CA",
-          "description": "由202盏复古路灯组成的公共艺术装置，晚上亮灯后适合拍照。",
-          "details": [
-            "不需要进入 LACMA 博物馆；进度延误时可以取消。"
-          ],
-          "sources": [],
+          "destination": "N Beverly Dr & Carmelita Way, Beverly Hills, CA",
           "notes": [],
-          "id": "ca26-30-light",
-          "time": "18:45–19:10",
-          "start": 1125,
-          "end": 1150
+          "duration": "10–15分钟",
+          "address": "N Beverly Dr & Carmelita Way, Beverly Hills, CA",
+          "description": "南加州棕榈树大道；在人行道安全位置拍照。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Palms_on_Rodeo_Drive_in_Hollywood.jpg/960px-Palms_on_Rodeo_Drive_in_Hollywood.jpg",
+              "alt": "Beverly Hills 棕榈树街景",
+              "credit": "Ariel E Barry",
+              "source": "https://commons.wikimedia.org/wiki/File:Palms%20on%20Rodeo%20Drive%20in%20Hollywood.jpg",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "changes": "图片未修改"
+            }
+          ]
         },
         {
-          "title": "打车",
-          "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-30-15",
-          "time": "19:10–19:20",
-          "start": 1150,
-          "end": 1160
-        },
-        {
-          "title": "The Grove & Original Farmers Market",
+          "id": "d5-rodeo",
+          "time": "14:45–15:45",
+          "start": 885,
+          "end": 945,
+          "title": "Rodeo Drive｜罗迪欧大道",
           "kind": "sight",
-          "duration": "100分钟",
-          "address": "189 The Grove Dr, Los Angeles, CA",
+          "destination": "Two Rodeo Drive, Beverly Hills, CA",
+          "notes": [],
+          "duration": "约60分钟",
+          "address": "Two Rodeo Drive, Beverly Hills, CA",
+          "description": "重点看Two Rodeo Drive欧式建筑和精品店外观。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rodeo_Drive_Beverly_Hills.jpg/960px-Rodeo_Drive_Beverly_Hills.jpg",
+              "alt": "Rodeo Drive 罗迪欧大道街景",
+              "credit": "Prayitno",
+              "source": "https://commons.wikimedia.org/wiki/File:Rodeo%20Drive%20Beverly%20Hills.jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d5-melrose",
+          "time": "15:45–16:00",
+          "start": 945,
+          "end": 960,
+          "title": "打车前往 Melrose Avenue",
+          "kind": "drive",
+          "destination": "8221 Melrose Ave, Los Angeles, CA",
+          "notes": []
+        },
+        {
+          "id": "d5-melrose-stop",
+          "time": "16:00–17:00",
+          "start": 960,
+          "end": 1020,
+          "title": "Melrose Avenue｜梅尔罗斯大道、粉红墙",
+          "kind": "sight",
+          "destination": "8221 Melrose Ave, Los Angeles, CA 90046",
+          "notes": [],
+          "duration": "45–60分钟",
+          "address": "8221 Melrose Ave, Los Angeles, CA 90046",
+          "description": "潮牌、独立店与 Paul Smith Pink Wall。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Melrose_Avenue_at_Oxford,_Los_Angeles.jpg/960px-Melrose_Avenue_at_Oxford,_Los_Angeles.jpg",
+              "alt": "Melrose Avenue 梅尔罗斯大道",
+              "credit": "Downtowngal",
+              "source": "https://commons.wikimedia.org/wiki/File:Melrose%20Avenue%20at%20Oxford,%20Los%20Angeles.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d5-grove-drive",
+          "time": "17:00–17:15",
+          "start": 1020,
+          "end": 1035,
+          "title": "前往 The Grove",
+          "kind": "drive",
+          "destination": "The Grove, 189 The Grove Dr",
+          "notes": []
+        },
+        {
+          "id": "d5-grove",
+          "time": "17:15–19:30",
+          "start": 1035,
+          "end": 1170,
+          "title": "The Grove & Original Farmers Market｜购物、晚餐",
+          "kind": "sight",
           "destination": "189 The Grove Dr, Los Angeles, CA",
-          "description": "精致的露天购物中心，有喷泉、复古电车及圣诞装饰，旁边是历史悠久的农夫市场。",
-          "details": [
-            "晚餐、购物、欣赏节日街景。",
-            "商店与农夫市场营业时间分别提前确认。"
-          ],
-          "sources": [],
           "notes": [],
-          "id": "ca26-30-grove",
-          "time": "19:20–21:00",
-          "start": 1160,
-          "end": 1260
+          "duration": "1.5–2小时",
+          "address": "189 The Grove Dr, Los Angeles, CA",
+          "description": "露天购物中心、喷泉、复古电车及农夫市场；营业时间出发前确认。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/THE_GROVE_Los_Angeles.jpg/960px-THE_GROVE_Los_Angeles.jpg",
+              "alt": "The Grove 复古电车",
+              "credit": "Prayitno",
+              "source": "https://commons.wikimedia.org/wiki/File:THE%20GROVE%20Los%20Angeles.jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d5-urban",
+          "time": "19:45–20:15",
+          "start": 1185,
+          "end": 1215,
+          "title": "Urban Light｜城市之光",
+          "kind": "sight",
+          "destination": "5905 Wilshire Blvd, Los Angeles, CA",
+          "notes": [],
+          "duration": "20–30分钟",
+          "address": "5905 Wilshire Blvd, Los Angeles, CA",
+          "description": "202盏复古路灯组成的户外装置，不需进入 LACMA。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Woman_in_Los_Angeles_County_Museum_of_Art_-_2019.jpg/960px-Woman_in_Los_Angeles_County_Museum_of_Art_-_2019.jpg",
+              "alt": "Urban Light 路灯装置及访客",
+              "credit": "Prayitno",
+              "source": "https://commons.wikimedia.org/wiki/File:Woman%20in%20Los%20Angeles%20County%20Museum%20of%20Art%20-%202019.jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d5-return",
+          "time": "20:30以后",
+          "start": 1230,
+          "end": 1230,
+          "title": "返回 The Biltmore Los Angeles",
+          "kind": "drive",
+          "destination": "The Biltmore Los Angeles",
+          "notes": []
         }
-      ]
+      ],
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Biltmore%20Los%20Angeles&destination=Urban%20Light&waypoints=Angels%20Flight%20Railway%7CGrand%20Central%20Market%7CJapanese%20Village%20Plaza%7CGreystone%20Mansion%20%26%20Gardens%7CBeverly%20Hills%7CThe%20Grove&travelmode=driving"
     },
     {
-      "date": "2026-12-31",
-      "weekday": "周四",
-      "title": "Beverly Hills · Getty Center · 太平洋海岸线 · 返程",
-      "route": "比弗利山庄 → Getty → Santa Monica → Venice → LAX",
-      "place": "Getty · 海岸",
+      "date": "2026-12-30",
+      "weekday": "周三",
+      "title": "Getty Center → UCLA → Hollywood → Griffith Observatory",
+      "route": "Biltmore → Getty → UCLA → Hollywood → Griffith Observatory",
+      "place": "洛杉矶 · 盖蒂与日落",
       "intro": [
-        "建议提前预约12/31 10:30 AM；具体余票尚未确认。"
+        "Getty Center 为必去；免费但需预约，建议10:00 AM时段，余票以官方预约页为准。",
+        "徒步上天文台需缩减/取消 UCLA；保留 UCLA 则打车上山。目标16:15前抵达天文台，日落约16:50为规划估值。"
       ],
       "items": [
         {
-          "title": "早餐、退房、行李寄存在酒店",
+          "id": "d6-am",
+          "time": "08:00–08:45",
+          "start": 480,
+          "end": 525,
+          "title": "起床、早餐",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-31-01",
-          "time": "07:30–08:15",
-          "start": 450,
-          "end": 495
+          "notes": []
         },
         {
-          "title": "Beverly Hills Sign 比弗利山庄标志",
-          "kind": "sight",
-          "duration": "15分钟",
-          "address": "9439 Santa Monica Blvd, Beverly Hills, CA",
-          "destination": "9439 Santa Monica Blvd, Beverly Hills, CA",
-          "description": "位于 Beverly Gardens Park，经典城市地标。",
-          "details": [],
-          "sources": [],
-          "notes": [],
-          "id": "ca26-31-bh-sign",
-          "time": "08:30–08:45",
-          "start": 510,
-          "end": 525
-        },
-        {
-          "title": "Palm Tree Street 棕榈树大道",
-          "kind": "sight",
-          "duration": "15分钟",
-          "address": "N Beverly Dr & Carmelita Way, Beverly Hills, CA",
-          "destination": "N Beverly Dr & Carmelita Way, Beverly Hills, CA",
-          "description": "典型南加州街景，两侧整齐排列高大棕榈树。",
-          "details": [
-            "顺路打卡，不专门绕路，注意车辆。"
-          ],
-          "sources": [],
-          "notes": [],
-          "id": "ca26-31-palm",
-          "time": "08:45–09:00",
+          "id": "d6-gettydrive",
+          "time": "08:45–09:45",
           "start": 525,
-          "end": 540
-        },
-        {
-          "title": "Rodeo Drive、Two Rodeo Drive",
-          "kind": "sight",
-          "duration": "40分钟",
-          "address": "Two Rodeo Drive, Beverly Hills, CA",
-          "destination": "Two Rodeo Drive, Beverly Hills, CA",
-          "description": "比弗利山庄著名的奢侈品商业街，欣赏 Two Rodeo Drive 欧式建筑、街道及精品店外观。",
-          "details": [
-            "早晨部分商店尚未营业，以街景摄影为主。"
-          ],
-          "sources": [],
-          "notes": [],
-          "id": "ca26-31-rodeo",
-          "time": "09:00–09:40",
-          "start": 540,
-          "end": 580
-        },
-        {
-          "title": "打车前往 Getty Center",
+          "end": 585,
+          "title": "打车前往 Getty Center（预留约1小时）",
           "kind": "drive",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-31-05",
-          "time": "09:40–10:15",
-          "start": 580,
-          "end": 615
+          "destination": "Getty Center",
+          "notes": []
         },
         {
-          "title": "Getty Center 盖蒂中心",
+          "id": "d6-getty",
+          "time": "10:00–12:30",
+          "start": 600,
+          "end": 750,
+          "title": "Getty Center｜盖蒂中心 · 必去",
           "kind": "sight",
-          "duration": "150分钟（含接驳）",
-          "address": "1200 Getty Center Dr, Los Angeles, CA",
           "destination": "1200 Getty Center Dr, Los Angeles, CA",
-          "description": "山顶世界级艺术博物馆，以白色现代建筑、花园、露台及城市全景著称。",
+          "notes": [
+            "官方预约入口：https://www.getty.edu/visit/center/",
+            "建议预约12/30 10:00 AM；以实际可选时段为准。"
+          ],
+          "duration": "约2.5小时（含接驳）",
+          "address": "1200 Getty Center Dr, Los Angeles, CA",
+          "description": "白色现代建筑、Central Garden、露台、城市全景及艺术展览。免费、需预约。",
           "details": [
-            "重点欣赏建筑群、Central Garden、室外露台和感兴趣的展览。",
-            "免费入场，必须提前预约。建议预约2026-12-31 10:30 AM；10:15到达用于安检及接驳准备，实际入场以预约为准。",
-            "待预约：未确认10:30场次余票。部分展厅可能因改造关闭；出发前复核。"
+            "官方预约入口：https://www.getty.edu/visit/center/",
+            "建议预约12/30 10:00 AM；以实际可选时段为准。"
           ],
-          "sources": [
-            {
-              "label": "Getty 官方参观指南",
-              "url": "https://www.getty.edu/visit/center/"
-            },
-            {
-              "label": "Getty 官方预约页面",
-              "url": "https://tickets.getty.edu/online/"
-            }
-          ],
-          "notes": [],
-          "id": "ca26-31-getty",
-          "time": "10:15–12:45",
-          "start": 615,
-          "end": 765,
           "photos": [
             {
               "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Getty_Center.jpg/960px-Getty_Center.jpg",
@@ -1386,41 +1379,245 @@
           ]
         },
         {
-          "title": "午餐",
+          "id": "d6-ucla-drive",
+          "time": "12:30–13:00",
+          "start": 750,
+          "end": 780,
+          "title": "前往 UCLA（约30分钟）",
+          "kind": "drive",
+          "destination": "Royce Hall UCLA",
+          "notes": []
+        },
+        {
+          "id": "d6-ucla",
+          "time": "13:00–14:00",
+          "start": 780,
+          "end": 840,
+          "title": "UCLA｜加州大学洛杉矶分校",
+          "kind": "sight",
+          "destination": "Royce Hall, UCLA, 10745 Dickson Ct, Los Angeles, CA",
+          "notes": [],
+          "duration": "45–60分钟",
+          "address": "Royce Hall, UCLA, 10745 Dickson Ct, Los Angeles, CA",
+          "description": "看 Royce Hall、Powell Library 与主广场；简单午餐。徒步方案可缩短/取消。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/2019_UCLA_Royce_Hall_and_Haines_Hall.jpg/960px-2019_UCLA_Royce_Hall_and_Haines_Hall.jpg",
+              "alt": "UCLA Royce Hall and Haines Hall",
+              "credit": "Beyond My Ken",
+              "source": "https://commons.wikimedia.org/wiki/File:2019%20UCLA%20Royce%20Hall%20and%20Haines%20Hall.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "changes": "图片未修改"
+            }
+          ],
+          "optional": true
+        },
+        {
+          "id": "d6-hollywooddrive",
+          "time": "14:00–14:35",
+          "start": 840,
+          "end": 875,
+          "title": "前往 Hollywood（约35分钟）",
+          "kind": "drive",
+          "destination": "TCL Chinese Theatre",
+          "notes": []
+        },
+        {
+          "id": "d6-walk",
+          "time": "14:35–15:05",
+          "start": 875,
+          "end": 905,
+          "title": "Hollywood Walk of Fame｜好莱坞星光大道",
+          "kind": "sight",
+          "destination": "6925 Hollywood Blvd, Los Angeles, CA",
+          "notes": [],
+          "duration": "30–45分钟",
+          "address": "6925 Hollywood Blvd, Los Angeles, CA",
+          "description": "重点看 TCL Chinese Theatre 手印脚印及 Dolby Theatre，不走完整条大道。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Hollywood_Walk_of_Fame,_Hollywood,_California.jpg/960px-Hollywood_Walk_of_Fame,_Hollywood,_California.jpg",
+              "alt": "Hollywood Walk of Fame 星光大道",
+              "credit": "Ken Lund",
+              "source": "https://commons.wikimedia.org/wiki/File:Hollywood%20Walk%20of%20Fame,%20Hollywood,%20California.jpg",
+              "license": "CC BY-SA 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d6-signride",
+          "time": "15:05–15:25",
+          "start": 905,
+          "end": 925,
+          "title": "打车前往 Lake Hollywood Park",
+          "kind": "drive",
+          "destination": "Lake Hollywood Park",
+          "notes": []
+        },
+        {
+          "id": "d6-sign",
+          "time": "15:25–15:45",
+          "start": 925,
+          "end": 945,
+          "title": "Hollywood Sign｜好莱坞标志",
+          "kind": "sight",
+          "destination": "3160 Canyon Lake Dr / 3115 Canyon Lake Dr, Los Angeles, CA",
+          "notes": [],
+          "duration": "20–30分钟",
+          "address": "3160 Canyon Lake Dr / 3115 Canyon Lake Dr, Los Angeles, CA",
+          "description": "Lake Hollywood Park与Hollywood Sign Lookout相邻，可步行串联拍照。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hollywood-sign.jpg/960px-Hollywood-sign.jpg",
+              "alt": "好莱坞标志",
+              "credit": "Minkelhof",
+              "source": "https://commons.wikimedia.org/wiki/File:Hollywood-sign.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ]
+        },
+        {
+          "id": "d6-obdrive",
+          "time": "15:45–16:15",
+          "start": 945,
+          "end": 975,
+          "title": "前往 Griffith Observatory（约30分钟，交通可能延误）",
+          "kind": "drive",
+          "destination": "Griffith Observatory",
+          "notes": []
+        },
+        {
+          "id": "d6-ob",
+          "time": "16:15–18:15",
+          "start": 975,
+          "end": 1095,
+          "title": "Griffith Observatory｜天文台、日落与夜景",
+          "kind": "sight",
+          "destination": "2800 E Observatory Rd, Los Angeles, CA",
+          "notes": [
+            "天黑后乘 DASH 公交或打车下山。"
+          ],
+          "duration": "约2小时",
+          "address": "2800 E Observatory Rd, Los Angeles, CA",
+          "description": "欣赏城市全景、好莱坞标志、日落和夜景；室外免费，天象馆另收费。",
+          "details": [
+            "天黑后乘 DASH 公交或打车下山。"
+          ],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/GriffithObservatory.jpg/960px-GriffithObservatory.jpg",
+              "alt": "格里菲斯天文台",
+              "credit": "Wheelofphotos",
+              "source": "https://commons.wikimedia.org/wiki/File:GriffithObservatory.jpg",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
+          ],
+          "alternatives": [
+            {
+              "title": "方案 A｜Fern Dell 徒步上山（缩减 UCLA）",
+              "rows": [
+                [
+                  "行程调整",
+                  "缩短或取消 UCLA，把时间留给徒步。"
+                ],
+                [
+                  "路线",
+                  "Fern Dell Nature Trail 沿 East Observatory / Observatory Trail 上山，约1.75公里，预留45–60分钟。"
+                ],
+                [
+                  "目标",
+                  "争取16:00前抵达天文台；天黑后乘 DASH 或打车下山。"
+                ]
+              ]
+            },
+            {
+              "title": "方案 B｜打车上山（保留 UCLA）",
+              "rows": [
+                [
+                  "15:45左右",
+                  "从 Lake Hollywood 直接打车去天文台，留意拥堵。"
+                ],
+                [
+                  "目标",
+                  "争取16:15前到达观景区看日落。"
+                ],
+                [
+                  "下山",
+                  "DASH 公交或打车。"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d6-dinner",
+          "time": "18:15以后",
+          "start": 1095,
+          "end": 1095,
+          "title": "下山、晚餐、返回酒店",
           "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-31-07",
-          "time": "12:45–13:30",
-          "start": 765,
-          "end": 810
-        },
+          "notes": []
+        }
+      ],
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Biltmore%20Los%20Angeles&destination=Griffith%20Observatory&waypoints=Getty%20Center%7CRoyce%20Hall%20UCLA%7CTCL%20Chinese%20Theatre%7CLake%20Hollywood%20Park&travelmode=driving"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "周四",
+      "title": "Santa Monica → Venice Beach → LAX",
+      "route": "Biltmore（退房寄存行李）→ Santa Monica → Venice → LAX",
+      "place": "海岸线 · 返程",
+      "intro": [
+        "退房时先向 Biltmore 确认并寄存行李，出发机场前回酒店取件。若需回 Downtown，取消 Playa del Rey，并按交通情况缩短 Venice。",
+        "仅在西岸/机场附近寄存方案已确认时才加 Playa del Rey。目标18:00前到 LAX，20:45起飞。"
+      ],
+      "items": [
         {
-          "title": "前往 Santa Monica",
-          "kind": "drive",
+          "id": "d7-am",
+          "time": "08:30–09:30",
+          "start": 510,
+          "end": 570,
+          "title": "起床、早餐、退房并寄存行李",
+          "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-31-08",
-          "time": "13:30–14:00",
-          "start": 810,
-          "end": 840
+          "notes": [
+            "确认酒店寄存并保存取件凭证。"
+          ]
         },
         {
-          "title": "Santa Monica 圣莫尼卡海滩",
+          "id": "d7-santa-drive",
+          "time": "09:30–10:30",
+          "start": 570,
+          "end": 630,
+          "title": "前往 Santa Monica（预留约1小时）",
+          "kind": "drive",
+          "destination": "Santa Monica Pier",
+          "notes": []
+        },
+        {
+          "id": "d7-santa",
+          "time": "10:30–12:30",
+          "start": 630,
+          "end": 750,
+          "title": "Santa Monica｜圣莫尼卡海滩与码头",
           "kind": "sight",
-          "duration": "90分钟",
-          "address": "200 Santa Monica Pier, Santa Monica, CA",
           "destination": "200 Santa Monica Pier, Santa Monica, CA",
-          "description": "经典南加州海滨景观：宽阔沙滩、棕榈树、海边栈桥及摩天轮。",
-          "details": [
-            "游览顺序：66号公路终点标志 → Santa Monica Pier → Pacific Park → 沙滩。"
-          ],
-          "sources": [],
           "notes": [],
-          "id": "ca26-31-santa",
-          "time": "14:00–15:30",
-          "start": 840,
-          "end": 930,
+          "duration": "约2小时",
+          "address": "200 Santa Monica Pier, Santa Monica, CA",
+          "description": "按序游览66号公路终点、Santa Monica Pier、Pacific Park与海滩。",
+          "details": [],
           "photos": [
             {
               "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Santa_Monica_Pier_(35839393296).jpg/960px-Santa_Monica_Pier_(35839393296).jpg",
@@ -1434,32 +1631,42 @@
           ]
         },
         {
-          "title": "打车",
-          "kind": "drive",
+          "id": "d7-lunch",
+          "time": "12:30–13:30",
+          "start": 750,
+          "end": 810,
+          "title": "海边午餐",
+          "kind": "activity",
           "destination": null,
-          "notes": [],
-          "id": "ca26-31-10",
-          "time": "15:30–15:50",
-          "start": 930,
-          "end": 950
+          "notes": []
         },
         {
-          "title": "Venice Beach 威尼斯海滩",
+          "id": "d7-venice-drive",
+          "time": "13:30–14:00",
+          "start": 810,
+          "end": 840,
+          "title": "前往 Venice Beach（约30分钟）",
+          "kind": "drive",
+          "destination": "Venice Skatepark",
+          "notes": []
+        },
+        {
+          "id": "d7-venice",
+          "time": "14:00–15:30",
+          "start": 840,
+          "end": 930,
+          "title": "Venice Beach｜威尼斯海滩",
           "kind": "sight",
-          "duration": "60分钟",
-          "address": "Venice Beach Skatepark",
-          "destination": "Venice Beach Skatepark",
-          "description": "自由随性的街头文化、海滨步道、滑板公园和露天健身场。",
-          "details": [
-            "游览顺序：Venice Skatepark → 海滨步道 → Muscle Beach。",
-            "不去 Venice Canals。"
+          "destination": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA",
+          "notes": [
+            "如果要回 Biltmore 取行李，提前离开并取消 Playa del Rey。"
           ],
-          "sources": [],
-          "notes": [],
-          "id": "ca26-31-venice",
-          "time": "15:50–16:50",
-          "start": 950,
-          "end": 1010,
+          "duration": "1–1.5小时",
+          "address": "Venice Skatepark, 1800 Ocean Front Walk, Venice, CA",
+          "description": "游览滑板公园、海滨步道和 Muscle Beach；不去 Venice Canals。",
+          "details": [
+            "如果要回 Biltmore 取行李，提前离开并取消 Playa del Rey。"
+          ],
           "photos": [
             {
               "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG/960px-Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
@@ -1473,153 +1680,119 @@
           ]
         },
         {
-          "title": "回酒店取行李、前往机场",
-          "kind": "drive",
-          "destination": null,
-          "notes": [
-            "游览结束后回酒店取出寄存的行李，再前往机场。为市内交通预留机动时间；如海滩行程延误，提前结束游览。"
+          "id": "d7-playa",
+          "time": "15:30–16:00",
+          "start": 930,
+          "end": 960,
+          "title": "Playa del Rey｜备选海滩（行李在西侧时）",
+          "kind": "sight",
+          "destination": "Playa del Rey Beach, Los Angeles, CA",
+          "notes": [],
+          "duration": "约30分钟",
+          "address": "Playa del Rey Beach, Los Angeles, CA",
+          "description": "距离机场较近、相对安静；只有时间允许且无需回 Downtown 取行李时前往。",
+          "details": [],
+          "photos": [
+            {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG/960px-Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
+              "alt": "威尼斯海滩步道",
+              "credit": "Blake Everett",
+              "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
+              "license": "CC0 1.0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "changes": "图片未修改"
+            }
           ],
-          "id": "ca26-31-12",
-          "time": "16:50–18:00",
-          "start": 1010,
-          "end": 1080
+          "optional": true
         },
         {
-          "title": "值机、安检、候机",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "id": "ca26-31-13",
+          "id": "d7-bag",
+          "time": "16:00–17:00",
+          "start": 960,
+          "end": 1020,
+          "title": "取行李：返回 Biltmore，或已确认的西侧寄存点",
+          "kind": "drive",
+          "destination": "The Biltmore Los Angeles",
+          "notes": [
+            "若回 Downtown 取件，取消 Playa del Rey；按交通留足返程缓冲。"
+          ]
+        },
+        {
+          "id": "d7-lax",
+          "time": "17:00–18:00",
+          "start": 1020,
+          "end": 1080,
+          "title": "前往 LAX，目标18:00前抵达",
+          "kind": "drive",
+          "destination": "Los Angeles International Airport",
+          "notes": [
+            "车程是估算，交通不确定时提前离开海边。"
+          ]
+        },
+        {
+          "id": "d7-flight",
           "time": "18:00–20:45",
           "start": 1080,
-          "end": 1245
-        },
-        {
-          "title": "LAX → JFK · B61524",
+          "end": 1245,
+          "title": "值机、安检、候机；B61524 LAX → JFK",
           "kind": "activity",
           "destination": null,
           "notes": [
-            "跨夜直飞，5小时18分钟；洛杉矶PST起飞。"
-          ],
-          "id": "ca26-31-14",
-          "time": "20:45",
-          "start": 1245,
-          "end": 1245
-        },
-        {
-          "title": "抵达纽约 JFK",
-          "kind": "activity",
-          "destination": null,
-          "notes": [
-            "2027年1月1日05:03，纽约当地时间EST。"
-          ],
-          "id": "ca26-31-15",
-          "time": "次日05:03"
+            "20:45 PST起飞；1/1 05:03 EST抵达，约5小时18分。"
+          ]
         }
-      ]
-    }
-  ],
-  "checks": [
-    {
-      "status": "出发前及当天复查",
-      "label": "Death Valley 道路状态 · Artist’s Drive、Badwater Road、Mosaic Canyon",
-      "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
-    },
-    {
-      "status": "出发前及当天复查",
-      "label": "Sequoia & Kings Canyon 道路状态 · Generals Highway、Moro Rock、Sherman Tree",
-      "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-    },
-    {
-      "status": "防滑链及冬季驾驶",
-      "label": "美洲杉冬季驾驶及防滑链规定",
-      "url": "https://www.nps.gov/seki/planyourvisit/winter_driving.htm"
-    },
-    {
-      "status": "实时交通",
-      "label": "Caltrans QuickMap",
-      "url": "https://quickmap.dot.ca.gov/"
-    },
-    {
-      "status": "免费 · 待预约",
-      "label": "Getty Center 官方参观指南",
-      "url": "https://www.getty.edu/visit/center/"
-    },
-    {
-      "status": "建议12/31 10:30 · 余票未确认",
-      "label": "Getty 官方预约页面",
-      "url": "https://tickets.getty.edu/online/"
-    },
-    {
-      "status": "交通与徒步",
-      "label": "Griffith Observatory 交通及徒步指南",
-      "url": "https://griffithobservatory.lacity.gov/visit/getting-here/"
-    },
-    {
-      "status": "下山交通",
-      "label": "Griffith Observatory DASH 公交",
-      "url": "https://www.ladottransit.com/dash/observatory-los-feliz/"
-    },
-    {
-      "status": "营业出发前复核",
-      "label": "Angels Flight 官方网站",
-      "url": "https://www.angelsflight.org/"
+      ],
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Biltmore%20Los%20Angeles&destination=Los%20Angeles%20International%20Airport&waypoints=Santa%20Monica%20Pier%7CVenice%20Skatepark%7CPlaya%20del%20Rey%20Beach&travelmode=driving"
     }
   ],
   "sections": [
     {
       "title": "旅行总览",
-      "paragraphs": [
-        "2026年12月25日—12月31日｜7天6晚。",
-        "整体路线：Los Angeles → Death Valley（12/25–27）→ Sequoia（12/28）→ Kings Canyon（12/29，视道路和天气）→ Los Angeles（12/30–31）。",
-        "加州行程为PST；EWR出发及JFK抵达使用纽约当地时间EST。"
-      ],
       "headers": [
         "日期",
         "主要安排",
-        "住宿区域"
+        "住宿"
       ],
       "rows": [
         [
-          "12/25 周五",
-          "抵达LA、前往死亡谷、观星",
-          "Furnace Creek 附近"
+          "12/25",
+          "LAX、补给、Visalia",
+          "Visalia"
         ],
         [
-          "12/26 周六",
-          "死亡谷东部、南部",
-          "Furnace Creek 附近"
+          "12/26",
+          "Sequoia National Park",
+          "Bakersfield"
         ],
         [
-          "12/27 周日",
-          "死亡谷西北部、前往美洲杉",
-          "Three Rivers 附近"
+          "12/27",
+          "Death Valley西/中部、观星",
+          "Pahrump"
         ],
         [
-          "12/28 周一",
-          "美洲杉国家公园",
-          "Three Rivers 附近"
+          "12/28",
+          "Death Valley东/南部、返LA",
+          "Biltmore"
         ],
         [
-          "12/29 周二",
-          "国王峡谷、返回LA",
-          "洛杉矶"
+          "12/29",
+          "Downtown、Beverly Hills、购物",
+          "Biltmore"
         ],
         [
-          "12/30 周三",
-          "Downtown、Hollywood、天文台、购物",
-          "洛杉矶"
+          "12/30",
+          "Getty、UCLA、Hollywood、天文台",
+          "Biltmore"
         ],
         [
-          "12/31 周四",
-          "比弗利山庄、Getty、海岸线、返程",
+          "12/31",
+          "Santa Monica、Venice、返程",
           "飞机上"
         ]
       ]
     },
     {
       "title": "航班信息",
-      "paragraphs": [],
       "headers": [
         "日期／航班",
         "出发",
@@ -1629,179 +1802,182 @@
       "rows": [
         [
           "12/25 · AS289",
-          "07:59 EWR（Newark，EST）",
-          "11:18 LAX（Los Angeles，PST）",
-          "6h 19min · 直飞"
+          "07:59 EWR（EST）",
+          "11:18 LAX（PST）",
+          "6小时19分 · 直飞"
         ],
         [
           "12/31 · B61524",
           "20:45 LAX（PST）",
           "1/1 05:03 JFK（EST）",
-          "5h 18min · 跨夜直飞"
-        ]
-      ]
-    },
-    {
-      "title": "长途驾驶",
-      "paragraphs": [
-        "不包括长时间用餐、停车及冬季道路延误；均为规划估算。"
-      ],
-      "headers": [
-        "路段",
-        "预留车程"
-      ],
-      "rows": [
-        [
-          "洛杉矶 → 死亡谷",
-          "5–6小时"
-        ],
-        [
-          "死亡谷 → Three Rivers",
-          "5.5–6.5小时"
-        ],
-        [
-          "Three Rivers → 美洲杉核心景区",
-          "1–1.5小时"
-        ],
-        [
-          "国王峡谷 → 洛杉矶",
-          "4.5–5.5小时"
+          "5小时18分 · 跨夜"
         ]
       ]
     },
     {
       "title": "住宿安排",
-      "paragraphs": [
-        "死亡谷优先住 Furnace Creek，方便观星和第二天看日出；美洲杉优先住 Three Rivers，避免夜间在高海拔山区驾驶。洛杉矶可考虑 Hollywood、West Hollywood 或 East Hollywood 中交通方便的区域。",
-        "31日退房时将行李寄存在酒店，游览结束后回酒店取行李，再前往机场。"
-      ],
       "headers": [
-        "日期",
+        "入住",
         "晚数",
-        "区域"
+        "区域／地址"
       ],
       "rows": [
         [
-          "12/25–12/27",
-          "2晚",
-          "Furnace Creek / 死亡谷附近"
+          "12/25",
+          "1晚",
+          "Visalia（地址待补）"
         ],
         [
-          "12/27–12/29",
-          "2晚",
-          "Three Rivers"
+          "12/26",
+          "1晚",
+          "1008 Radcliffe Ave, Bakersfield, CA 93305"
         ],
         [
-          "12/29–12/31",
-          "2晚",
-          "Los Angeles"
+          "12/27",
+          "1晚",
+          "Pahrump, NV（地址待补）"
+        ],
+        [
+          "12/28–12/31",
+          "3晚",
+          "The Biltmore · 506 S Grand Ave, Los Angeles, CA 90071"
         ],
         [
           "合计",
           "6晚",
-          "3个住宿地；具体地址待补充"
+          "四个住宿地；31日退房后寄存并取回行李"
         ]
       ]
     },
     {
-      "title": "门票及费用",
-      "paragraphs": [],
+      "title": "长途车程参考",
       "headers": [
-        "项目",
-        "费用及预约"
+        "路段",
+        "规划预留"
       ],
       "rows": [
         [
-          "Death Valley National Park",
-          "国家公园入园费，待确认"
+          "LAX → Visalia",
+          "3.5–4.5小时"
         ],
         [
-          "Sequoia & Kings Canyon",
-          "国家公园入园费，待确认"
+          "Visalia → Ash Mountain",
+          "约1小时"
         ],
         [
-          "Harmony Borax Works",
-          "无单独门票"
+          "Ash Mountain → Giant Forest",
+          "1–1.5小时"
         ],
         [
-          "Angels Flight Railway",
-          "乘车收费"
+          "Giant Forest → Bakersfield",
+          "约2–3小时"
         ],
         [
-          "Griffith Observatory",
-          "建筑及观景区免费，天象馆另收费"
+          "Bakersfield → Death Valley西部",
+          "约3.5–4.5小时，含行程缓冲"
         ],
         [
-          "Getty Center",
-          "免费，需预约"
+          "Death Valley → Pahrump",
+          "约1.5小时"
         ],
         [
-          "Urban Light",
-          "免费"
+          "Pahrump → Death Valley东侧",
+          "1–1.5小时"
         ],
         [
-          "Santa Monica Pier",
-          "免费进入，游乐设施另收费"
-        ],
-        [
-          "Venice Beach",
-          "免费"
-        ],
-        [
-          "The Grove",
-          "免费进入"
-        ],
-        [
-          "Beverly Hills",
-          "免费"
+          "Death Valley → Downtown LA",
+          "5–6小时"
         ]
       ]
     },
     {
-      "title": "行程确定状态",
-      "paragraphs": [],
+      "title": "冬季道路与安全",
       "headers": [
-        "项目",
-        "状态"
+        "事项",
+        "复核内容"
       ],
       "rows": [
         [
-          "12/25 死亡谷观星及两种晚餐方案",
-          "已确定，A/B二选一"
+          "Death Valley",
+          "CA-190、Badwater Road、Dante’s View、Artists Drive、Devil’s Golf Course、Mosaic Canyon、Harmony Borax入口；仅走正式开放道路。"
         ],
         [
-          "12/26–27 死亡谷景点",
-          "已确定；道路开放为前提"
+          "Sequoia",
+          "Ash Mountain、CA-198、Generals Highway、Sherman Tree停车区、Congress/Big Trees、Moro Rock/Crescent Meadow与防滑链要求。"
         ],
         [
-          "12/28 美洲杉景点",
-          "已确定；冬季停靠有条件"
+          "防滑链",
+          "准备适配轮胎尺寸的链条并练习安装；按 NPS 当天管制执行，包括 AWD/4WD。"
         ],
         [
-          "12/29 Kings Canyon",
-          "视天气及前一天进度"
-        ],
-        [
-          "12/30 洛杉矶市区",
-          "已确定"
-        ],
-        [
-          "12/31 Getty及海滨",
-          "已确定"
-        ],
-        [
-          "具体住宿地址",
-          "待补充"
-        ],
-        [
-          "国家公园冬季道路",
-          "待出发前复查"
-        ],
-        [
-          "31日酒店行李寄存",
-          "退房时寄存，晚间取回"
+          "安全优先",
+          "冰雪、能见度或洪水后路况不佳时取消低优先级停靠并提前下山。"
         ]
       ]
+    },
+    {
+      "title": "明确不安排",
+      "headers": [
+        "类别",
+        "本次不加入"
+      ],
+      "rows": [
+        [
+          "国家公园",
+          "Kings Canyon、General Grant Tree、Hume Lake、Ubehebe Crater、Racetrack Playa、Eureka Dunes、Natural Bridge、Twenty Mule Team Canyon"
+        ],
+        [
+          "洛杉矶",
+          "Venice Canals、Walt Disney Concert Hall、The Broad、Bradbury Building、The Last Bookstore、Union Station、Olvera Street、Gloria Molina Grand Park、MOCA"
+        ]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "status": "出发前及当天复查",
+      "label": "Death Valley 官方道路状态",
+      "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+    },
+    {
+      "status": "出发前及当天复查",
+      "label": "Sequoia 官方道路状态",
+      "url": "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
+    },
+    {
+      "status": "防滑链与冬季驾驶",
+      "label": "Sequoia 冬季驾驶指南",
+      "url": "https://www.nps.gov/seki/planyourvisit/winter_driving.htm"
+    },
+    {
+      "status": "实时交通",
+      "label": "Caltrans QuickMap",
+      "url": "https://quickmap.dot.ca.gov/"
+    },
+    {
+      "status": "免费 · 预约余票待确认",
+      "label": "Getty Center 官方参观与预约",
+      "url": "https://www.getty.edu/visit/center/"
+    },
+    {
+      "status": "交通与徒步",
+      "label": "Griffith Observatory 交通指南",
+      "url": "https://griffithobservatory.lacity.gov/visit/getting-here/"
+    },
+    {
+      "status": "下山交通",
+      "label": "Griffith DASH 公交",
+      "url": "https://www.ladottransit.com/dash/observatory-los-feliz/"
+    },
+    {
+      "status": "营业需确认",
+      "label": "Davorn’s Place",
+      "url": "https://davornsplace.com/"
+    },
+    {
+      "status": "票价与营业需复核",
+      "label": "Angels Flight",
+      "url": "https://www.angelsflight.org/"
     }
   ],
   "preparation": [
@@ -1809,28 +1985,32 @@
       "title": "住宿及预约",
       "items": [
         {
-          "id": "prep-1-1",
-          "title": "确认死亡谷两晚住宿"
+          "id": "prep-0-0",
+          "title": "确认 Visalia 住宿地址"
         },
         {
-          "id": "prep-1-2",
-          "title": "确认美洲杉两晚住宿"
+          "id": "prep-0-1",
+          "title": "确认 Bakersfield 住宿"
         },
         {
-          "id": "prep-1-3",
-          "title": "确认洛杉矶两晚住宿"
+          "id": "prep-0-2",
+          "title": "确认 Pahrump 住宿地址"
         },
         {
-          "id": "prep-1-4",
-          "title": "预约12月31日 Getty Center 10:30场次"
+          "id": "prep-0-3",
+          "title": "确认 Biltmore 三晚住宿及31日行李寄存"
         },
         {
-          "id": "prep-1-5",
-          "title": "确认12月25日餐厅或Airbnb厨房设施"
+          "id": "prep-0-4",
+          "title": "预约12/30 Getty Center（建议10:00）"
         },
         {
-          "id": "prep-1-6",
-          "title": "确认酒店12月31日可寄存行李"
+          "id": "prep-0-5",
+          "title": "确认 Davorn’s Place 圣诞营业时间"
+        },
+        {
+          "id": "prep-0-6",
+          "title": "确认25日中午超市营业时间"
         }
       ]
     },
@@ -1838,68 +2018,56 @@
       "title": "车辆及道路",
       "items": [
         {
-          "id": "prep-2-1",
-          "title": "确认车辆驱动方式、轮胎情况"
+          "id": "prep-1-0",
+          "title": "检查轮胎与驱动方式"
         },
         {
-          "id": "prep-2-2",
-          "title": "准备匹配车辆轮胎尺寸的防滑链"
+          "id": "prep-1-1",
+          "title": "准备适配防滑链并练习安装"
         },
         {
-          "id": "prep-2-3",
-          "title": "学习防滑链安装方法"
+          "id": "prep-1-2",
+          "title": "12/24前复查国家公园道路及天气"
         },
         {
-          "id": "prep-2-4",
-          "title": "检查死亡谷道路开放情况"
-        },
-        {
-          "id": "prep-2-5",
-          "title": "检查美洲杉及国王峡谷道路开放情况"
-        },
-        {
-          "id": "prep-2-6",
+          "id": "prep-1-3",
           "title": "下载 Google Maps 离线地图"
         },
         {
-          "id": "prep-2-7",
-          "title": "确认沿途加油站和补给地点"
+          "id": "prep-1-4",
+          "title": "确认加油站与补给点"
+        },
+        {
+          "id": "prep-1-5",
+          "title": "核实国家公园入园收费及通行证"
         }
       ]
     },
     {
-      "title": "衣物及装备",
+      "title": "衣物与装备",
       "items": [
         {
-          "id": "prep-3-1",
-          "title": "厚羽绒服、防风外套"
+          "id": "prep-2-0",
+          "title": "羽绒服、防风外套、保暖内衣、帽子手套"
         },
         {
-          "id": "prep-3-2",
-          "title": "保暖内衣、帽子、手套"
+          "id": "prep-2-1",
+          "title": "防水防滑徒步鞋与防滑鞋套"
         },
         {
-          "id": "prep-3-3",
-          "title": "防水防滑徒步鞋"
-        },
-        {
-          "id": "prep-3-4",
-          "title": "冰雪步道防滑鞋套"
-        },
-        {
-          "id": "prep-3-5",
+          "id": "prep-2-2",
           "title": "红光手电筒或头灯"
         },
         {
-          "id": "prep-3-6",
+          "id": "prep-2-3",
           "title": "防晒霜、墨镜、润唇膏"
         },
         {
-          "id": "prep-3-7",
+          "id": "prep-2-4",
           "title": "充电宝、车载充电器"
         },
         {
-          "id": "prep-3-8",
+          "id": "prep-2-5",
           "title": "相机、备用电池、存储卡"
         }
       ]
@@ -1908,74 +2076,19 @@
       "title": "食物及证件",
       "items": [
         {
-          "id": "prep-4-1",
-          "title": "提前购买圣诞日晚餐及早餐"
+          "id": "prep-3-0",
+          "title": "25日中午购买水、早餐、午餐与徒步零食"
         },
         {
-          "id": "prep-4-2",
-          "title": "准备足够饮用水及徒步零食"
-        },
-        {
-          "id": "prep-4-3",
+          "id": "prep-3-1",
           "title": "携带驾照及必要证件"
         },
         {
-          "id": "prep-4-4",
+          "id": "prep-3-2",
           "title": "确认航班及实际承运航司"
-        },
-        {
-          "id": "prep-4-5",
-          "title": "准备国家公园门票或通行证"
         }
       ]
     }
   ],
-  "optional": [
-    {
-      "title": "Greystone Mansion & Gardens",
-      "kind": "sight",
-      "duration": "45–60分钟",
-      "address": "905 Loma Vista Dr, Beverly Hills, CA",
-      "destination": "905 Loma Vista Dr, Beverly Hills, CA",
-      "description": "欧式古堡庄园、精致花园、山坡观景。",
-      "details": [],
-      "sources": [],
-      "notes": []
-    },
-    {
-      "title": "UCLA 加州大学洛杉矶分校",
-      "kind": "sight",
-      "duration": "45–60分钟",
-      "address": "Royce Hall, UCLA",
-      "destination": "Royce Hall, UCLA",
-      "description": "重点欣赏 Royce Hall、Powell Library。",
-      "details": [],
-      "sources": [],
-      "notes": []
-    },
-    {
-      "title": "Melrose Avenue 梅尔罗斯大道",
-      "kind": "sight",
-      "duration": "30–45分钟",
-      "address": "8221 Melrose Ave, Los Angeles, CA 90046",
-      "destination": "8221 Melrose Ave, Los Angeles, CA 90046",
-      "description": "潮牌、咖啡店、粉红墙。",
-      "details": [],
-      "sources": [],
-      "notes": []
-    },
-    {
-      "title": "Playa del Rey",
-      "kind": "sight",
-      "duration": "30分钟",
-      "address": "Playa del Rey Beach",
-      "destination": "Playa del Rey Beach",
-      "description": "距离机场较近的安静海滩，可以替代 Venice Beach。",
-      "details": [
-        "不建议两个海滩都额外安排，视机场交通情况决定。"
-      ],
-      "sources": [],
-      "notes": []
-    }
-  ]
+  "optional": []
 }

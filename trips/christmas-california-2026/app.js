@@ -1,5 +1,5 @@
 'use strict';
-const KEY = 'christmas-california-2026-progress-v1';
+const KEY = 'christmas-california-2026-progress-v2';
 let data, selected = 0;
 let state = { done: {}, closed: {}, hideDone: false };
 const $ = selector => document.querySelector(selector);
@@ -175,6 +175,7 @@ function renderDay() {
   badge.id = 'day-count';
   meta.append(el('span', '', day.route), badge);
   heading.append(meta);
+  if (day.mapUrl) heading.append(externalLink('打开当日路线地图 ↗', day.mapUrl, 'day-map-link'));
   if (day.intro.length) {
     const intro = el('div', 'intro');
     day.intro.forEach(text => intro.append(el('p', '', text)));
@@ -270,7 +271,9 @@ function renderOverview() {
     panel.append(content); host.append(panel);
   });
   const optional = $('#optional-stops');
-  optional.replaceChildren(el('h2', '', '洛杉矶备选景点'));
+  optional.replaceChildren();
+  optional.hidden = !data.optional.length;
+  if (data.optional.length) optional.append(el('h2', '', '洛杉矶备选景点'));
   data.optional.forEach(item => {
     const panel = sightDetails(item);
     panel.querySelector('summary').textContent = item.title + ' · ' + item.duration;
