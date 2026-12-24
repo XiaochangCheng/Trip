@@ -4,7 +4,7 @@
 
 ## 当前行程
 
-- 2026圣诞加州七日旅行：2026-12-25 至 2026-12-31，Los Angeles / Sequoia / Death Valley，94条时间安排、22项准备清单。
+- 2026 LA+死亡谷行程：2026-12-25 至 2026-12-31，V3.7；103条时间安排、42项准备清单。
 
 - 南加州五日自驾：2026-11-26 至 2026-11-30，San Diego / Joshua Tree / Palm Springs，共 56 项。
 - 按2026-11-14最新清单调整顺序；Torrey Pines四条旧步道资料留在详情中，标明施工期间不安排。
@@ -62,15 +62,21 @@ trips/san-deigo/
 照片许可、来源和缩放说明见 `trips/san-deigo/data/photo-credits.json` 及图片下方署名；市场使用官网远程参考图，可能受外站可用性影响。
 
 
-## 2026-12-18 圣诞加州旅行
+## 2026-12-24 LA+死亡谷行程 V3.7
 
-新增 `trips/christmas-california-2026/`，复用 San Diego 页面样式、日期 tabs、地图导航、详情展开与本地进度逻辑，旧旅行目录保持不变。新行程存储键为 `christmas-california-2026-progress-v2`，不读取或覆盖旧旅行的完成记录。
+原地址 `trips/christmas-california-2026/` 不变，按用户V3.7完整替换：Hollywood → Bakersfield → Death Valley → Pahrump → Death Valley → Los Angeles。29日华纳／天文台／Sun Nong Dan，30日Getty／Downtown，31日海岸／Venice Canals／返程。旧San Diego旅行不变。
 
-数据来自用户确认的完整攻略，按 V2.1 更新为 Visalia → Sequoia → Bakersfield → Death Valley → Pahrump → Los Angeles；包括七日时间表、12/27两种晚餐/观星方案、冬季条件性停靠、Getty必去、LA排除清单、行李取回计划及准备清单。航班的EWR出发/JFK抵达使用纽约EST；加州部分使用PST。Getty安排于12/30，建议预约10:00，余票需在官方页面确认。
+本地存储键仍为 `christmas-california-2026-progress-v2`。同一景点移日期保留ID，新活动使用v37前缀；删除项目不参与当前总数，准备进度独立统计。Artist’s Drive与Playa del Rey只放额外备选区，不计入正式时间线进度。UCLA和MOCA仍是时间表内可取消项目。
 
-沿用数据字段：`sections`（总览、航班、车程、住宿、安全及排除清单）、`preparation`（四组清单及稳定ID）、`days[].mapUrl`（当日路线地图）、`items[].alternatives`（12/27晚餐/观星方案）。准备进度与游览进度分别统计；可选景点计入总项，但不要求全部完成。清单支持复制及剪贴板受限时的手动复制。
+导航使用明确的城市及州；Pahrump仅为市区占位，具体住宿地址待补。超市及还车点未确认，不虚构地图标记。31日按回Biltmore取行李预留时间，直达机场地图仅用于已有其他行李方案时。
 
-道路与营业入口于2026-12-18查阅。死亡谷NPS页面标注更新时间为12/17 17:05 PST，当时Artist’s Drive仍列为关闭；页面明确这是历史查询结果而非旅行日状态。美洲杉停车场和支路不显示无日期的“目前开放”保证。全部车程及日出日落时间为规划估算。用户粘贴内容未包含可用照片或原互动地图资产，因此提供每日路线地图及逐景点Google Maps导航。
+预约以V3.7为准，华纳／Getty／Broad待确认。12/24查阅官方营业资料；NPS道路页仍标12/17更新，仅记历史信息，不能当作出行日路况。照片保留作者、来源、许可；图库为参考风貌而非实时照片。
+## 2026-12-24 LA+死亡谷行程 V3.7
 
+原地址 `trips/christmas-california-2026/` 不变，按用户V3.7完整替换：Hollywood → Bakersfield → Death Valley → Pahrump → Death Valley → Los Angeles。29日华纳／天文台／Sun Nong Dan，30日Getty／Downtown，31日海岸／Venice Canals／返程。旧San Diego旅行不变。
 
-图片使用方面：新版在景点详情卡片加入在线图片，来源为 Wikimedia Commons；照片详情显示作者、许可及来源页链接。选择 CC0、CC BY、CC BY-SA 或美国政府公有领域图片。照片由 Wikimedia Commons 远程提供。
+本地存储键仍为 `christmas-california-2026-progress-v2`。同一景点移日期保留ID，新活动使用v37前缀；删除项目不参与当前总数，准备进度独立统计。Artist’s Drive与Playa del Rey只放额外备选区，不计入正式时间线进度。UCLA和MOCA仍是时间表内可取消项目。
+
+导航使用明确的城市及州；Pahrump仅为市区占位，具体住宿地址待补。超市及还车点未确认，不虚构地图标记。31日按回Biltmore取行李预留时间，直达机场地图仅用于已有其他行李方案时。
+
+预约以V3.7为准，华纳／Getty／Broad待确认。12/24查阅官方营业资料；NPS道路页仍标12/17更新，仅记历史信息，不能当作出行日路况。照片保留作者、来源、许可；图库为参考风貌而非实时照片。

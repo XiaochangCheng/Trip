@@ -300,7 +300,7 @@ function renderOverview() {
   const optional = $('#optional-stops');
   optional.replaceChildren();
   optional.hidden = !data.optional.length;
-  if (data.optional.length) optional.append(el('h2', '', '洛杉矶备选景点'));
+  if (data.optional.length) optional.append(el('h2', '', '额外备选景点'));
   data.optional.forEach(item => {
     const panel = sightDetails(item);
     panel.querySelector('summary').textContent = item.title + ' · ' + item.duration;
