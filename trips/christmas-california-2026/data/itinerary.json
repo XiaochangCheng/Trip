@@ -1,6 +1,6 @@
 {
   "title": "2026 LA+死亡谷行程",
-  "version": "3.7",
+  "version": "3.8",
   "verifiedAt": "2026-12-24",
   "planningNote": "加州／内华达行程PST；纽约航班时间EST。交通时间为规划估算，另留候车、停车及节日拥堵。道路以当天官方信息为准；未确认预约和地址均标注待确认。",
   "days": [
@@ -1353,13 +1353,13 @@
     {
       "date": "2026-12-29",
       "weekday": "周二",
-      "title": "Union Station · Warner Bros. · Griffith Observatory · Sun Nong Dan",
-      "route": "Warner · Griffith",
-      "place": "Warner · Griffith",
+      "title": "Downtown · Warner Bros. 15:30 · Sun Nong Dan",
+      "route": "Downtown → Warner → Koreatown",
+      "place": "Downtown · Warner",
       "intro": [
-        "华纳建议预约09:45或10:00，尚未确认；提前30分钟到场。若仅约到09:30，取消早晨 Union Station／Olvera，将其移为30日有余力时备选。",
-        "早餐时段末需预留酒店→Union Station 打车约10–15分钟，建议07:25–07:30出门。",
-        "保留天文台日落和夜景；预计日落约16:50，具体以当天为准。天黑后乘 DASH 或打车下山。"
+        "华纳门票已购：12月29日15:30（PST）。目标15:00抵达安检，参观按约3小时预留，具体以所购票种与官方流程为准。",
+        "天文台日落与 Fern Dell 徒步已移到30日；今天上午集中游览 Downtown，14:00前离开市中心赴华纳。",
+        "The Broad 改为建议29日11:00预约，尚未确认；官网常规周二11:00开门。若票额或时间不允许，缩短博物馆／书店参观，优先保证华纳准时到场。"
       ],
       "items": [
         {
@@ -1368,9 +1368,19 @@
           "kind": "activity",
           "destination": null,
           "notes": [],
-          "time": "07:00–07:45",
-          "start": 420,
-          "end": 465
+          "time": "07:30–08:15",
+          "start": 450,
+          "end": 495
+        },
+        {
+          "id": "v38-hotel-union",
+          "title": "打车前往 Union Station",
+          "kind": "drive",
+          "destination": "Union Station, 800 N Alameda St, Los Angeles, CA 90012, USA",
+          "notes": [],
+          "time": "08:15–08:30",
+          "start": 495,
+          "end": 510
         },
         {
           "id": "v37-union",
@@ -1399,9 +1409,9 @@
             }
           ],
           "sources": [],
-          "time": "07:45–08:15",
-          "start": 465,
-          "end": 495,
+          "time": "08:30–09:00",
+          "start": 510,
+          "end": 540,
           "next": {
             "title": "Olvera Street",
             "mode": "步行",
@@ -1415,7 +1425,7 @@
           "kind": "sight",
           "destination": "Olvera Street, Los Angeles, CA 90012, USA",
           "notes": [
-            "Union Station → Olvera Street 步行约5分钟，计入15分钟时段，商铺可能未开门。"
+            "从车站步行约5分钟，计入时段；商铺是否营业以当天为准。"
           ],
           "duration": "15分钟（含步行）",
           "address": "Olvera Street, Los Angeles, CA 90012",
@@ -1438,25 +1448,289 @@
             }
           ],
           "sources": [],
-          "time": "08:15–08:30",
-          "start": 495,
-          "end": 510,
+          "time": "09:00–09:25",
+          "start": 540,
+          "end": 565,
           "next": {
-            "title": "Warner Bros.",
-            "mode": "打车",
-            "time": "45分钟",
+            "title": "市政厅／Grand Park",
+            "mode": "步行",
+            "time": "10–15分钟",
+            "note": "交通计入后续时段。"
+          }
+        },
+        {
+          "id": "v37-park",
+          "title": "Gloria Molina Grand Park｜大公园",
+          "kind": "sight",
+          "destination": "Gloria Molina Grand Park, 200 N Grand Ave, Los Angeles, CA 90012, USA",
+          "notes": [
+            "Olvera → 市政厅外观步行约10–15分钟，再沿 Grand Park 向西走；35分钟含交通，沿途快速拍照。"
+          ],
+          "duration": "35分钟（含步行与市政厅外观）",
+          "address": "Gloria Molina Grand Park, 200 N Grand Ave, Los Angeles, CA 90012",
+          "description": "市中心公共公园、喷泉及市政厅景观。",
+          "details": [
+            "与 Los Angeles City Hall 外观一同游览。",
+            "地址：200 N Grand Ave, Los Angeles。",
+            "建议游览20分钟。",
+            "Los Angeles City Hall｜洛杉矶市政厅：200 N Spring St, Los Angeles, CA 90012。只看外观。"
+          ],
+          "photos": [
+            {
+              "src": "./images/v37-park.jpg",
+              "alt": "Grand Park 标志性喷泉",
+              "credit": "Al Pavangkanan",
+              "source": "https://commons.wikimedia.org/wiki/File:Grand_Park_in_Los_Angeles_1.jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+              "changes": "参考照片；缩小显示"
+            }
+          ],
+          "sources": [],
+          "time": "09:25–10:00",
+          "start": 565,
+          "end": 600,
+          "next": {
+            "title": "Walt Disney Concert Hall",
+            "mode": "步行",
+            "time": "5–10分钟",
             "note": ""
           }
+        },
+        {
+          "id": "v37-disney",
+          "title": "Walt Disney Concert Hall｜华特迪士尼音乐厅",
+          "kind": "sight",
+          "destination": "Walt Disney Concert Hall, 111 S Grand Ave, Los Angeles, CA 90012, USA",
+          "notes": [
+            "Grand Park → 音乐厅步行约5–10分钟，含在时段内；以建筑外观为主。"
+          ],
+          "duration": "35分钟（含步行）",
+          "address": "Walt Disney Concert Hall, 111 S Grand Ave, Los Angeles, CA 90012",
+          "description": "Frank Gehry 设计的现代建筑。",
+          "details": [
+            "标志性银色不锈钢曲面。",
+            "主要欣赏建筑外观，开放时可参观公共区域。",
+            "地址：111 S Grand Ave, Los Angeles。",
+            "建议游览30分钟。"
+          ],
+          "photos": [
+            {
+              "src": "./images/v37-disney.jpg",
+              "alt": "音乐厅标志性银色曲面",
+              "credit": "Chuck Kuhn",
+              "source": "https://commons.wikimedia.org/wiki/File:4V4A2878_copy_2.jpg",
+              "license": "Public domain",
+              "licenseUrl": "",
+              "changes": "参考照片；缩小显示"
+            }
+          ],
+          "sources": [],
+          "time": "10:00–10:35",
+          "start": 600,
+          "end": 635,
+          "next": {
+            "title": "The Broad",
+            "mode": "步行",
+            "time": "3–5分钟",
+            "note": ""
+          }
+        },
+        {
+          "id": "v38-broad-entry",
+          "title": "步行至 The Broad、入场等候",
+          "kind": "activity",
+          "destination": "The Broad, 221 S Grand Ave, Los Angeles, CA 90012, USA",
+          "notes": [
+            "步行约3–5分钟；11:00为建议预约，尚未确认。"
+          ],
+          "time": "10:35–11:00",
+          "start": 635,
+          "end": 660
+        },
+        {
+          "id": "v37-broad",
+          "title": "The Broad｜布洛德博物馆 · 待预约",
+          "kind": "sight",
+          "destination": "The Broad, 221 S Grand Ave, Los Angeles, CA 90012, USA",
+          "notes": [
+            "预约待确认；12/25核对官网，周二常规11:00–17:00。"
+          ],
+          "duration": "75分钟（含步行）",
+          "address": "The Broad, 221 S Grand Ave, Los Angeles, CA 90012",
+          "description": "当代艺术博物馆。",
+          "details": [
+            "白色蜂窝状建筑、现代艺术收藏。",
+            "建议游览75分钟。",
+            "常设展免费，建议提前预约。",
+            "建议预约12月29日上午11:00。",
+            "地址：221 S Grand Ave, Los Angeles。",
+            "官方门票：",
+            "12/24核对官网：常规周二11:00–17:00；建议29日11:00场次，尚未预约。特殊展览或 Infinity Mirrored Room 另按官方票务要求。"
+          ],
+          "photos": [
+            {
+              "src": "./images/v37-broad.jpg",
+              "alt": "The Broad 蜂窝状建筑外观",
+              "credit": "Accord14",
+              "source": "https://commons.wikimedia.org/wiki/File:Broad_MUSEUM.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "changes": "参考照片；缩小显示"
+            }
+          ],
+          "sources": [
+            {
+              "label": "The Broad 参观与营业",
+              "url": "https://www.thebroad.org/visit"
+            },
+            {
+              "label": "The Broad 预约",
+              "url": "https://www.thebroad.org/tickets"
+            }
+          ],
+          "time": "11:00–12:15",
+          "start": 660,
+          "end": 735,
+          "next": {
+            "title": "Bradbury Building",
+            "mode": "步行",
+            "time": "15分钟",
+            "note": ""
+          }
+        },
+        {
+          "id": "v38-broad-bradbury",
+          "title": "步行前往 Bradbury Building",
+          "kind": "drive",
+          "destination": "Bradbury Building, 304 S Broadway, Los Angeles, CA 90013, USA",
+          "notes": [],
+          "time": "12:15–12:30",
+          "start": 735,
+          "end": 750
+        },
+        {
+          "id": "v37-bradbury",
+          "title": "Bradbury Building｜布拉德伯里大厦",
+          "kind": "sight",
+          "destination": "Bradbury Building, 304 S Broadway, Los Angeles, CA 90013, USA",
+          "notes": [
+            "仅进入允许公众参观的区域；若临时不开放则看外观。"
+          ],
+          "duration": "20分钟",
+          "address": "Bradbury Building, 304 S Broadway, Los Angeles, CA 90013",
+          "description": "历史建筑、铸铁楼梯、玻璃天窗及精致室内结构。",
+          "details": [
+            "电影取景地。",
+            "仅参观允许公众进入的区域。",
+            "地址：304 S Broadway, Los Angeles。",
+            "建议游览15–20分钟。",
+            "注意公共区域关闭时间。"
+          ],
+          "photos": [
+            {
+              "src": "./images/v37-bradbury.jpg",
+              "alt": "Bradbury 玻璃天窗与铸铁中庭",
+              "credit": "Stephen Weissberger",
+              "source": "https://commons.wikimedia.org/wiki/File:Bradbury_Atrium.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "changes": "参考照片；缩小显示"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Bradbury 官方说明",
+              "url": "https://thebradburybuilding.com/faq/"
+            }
+          ],
+          "time": "12:30–12:50",
+          "start": 750,
+          "end": 770,
+          "next": {
+            "title": "The Last Bookstore",
+            "mode": "步行",
+            "time": "15分钟",
+            "note": ""
+          }
+        },
+        {
+          "id": "v38-bradbury-book",
+          "title": "步行前往 The Last Bookstore",
+          "kind": "drive",
+          "destination": "The Last Bookstore, 453 S Spring St, Los Angeles, CA 90013, USA",
+          "notes": [],
+          "time": "12:50–13:05",
+          "start": 770,
+          "end": 785
+        },
+        {
+          "id": "v37-bookstore",
+          "title": "The Last Bookstore｜最后一家书店",
+          "kind": "sight",
+          "destination": "The Last Bookstore, 453 S Spring St, Los Angeles, CA 90013, USA",
+          "notes": [
+            "参观压缩为30分钟，重点书本隧道和室内空间。"
+          ],
+          "duration": "30分钟",
+          "address": "The Last Bookstore, 453 S Spring St, Los Angeles, CA 90013",
+          "description": "旧银行改造的大型独立书店。",
+          "details": [
+            "特色书本隧道、复古室内空间。",
+            "地址：453 S Spring St, Los Angeles。",
+            "建议游览45分钟。",
+            "12/24核对官网：常规每日11:00–20:00；临时活动或假日调整出发前复核。"
+          ],
+          "photos": [
+            {
+              "src": "./images/v37-bookstore.jpg",
+              "alt": "The Last Bookstore 书本隧道",
+              "credit": "vagueonthehow from Tadcaster, York, England",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Last_Bookstore_(19270292680).jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+              "changes": "参考照片；缩小显示"
+            }
+          ],
+          "sources": [
+            {
+              "label": "书店官方地址与营业",
+              "url": "https://www.lastbookstorela.com/contact"
+            }
+          ],
+          "time": "13:05–13:35",
+          "start": 785,
+          "end": 815,
+          "next": {
+            "title": "午餐 → 华纳",
+            "mode": "打车",
+            "time": "60分钟",
+            "note": "14:00前出发，目标15:00到场。"
+          }
+        },
+        {
+          "id": "v37-d5-6",
+          "title": "简餐／外带午餐",
+          "kind": "activity",
+          "destination": null,
+          "notes": [
+            "不安排需要久等的餐厅；最晚14:00出发去华纳，若路况拥堵继续提前。"
+          ],
+          "time": "13:35–14:00",
+          "start": 815,
+          "end": 840
         },
         {
           "id": "v37-d5-3",
           "title": "打车前往 Burbank",
           "kind": "drive",
           "destination": "Warner Bros. Studio Tour Hollywood, 3400 Warner Blvd, Burbank, CA 91505, USA",
-          "notes": [],
-          "time": "08:30–09:15",
-          "start": 510,
-          "end": 555
+          "notes": [
+            "市中心→华纳预留60分钟，按实时交通提前出发。"
+          ],
+          "time": "14:00–15:00",
+          "start": 840,
+          "end": 900
         },
         {
           "id": "v37-d5-4",
@@ -1464,16 +1738,18 @@
           "kind": "activity",
           "destination": "Warner Bros. Studio Tour Hollywood, 3400 Warner Blvd, Burbank, CA 91505, USA",
           "notes": [],
-          "time": "09:15–09:45",
-          "start": 555,
-          "end": 585
+          "time": "15:00–15:30",
+          "start": 900,
+          "end": 930
         },
         {
           "id": "v37-warner",
-          "title": "Warner Bros. Studio Tour Hollywood｜华纳兄弟摄影棚之旅 · 待预约",
+          "title": "Warner Bros. Studio Tour Hollywood｜华纳兄弟摄影棚之旅 · 已购票",
           "kind": "sight",
           "destination": "Warner Bros. Studio Tour Hollywood, 3400 Warner Blvd, Burbank, CA 91505, USA",
-          "notes": [],
+          "notes": [
+            "已确认：12月29日15:30入场。结束时间18:30按约3小时估算，以实际票种和游览进度为准。"
+          ],
           "duration": "约3小时",
           "address": "Warner Bros. Studio Tour Hollywood, 3400 Warner Blvd, Burbank, CA 91505",
           "description": "必去景点。",
@@ -1486,11 +1762,8 @@
             "具体开放布景以当天官方安排为准。",
             "普通 Studio Tour 建议预留约3小时。",
             "地址：3400 Warner Blvd, Burbank, CA 91505。",
-            "建议预约12月29日09:45或10:00附近场次。",
             "提前30分钟抵达办理入场及安检。",
-            "预约尚未确认。",
-            "官方购票：",
-            "如果实际预约时间为09:30，则取消早晨 Union Station 和 Olvera Street，将其移至30日备选，不影响华纳预约。"
+            "门票已购：2026年12月29日15:30（加州当地时间）。请携带订单，按票面要求提前到场。"
           ],
           "photos": [
             {
@@ -1505,159 +1778,31 @@
           ],
           "sources": [
             {
-              "label": "华纳官方购票 · 待预约",
+              "label": "华纳官方参观与票务",
               "url": "https://www.wbstudiotour.com/tickets/"
             }
           ],
-          "time": "09:45–12:45",
-          "start": 585,
-          "end": 765,
+          "time": "15:30–18:30",
+          "start": 930,
+          "end": 1110,
           "next": {
-            "title": "午餐 → Fern Dell",
+            "title": "Sun Nong Dan",
             "mode": "打车",
-            "time": "45分钟",
-            "note": "午餐单独预留45分钟。"
+            "time": "60分钟",
+            "note": ""
           }
-        },
-        {
-          "id": "v37-d5-6",
-          "title": "午餐",
-          "kind": "activity",
-          "destination": null,
-          "notes": [],
-          "time": "12:45–13:30",
-          "start": 765,
-          "end": 810
-        },
-        {
-          "id": "v37-d5-7",
-          "title": "打车前往 Fern Dell",
-          "kind": "drive",
-          "destination": "Fern Dell Nature Trail, Fern Dell Dr, Los Angeles, CA 90027, USA",
-          "notes": [],
-          "time": "13:30–14:15",
-          "start": 810,
-          "end": 855
-        },
-        {
-          "id": "v37-fern",
-          "title": "Fern Dell Nature Trail｜格里菲斯公园徒步",
-          "kind": "sight",
-          "destination": "Fern Dell Nature Trail, Fern Dell Dr, Los Angeles, CA 90027, USA",
-          "notes": [],
-          "duration": "45–60分钟 · 可改乘车",
-          "address": "Fern Dell Nature Trail, Fern Dell Dr, Los Angeles, CA 90027, USA",
-          "description": "从 Fern Dell 出发，经 East Observatory Trail 等步道前往天文台。",
-          "details": [
-            "单程约1.75公里。",
-            "预留45–60分钟。",
-            "如果时间延误、天气不佳或步道关闭，改为乘车前往天文台。",
-            "不影响天文台日落。"
-          ],
-          "photos": [
-            {
-              "src": "./images/v37-fern.jpg",
-              "alt": "Fern Dell 林荫小桥与溪流",
-              "credit": "Afpeach",
-              "source": "https://commons.wikimedia.org/wiki/File:Fern_Dell_Area_of_Griffith_Park.jpg",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-              "changes": "参考照片；缩小显示"
-            }
-          ],
-          "sources": [
-            {
-              "label": "天文台交通及徒步",
-              "url": "https://griffithobservatory.lacity.gov/visit/getting-here/"
-            }
-          ],
-          "time": "14:15–15:00",
-          "start": 855,
-          "end": 900,
-          "next": {
-            "title": "Griffith Observatory",
-            "mode": "徒步",
-            "time": "45–60分钟",
-            "note": "此即14:15上山时段，不重复计时；天气或进度不允许则打车约15–30分钟（含等车），保证日落。"
-          }
-        },
-        {
-          "id": "d6-ob",
-          "title": "Griffith Observatory｜格里菲斯天文台",
-          "kind": "sight",
-          "destination": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027, USA",
-          "notes": [],
-          "duration": "15:00–17:45，含白天、日落及夜景",
-          "address": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027",
-          "description": "必去景点。",
-          "details": [
-            "白色圆顶建筑、洛杉矶城市全景及 Hollywood Sign 远景。",
-            "保留白天景色、日落和夜景。",
-            "预计日落约16:50，具体以当天为准。",
-            "建筑及一般展览免费，天象馆演出另收费。",
-            "地址：2800 E Observatory Rd, Los Angeles。",
-            "天黑后乘 DASH 公交或打车下山，不安排夜间徒步。",
-            "官方参观指南：",
-            "交通指南："
-          ],
-          "photos": [
-            {
-              "src": "./images/griffith-sunset.jpg",
-              "alt": "格里菲斯天文台圆顶、落日与洛杉矶城市全景",
-              "credit": "TobyJohn2506",
-              "source": "https://commons.wikimedia.org/wiki/File:Griffith_Observatory,_Los_Angeles.jpg",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-              "changes": "缩略图；未调色或裁剪"
-            }
-          ],
-          "sources": [
-            {
-              "label": "天文台官方参观指南",
-              "url": "https://griffithobservatory.lacity.gov/visit/"
-            }
-          ],
-          "time": "15:00–16:45",
-          "start": 900,
-          "end": 1005,
-          "next": {
-            "title": "Koreatown Sun Nong Dan",
-            "mode": "DASH＋打车／直接打车",
-            "time": "预留75分钟",
-            "note": "17:45开始乘车下山，含等待及接驳，不夜间徒步。"
-          }
-        },
-        {
-          "id": "v37-d5-10",
-          "title": "日落及洛杉矶夜景",
-          "kind": "activity",
-          "destination": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027, USA",
-          "notes": [],
-          "time": "16:45–17:45",
-          "start": 1005,
-          "end": 1065
-        },
-        {
-          "id": "v37-d5-11",
-          "title": "乘车下山",
-          "kind": "drive",
-          "destination": null,
-          "notes": [
-            "DASH 等车、下山及接驳预留45分钟；如直接打车到餐厅，可与下一段合并。"
-          ],
-          "time": "17:45–18:30",
-          "start": 1065,
-          "end": 1110
         },
         {
           "id": "v37-d5-12",
           "title": "前往 Koreatown",
           "kind": "drive",
           "destination": "Sun Nong Dan, 710 S Western Ave, Los Angeles, CA 90005, USA",
-          "notes": [],
-          "time": "18:30–19:00",
+          "notes": [
+            "华纳→Western Avenue 分店打车预留60分钟，包含候车及晚高峰缓冲。"
+          ],
+          "time": "18:30–19:30",
           "start": 1110,
-          "end": 1140
+          "end": 1170
         },
         {
           "id": "v37-sun",
@@ -1690,9 +1835,9 @@
               "url": "https://sunnongdanusa.com/contact/"
             }
           ],
-          "time": "19:00–20:30",
-          "start": 1140,
-          "end": 1230,
+          "time": "19:30–21:00",
+          "start": 1170,
+          "end": 1260,
           "next": {
             "title": "Biltmore",
             "mode": "打车",
@@ -1708,7 +1853,7 @@
           "notes": [
             "Sun Nong Dan → Biltmore 打车约15–30分钟，晚餐后出发。"
           ],
-          "time": "21:00左右",
+          "time": "21:00–21:30",
           "start": 1260,
           "end": 1290
         }
@@ -1724,55 +1869,59 @@
           "note": ""
         },
         {
-          "label": "Union Station → Olvera",
+          "label": "车站 → Olvera → 市政厅 → 公园",
           "stops": [
             "union",
-            "olvera"
-          ],
-          "mode": "walking",
-          "note": ""
-        },
-        {
-          "label": "Olvera → 华纳 → Fern Dell",
-          "stops": [
             "olvera",
-            "warner",
-            "fern"
+            "cityhall",
+            "park"
           ],
-          "mode": "driving",
+          "mode": "walking",
           "note": ""
         },
         {
-          "label": "Fern Dell → 天文台（徒步参考）",
+          "label": "公园 → 音乐厅 → Broad → Bradbury",
           "stops": [
-            "fern",
-            "observatory"
+            "park",
+            "disney",
+            "broad",
+            "bradbury"
           ],
           "mode": "walking",
-          "note": "优先现场 East Observatory Trail 标识；封闭或天气不佳改为乘车。"
+          "note": ""
         },
         {
-          "label": "天文台 → Sun Nong Dan → 酒店",
+          "label": "Bradbury → 最后一家书店",
           "stops": [
-            "observatory",
+            "bradbury",
+            "bookstore"
+          ],
+          "mode": "walking",
+          "note": ""
+        },
+        {
+          "label": "市中心 → 华纳 → Sun Nong Dan → 酒店",
+          "stops": [
+            "bookstore",
+            "warner",
             "sun",
             "biltmore"
           ],
           "mode": "driving",
-          "note": ""
+          "note": "华纳15:30已购票，15:00到场；最晚14:00离开市中心，拥堵时提前。"
         }
       ]
     },
     {
       "date": "2026-12-30",
       "weekday": "周三",
-      "title": "Getty Center · Downtown LA 深度游",
-      "route": "Getty · Downtown",
-      "place": "Getty · Downtown",
+      "title": "Getty Center · Griffith 日落夜景 · Downtown 晚餐",
+      "route": "Getty → Fern Dell → Griffith → Downtown",
+      "place": "Getty · Griffith",
       "intro": [
-        "Getty 12/30 10:00、The Broad 14:00预约均待确认；先以此时间规划。",
-        "优先 Getty、The Broad、Bradbury 公共开放时间、Angels Flight、The Last Bookstore、Little Tokyo。延误时先取消 MOCA。",
-        "Bradbury 的公众参观关闭时间待确认；官网会员工作时间不等于游客开放时间。必要时取消 MOCA、提前到访。相邻景点交通计入对应时段。"
+        "上午 Getty，下午 Fern Dell 徒步及 Griffith Observatory 日落／夜景；约16:50日落仅为规划参考，具体以当天为准。",
+        "The Broad、音乐厅、市政厅／Grand Park、Bradbury 与书店移到29日上午；MOCA保留为额外备选，不挤占天文台日落。",
+        "Getty 建议30日10:00预约，结果仍待确认。若交通或徒步进度延误，直接乘车上山；天黑后乘车下山。"
       ],
       "items": [
         {
@@ -1883,85 +2032,57 @@
           "start": 600,
           "end": 750,
           "next": {
-            "title": "Downtown／简餐",
+            "title": "午餐／下山 → Fern Dell",
             "mode": "打车",
             "time": "60分钟",
-            "note": ""
+            "note": "12:30–13:15留给午餐与下山，13:15出发。"
           }
         },
         {
-          "id": "v37-d6-3",
-          "title": "返回 Downtown，可安排简餐",
-          "kind": "drive",
-          "destination": "Walt Disney Concert Hall, 111 S Grand Ave, Los Angeles, CA 90012, USA",
-          "notes": [],
-          "time": "12:30–13:30",
-          "start": 750,
-          "end": 810
-        },
-        {
-          "id": "v37-disney",
-          "title": "Walt Disney Concert Hall｜华特迪士尼音乐厅",
-          "kind": "sight",
-          "destination": "Walt Disney Concert Hall, 111 S Grand Ave, Los Angeles, CA 90012, USA",
-          "notes": [],
-          "duration": "30分钟",
-          "address": "Walt Disney Concert Hall, 111 S Grand Ave, Los Angeles, CA 90012",
-          "description": "Frank Gehry 设计的现代建筑。",
-          "details": [
-            "标志性银色不锈钢曲面。",
-            "主要欣赏建筑外观，开放时可参观公共区域。",
-            "地址：111 S Grand Ave, Los Angeles。",
-            "建议游览30分钟。"
-          ],
-          "photos": [
-            {
-              "src": "./images/v37-disney.jpg",
-              "alt": "音乐厅标志性银色曲面",
-              "credit": "Chuck Kuhn",
-              "source": "https://commons.wikimedia.org/wiki/File:4V4A2878_copy_2.jpg",
-              "license": "Public domain",
-              "licenseUrl": "",
-              "changes": "参考照片；缩小显示"
-            }
-          ],
-          "sources": [],
-          "time": "13:30–14:00",
-          "start": 810,
-          "end": 840,
-          "next": {
-            "title": "The Broad",
-            "mode": "步行",
-            "time": "3–5分钟",
-            "note": "除单独列出的转场外，步行已计入后续景点时段，不额外叠加。"
-          }
-        },
-        {
-          "id": "v37-broad",
-          "title": "The Broad｜布洛德博物馆 · 待预约",
-          "kind": "sight",
-          "destination": "The Broad, 221 S Grand Ave, Los Angeles, CA 90012, USA",
+          "id": "v38-getty-lunch",
+          "title": "午餐、接驳下山",
+          "kind": "activity",
+          "destination": null,
           "notes": [
-            "音乐厅 → The Broad 步行约3–5分钟，包含在本时段。"
+            "馆内简餐或外带；13:15前到达接车点。"
           ],
-          "duration": "75分钟（含步行）",
-          "address": "The Broad, 221 S Grand Ave, Los Angeles, CA 90012",
-          "description": "当代艺术博物馆。",
+          "time": "12:30–13:15",
+          "start": 750,
+          "end": 795
+        },
+        {
+          "id": "v37-d5-7",
+          "title": "打车前往 Fern Dell",
+          "kind": "drive",
+          "destination": "Fern Dell Nature Trail, Fern Dell Dr, Los Angeles, CA 90027, USA",
+          "notes": [
+            "Getty→Fern Dell 打车预留60分钟；含候车和拥堵缓冲。"
+          ],
+          "time": "13:15–14:15",
+          "start": 795,
+          "end": 855
+        },
+        {
+          "id": "v37-fern",
+          "title": "Fern Dell Nature Trail｜格里菲斯公园徒步",
+          "kind": "sight",
+          "destination": "Fern Dell Nature Trail, Fern Dell Dr, Los Angeles, CA 90027, USA",
+          "notes": [],
+          "duration": "45–60分钟 · 可改乘车",
+          "address": "Fern Dell Nature Trail, Fern Dell Dr, Los Angeles, CA 90027, USA",
+          "description": "从 Fern Dell 出发，经 East Observatory Trail 等步道前往天文台。",
           "details": [
-            "白色蜂窝状建筑、现代艺术收藏。",
-            "建议游览75分钟。",
-            "常设展免费，建议提前预约。",
-            "建议预约12月30日下午14:00。",
-            "地址：221 S Grand Ave, Los Angeles。",
-            "官方门票：",
-            "12/24核对官网：常规周三11:00–17:00；建议14:00场次，尚未预约。特殊展览或 Infinity Mirrored Room 另按官方票务要求。"
+            "单程约1.75公里。",
+            "预留45–60分钟。",
+            "如果时间延误、天气不佳或步道关闭，改为乘车前往天文台。",
+            "优先保证30日天文台日落。"
           ],
           "photos": [
             {
-              "src": "./images/v37-broad.jpg",
-              "alt": "The Broad 蜂窝状建筑外观",
-              "credit": "Accord14",
-              "source": "https://commons.wikimedia.org/wiki/File:Broad_MUSEUM.jpg",
+              "src": "./images/v37-fern.jpg",
+              "alt": "Fern Dell 林荫小桥与溪流",
+              "credit": "Afpeach",
+              "source": "https://commons.wikimedia.org/wiki/File:Fern_Dell_Area_of_Griffith_Park.jpg",
               "license": "CC BY-SA 4.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
               "changes": "参考照片；缩小显示"
@@ -1969,163 +2090,87 @@
           ],
           "sources": [
             {
-              "label": "The Broad 参观与营业",
-              "url": "https://www.thebroad.org/visit"
-            },
-            {
-              "label": "The Broad 预约",
-              "url": "https://www.thebroad.org/tickets"
+              "label": "天文台交通及徒步",
+              "url": "https://griffithobservatory.lacity.gov/visit/getting-here/"
             }
           ],
-          "time": "14:00–15:15",
-          "start": 840,
+          "time": "14:15–15:15",
+          "start": 855,
           "end": 915,
           "next": {
-            "title": "MOCA（备选）",
-            "mode": "步行",
-            "time": "3–5分钟",
-            "note": "除单独列出的转场外，步行已计入后续景点时段，不额外叠加。"
+            "title": "Griffith Observatory",
+            "mode": "徒步",
+            "time": "45–60分钟",
+            "note": "此即14:15–15:15时段，不重复计时；延误改乘车。"
           }
         },
         {
-          "id": "v37-moca",
-          "title": "MOCA Grand Avenue｜洛杉矶当代艺术博物馆 · 备选",
+          "id": "d6-ob",
+          "title": "Griffith Observatory｜格里菲斯天文台",
           "kind": "sight",
-          "destination": "MOCA Grand Avenue, 250 S Grand Ave, Los Angeles, CA 90012, USA",
-          "notes": [
-            "The Broad → MOCA 步行约3–5分钟；若时间紧，直接跳过。"
-          ],
-          "duration": "45分钟（含步行）· 备选",
-          "address": "MOCA Grand Avenue, 250 S Grand Ave, Los Angeles, CA 90012",
-          "description": "当代绘画、雕塑及艺术展览。",
-          "details": [
-            "位于 The Broad 附近。",
-            "地址：250 S Grand Ave, Los Angeles。",
-            "建议游览45–60分钟。",
-            "备选景点。",
-            "时间不足时优先取消，保证其他景点。",
-            "官方参观信息：",
-            "12/24核对官网：Grand Avenue 周三11:00–17:00，普通入场免费，建议提前预约；本次是否参观及预约待确认。"
-          ],
-          "photos": [
-            {
-              "src": "./images/v37-moca.jpg",
-              "alt": "MOCA Grand Avenue 红色建筑",
-              "credit": "Minnaert",
-              "source": "https://commons.wikimedia.org/wiki/File:MOCA_LA_04.jpg",
-              "license": "CC BY-SA 3.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-              "changes": "参考照片；缩小显示"
-            }
-          ],
-          "sources": [
-            {
-              "label": "MOCA 开放及预约",
-              "url": "https://www.moca.org/plan-your-visit"
-            }
-          ],
-          "time": "15:15–16:00",
-          "start": 915,
-          "end": 960,
-          "next": {
-            "title": "Grand Park",
-            "mode": "步行",
-            "time": "8–10分钟",
-            "note": "除单独列出的转场外，步行已计入后续景点时段，不额外叠加。"
-          }
-        },
-        {
-          "id": "v37-park",
-          "title": "Gloria Molina Grand Park｜大公园",
-          "kind": "sight",
-          "destination": "Gloria Molina Grand Park, 200 N Grand Ave, Los Angeles, CA 90012, USA",
-          "notes": [
-            "MOCA → Grand Park 步行约8–10分钟，公园→市政厅外观再约5–10分钟；20分钟很紧，仅沿途快速拍照，延误则只远看市政厅。"
-          ],
-          "duration": "20分钟（含步行）",
-          "address": "Gloria Molina Grand Park, 200 N Grand Ave, Los Angeles, CA 90012",
-          "description": "市中心公共公园、喷泉及市政厅景观。",
-          "details": [
-            "与 Los Angeles City Hall 外观一同游览。",
-            "地址：200 N Grand Ave, Los Angeles。",
-            "建议游览20分钟。",
-            "Los Angeles City Hall｜洛杉矶市政厅：200 N Spring St, Los Angeles, CA 90012。只看外观。"
-          ],
-          "photos": [
-            {
-              "src": "./images/v37-park.jpg",
-              "alt": "Grand Park 标志性喷泉",
-              "credit": "Al Pavangkanan",
-              "source": "https://commons.wikimedia.org/wiki/File:Grand_Park_in_Los_Angeles_1.jpg",
-              "license": "CC BY 2.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-              "changes": "参考照片；缩小显示"
-            }
-          ],
-          "sources": [],
-          "time": "16:00–16:20",
-          "start": 960,
-          "end": 980,
-          "next": {
-            "title": "Bradbury Building",
-            "mode": "步行",
-            "time": "15分钟",
-            "note": "除单独列出的转场外，步行已计入后续景点时段，不额外叠加。"
-          }
-        },
-        {
-          "id": "v37-d6-8",
-          "title": "步行前往 Bradbury Building",
-          "kind": "drive",
-          "destination": "Bradbury Building, 304 S Broadway, Los Angeles, CA 90013, USA",
+          "destination": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027, USA",
           "notes": [],
-          "time": "16:20–16:35",
-          "start": 980,
-          "end": 995
-        },
-        {
-          "id": "v37-bradbury",
-          "title": "Bradbury Building｜布拉德伯里大厦",
-          "kind": "sight",
-          "destination": "Bradbury Building, 304 S Broadway, Los Angeles, CA 90013, USA",
-          "notes": [],
-          "duration": "15分钟",
-          "address": "Bradbury Building, 304 S Broadway, Los Angeles, CA 90013",
-          "description": "历史建筑、铸铁楼梯、玻璃天窗及精致室内结构。",
+          "duration": "15:15–17:45，含白天、日落与夜景",
+          "address": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027",
+          "description": "必去景点。",
           "details": [
-            "电影取景地。",
-            "仅参观允许公众进入的区域。",
-            "地址：304 S Broadway, Los Angeles。",
-            "建议游览15–20分钟。",
-            "注意公共区域关闭时间。",
-            "如果可能赶不上关闭时间，提前取消 MOCA。"
+            "白色圆顶建筑、洛杉矶城市全景及 Hollywood Sign 远景。",
+            "保留白天景色、日落和夜景。",
+            "预计日落约16:50，具体以当天为准。",
+            "建筑及一般展览免费，天象馆演出另收费。",
+            "地址：2800 E Observatory Rd, Los Angeles。",
+            "天黑后乘 DASH 公交或打车下山，不安排夜间徒步。",
+            "官方参观指南：",
+            "交通指南："
           ],
           "photos": [
             {
-              "src": "./images/v37-bradbury.jpg",
-              "alt": "Bradbury 玻璃天窗与铸铁中庭",
-              "credit": "Stephen Weissberger",
-              "source": "https://commons.wikimedia.org/wiki/File:Bradbury_Atrium.jpg",
+              "src": "./images/griffith-sunset.jpg",
+              "alt": "格里菲斯天文台圆顶、落日与洛杉矶城市全景",
+              "credit": "TobyJohn2506",
+              "source": "https://commons.wikimedia.org/wiki/File:Griffith_Observatory,_Los_Angeles.jpg",
               "license": "CC BY-SA 4.0",
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-              "changes": "参考照片；缩小显示"
+              "changes": "缩略图；未调色或裁剪"
             }
           ],
           "sources": [
             {
-              "label": "Bradbury 官方说明",
-              "url": "https://thebradburybuilding.com/faq/"
+              "label": "天文台官方参观指南",
+              "url": "https://griffithobservatory.lacity.gov/visit/"
             }
           ],
-          "time": "16:35–16:50",
-          "start": 995,
-          "end": 1010,
+          "time": "15:15–16:45",
+          "start": 915,
+          "end": 1005,
           "next": {
-            "title": "Angels Flight 下端",
-            "mode": "步行",
-            "time": "5–8分钟",
-            "note": "除单独列出的转场外，步行已计入后续景点时段，不额外叠加。"
+            "title": "Angels Flight",
+            "mode": "乘车",
+            "time": "60分钟",
+            "note": "17:45出发，天黑后不徒步下山。"
           }
+        },
+        {
+          "id": "v37-d5-10",
+          "title": "日落及洛杉矶夜景",
+          "kind": "activity",
+          "destination": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027, USA",
+          "notes": [],
+          "time": "16:45–17:45",
+          "start": 1005,
+          "end": 1065
+        },
+        {
+          "id": "v38-griffith-angel",
+          "title": "乘车下山、前往 Angels Flight",
+          "kind": "drive",
+          "destination": "351 S Hill St, Los Angeles, CA 90013, USA",
+          "notes": [
+            "直接打车或DASH接驳，预留60分钟；不夜间徒步。若延误，压缩小吃时间。"
+          ],
+          "time": "17:45–18:45",
+          "start": 1065,
+          "end": 1125
         },
         {
           "id": "d5-angel",
@@ -2133,7 +2178,7 @@
           "kind": "sight",
           "destination": "351 S Hill St, Los Angeles, CA 90013, USA",
           "notes": [
-            "Bradbury → Angels Flight 下端步行约5–8分钟，包含在25分钟内；直接乘坐往返，不走旁边楼梯。"
+            "下端入口直接乘坐往返，不走旁边楼梯；营业临时调整以现场为准。"
           ],
           "duration": "25分钟（含步行）",
           "address": "351 S Hill St, Los Angeles, CA 90013",
@@ -2161,9 +2206,9 @@
               "url": "https://www.angelsflight.org/"
             }
           ],
-          "time": "16:50–17:15",
-          "start": 1010,
-          "end": 1035,
+          "time": "18:45–19:10",
+          "start": 1125,
+          "end": 1150,
           "next": {
             "title": "Grand Central Market",
             "mode": "步行",
@@ -2177,9 +2222,9 @@
           "kind": "sight",
           "destination": "317 S Broadway, Los Angeles, CA 90013, USA",
           "notes": [
-            "Angels Flight → 中央市场过街约2–5分钟，计入此时段。"
+            "过街约2–5分钟，含在30分钟内；各摊位营业不同，为小东京晚餐留胃口。"
           ],
-          "duration": "45分钟（含过街）",
+          "duration": "30分钟（含过街）",
           "address": "317 S Broadway, Los Angeles, CA 90013",
           "description": "洛杉矶百年历史美食市场。",
           "details": [
@@ -2199,58 +2244,14 @@
             }
           ],
           "sources": [],
-          "time": "17:15–18:00",
-          "start": 1035,
-          "end": 1080,
-          "next": {
-            "title": "The Last Bookstore",
-            "mode": "步行",
-            "time": "8–12分钟",
-            "note": "除单独列出的转场外，步行已计入后续景点时段，不额外叠加。"
-          }
-        },
-        {
-          "id": "v37-bookstore",
-          "title": "The Last Bookstore｜最后一家书店",
-          "kind": "sight",
-          "destination": "The Last Bookstore, 453 S Spring St, Los Angeles, CA 90013, USA",
-          "notes": [
-            "中央市场 → 书店步行约8–12分钟，计入45分钟内。"
-          ],
-          "duration": "45分钟（含步行）",
-          "address": "The Last Bookstore, 453 S Spring St, Los Angeles, CA 90013",
-          "description": "旧银行改造的大型独立书店。",
-          "details": [
-            "特色书本隧道、复古室内空间。",
-            "地址：453 S Spring St, Los Angeles。",
-            "建议游览45分钟。",
-            "12/24核对官网：常规每日11:00–20:00；临时活动或假日调整出发前复核。"
-          ],
-          "photos": [
-            {
-              "src": "./images/v37-bookstore.jpg",
-              "alt": "The Last Bookstore 书本隧道",
-              "credit": "vagueonthehow from Tadcaster, York, England",
-              "source": "https://commons.wikimedia.org/wiki/File:The_Last_Bookstore_(19270292680).jpg",
-              "license": "CC BY 2.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-              "changes": "参考照片；缩小显示"
-            }
-          ],
-          "sources": [
-            {
-              "label": "书店官方地址与营业",
-              "url": "https://www.lastbookstorela.com/contact"
-            }
-          ],
-          "time": "18:00–18:45",
-          "start": 1080,
-          "end": 1125,
+          "time": "19:10–19:40",
+          "start": 1150,
+          "end": 1180,
           "next": {
             "title": "Little Tokyo",
             "mode": "步行",
             "time": "20分钟",
-            "note": "除单独列出的转场外，步行已计入后续景点时段，不额外叠加。"
+            "note": ""
           }
         },
         {
@@ -2258,18 +2259,22 @@
           "title": "步行前往 Little Tokyo",
           "kind": "drive",
           "destination": "335 E 2nd St, Los Angeles, CA 90012, USA",
-          "notes": [],
-          "time": "18:45–19:05",
-          "start": 1125,
-          "end": 1145
+          "notes": [
+            "中央市场→Japanese Village Plaza 步行约20分钟。"
+          ],
+          "time": "19:40–20:00",
+          "start": 1180,
+          "end": 1200
         },
         {
           "id": "d5-little",
           "title": "Little Tokyo｜小东京",
           "kind": "sight",
           "destination": "335 E 2nd St, Los Angeles, CA 90012, USA",
-          "notes": [],
-          "duration": "85分钟",
+          "notes": [
+            "晚餐店待选，提前确认厨房最后接单时间；若天文台下山延误，可跳过中央市场小吃直接用餐。"
+          ],
+          "duration": "75分钟",
           "address": "335 E 2nd St, Los Angeles, CA 90012",
           "description": "日式餐厅、甜品店、特色商店。",
           "details": [
@@ -2290,9 +2295,9 @@
             }
           ],
           "sources": [],
-          "time": "19:05–20:30",
-          "start": 1145,
-          "end": 1230,
+          "time": "20:00–21:15",
+          "start": 1200,
+          "end": 1275,
           "next": {
             "title": "Biltmore",
             "mode": "打车",
@@ -2308,50 +2313,45 @@
           "notes": [
             "Little Tokyo → Biltmore 打车约10–20分钟。"
           ],
-          "time": "21:00左右",
-          "start": 1260,
-          "end": 1290
+          "time": "21:15–21:35",
+          "start": 1275,
+          "end": 1295
         }
       ],
       "routes": [
         {
-          "label": "酒店 → Getty → Downtown",
+          "label": "酒店 → Getty → Fern Dell",
           "stops": [
             "biltmore",
             "getty",
-            "disney"
+            "fern"
           ],
           "mode": "driving",
           "note": ""
         },
         {
-          "label": "音乐厅 → Broad → MOCA → 公园",
+          "label": "Fern Dell → 天文台（徒步参考）",
           "stops": [
-            "disney",
-            "broad",
-            "moca",
-            "park"
+            "fern",
+            "observatory"
           ],
           "mode": "walking",
-          "note": "MOCA 为备选，可跳过。"
+          "note": "按现场开放步道标识，天气或进度不允许时改乘车。"
         },
         {
-          "label": "公园 → 市政厅 → Bradbury → Angels Flight",
+          "label": "天文台 → Angels Flight",
           "stops": [
-            "park",
-            "cityhall",
-            "bradbury",
+            "observatory",
             "angel"
           ],
-          "mode": "walking",
+          "mode": "driving",
           "note": ""
         },
         {
-          "label": "Angels Flight → 市场 → 书店 → 小东京",
+          "label": "天使铁路 → 中央市场 → 小东京",
           "stops": [
             "angel",
             "market",
-            "bookstore",
             "little"
           ],
           "mode": "walking",
@@ -2700,7 +2700,7 @@
   ],
   "sections": [
     {
-      "title": "旅行总览 · V3.7",
+      "title": "旅行总览 · V3.8",
       "headers": [
         "日期",
         "主要行程",
@@ -2729,12 +2729,12 @@
         ],
         [
           "12/29 周二",
-          "Union Station、Olvera Street、Warner Bros.、Griffith Observatory、Sun Nong Dan",
+          "Downtown、华纳15:30（已购票）、Sun Nong Dan",
           "The Biltmore"
         ],
         [
           "12/30 周三",
-          "Getty Center、Downtown 深度游",
+          "Getty、Fern Dell、天文台日落夜景、Downtown晚餐",
           "The Biltmore"
         ],
         [
@@ -2825,15 +2825,15 @@
         ],
         [
           "12/29 Warner Bros.",
-          "建议09:45／10:00，尚未预约确认；提前30分钟到"
+          "已购票 · 12/29 15:30（PST）；目标15:00到场"
         ],
         [
           "12/30 Getty Center",
           "建议10:00，预约结果待确认"
         ],
         [
-          "12/30 The Broad",
-          "建议14:00，预约待确认"
+          "12/29 The Broad",
+          "建议11:00，预约待确认（原30日计划已调整）"
         ],
         [
           "MOCA",
@@ -2841,7 +2841,7 @@
         ]
       ],
       "paragraphs": [
-        "预约按本次 V3.7 更新，不沿用旧版预约日期或已预约状态。"
+        "华纳15:30为用户确认的已购票场次；Getty与The Broad尚未收到预约确认。"
       ]
     },
     {
@@ -2884,20 +2884,28 @@
           "预留45分钟"
         ],
         [
-          "Warner Bros. → Fern Dell",
-          "预留45分钟"
-        ],
-        [
           "Biltmore → Getty Center",
           "预留75分钟"
         ],
         [
-          "Getty Center → Downtown",
+          "Venice Canals → LAX",
+          "至少预留60分钟，另计还车等手续"
+        ],
+        [
+          "Getty → Fern Dell",
           "预留60分钟"
         ],
         [
-          "Venice Canals → LAX",
-          "至少预留60分钟，另计还车等手续"
+          "Downtown → Warner Bros.",
+          "预留60分钟"
+        ],
+        [
+          "Warner Bros. → Sun Nong Dan",
+          "预留60分钟"
+        ],
+        [
+          "天文台 → Angels Flight",
+          "预留60分钟，含下山与候车"
         ]
       ],
       "paragraphs": [
@@ -3051,16 +3059,12 @@
           "title": "确认 Biltmore 三晚住宿"
         },
         {
-          "id": "prep-v37-0-4",
-          "title": "预约29日 Warner Bros. Studio Tour"
-        },
-        {
           "id": "prep-v37-0-5",
           "title": "预约30日 Getty Center"
         },
         {
-          "id": "prep-v37-0-6",
-          "title": "预约30日 The Broad"
+          "id": "prep-v38-broad-29",
+          "title": "预约29日 The Broad 11:00场次"
         },
         {
           "id": "prep-v37-0-7",
@@ -3281,6 +3285,46 @@
         }
       ],
       "sources": []
+    },
+    {
+      "id": "v37-moca",
+      "title": "MOCA Grand Avenue｜洛杉矶当代艺术博物馆 · 备选",
+      "kind": "sight",
+      "destination": "MOCA Grand Avenue, 250 S Grand Ave, Los Angeles, CA 90012, USA",
+      "notes": [],
+      "duration": "45分钟（含步行）· 备选",
+      "address": "MOCA Grand Avenue, 250 S Grand Ave, Los Angeles, CA 90012",
+      "description": "当代绘画、雕塑及艺术展览。",
+      "details": [
+        "位于 The Broad 附近。",
+        "地址：250 S Grand Ave, Los Angeles。",
+        "建议游览45–60分钟。",
+        "备选景点。",
+        "时间不足时优先取消，保证其他景点。",
+        "官方参观信息：",
+        "12/24核对官网：Grand Avenue 周三11:00–17:00，普通入场免费，建议提前预约；本次是否参观及预约待确认。",
+        "本轮调整后不占正式时间线；仅在另有空余时间、符合营业时间且不影响已购华纳票或天文台日落时安排。"
+      ],
+      "photos": [
+        {
+          "src": "./images/v37-moca.jpg",
+          "alt": "MOCA Grand Avenue 红色建筑",
+          "credit": "Minnaert",
+          "source": "https://commons.wikimedia.org/wiki/File:MOCA_LA_04.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "参考照片；缩小显示"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MOCA 开放及预约",
+          "url": "https://www.moca.org/plan-your-visit"
+        }
+      ],
+      "time": "15:15–16:00",
+      "start": 915,
+      "end": 960
     }
   ],
   "locations": {
